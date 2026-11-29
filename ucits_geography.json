@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:57:23.093670+00:00",
+  "generated_at": "2026-11-29T02:45:34.369592+00:00",
   "latest_price_date": "2026-11-27",
   "method": {
     "lookback_sessions": 68,
@@ -80,6 +80,35 @@
       },
       {
         "region": "Europe",
+        "country": "Poland",
+        "fund": "iShares MSCI Poland UCITS ETF USD Acc",
+        "isin": "IE00B4M7GH52",
+        "ticker": "IBCJ",
+        "symbol": "IBCJ.DE",
+        "exchange": "Xetra",
+        "currency": "EUR",
+        "kind": "country",
+        "status": "CALCOLATO",
+        "price": 35.48500061035156,
+        "return_68d": -0.025271204499215827,
+        "volatility_annual": 0.26304717865289684,
+        "modified_sharpe": -0.8752943093133746,
+        "momentum_3m": -0.01771624608023359,
+        "momentum_6m": 0.08599851381492507,
+        "momentum_12m": 0.34949612121670204,
+        "composite_momentum": 0.12356189207739468,
+        "sma200": 33.7085249710083,
+        "above_sma200": true,
+        "absolute_momentum_positive": true,
+        "eligible_trend": true,
+        "observations": 4022,
+        "price_date": "2026-11-27",
+        "score_rank_modified": -0.8752943093133746,
+        "score_rank_momentum": -0.025271204499215827,
+        "score_rank_composite": 0.12356189207739468
+      },
+      {
+        "region": "Europe",
         "country": "Netherlands",
         "fund": "iShares AEX UCITS ETF",
         "isin": "IE00B0M62Y33",
@@ -95,8 +124,8 @@
         "modified_sharpe": -1.3306290664821263,
         "momentum_3m": -0.002913559678997868,
         "momentum_6m": 0.05505545712138549,
-        "momentum_12m": 0.18403684699283263,
-        "composite_momentum": 0.07056226736266628,
+        "momentum_12m": 0.18403674945519843,
+        "composite_momentum": 0.07056223810137603,
         "sma200": 106.0472887802124,
         "above_sma200": true,
         "absolute_momentum_positive": true,
@@ -105,7 +134,7 @@
         "price_date": "2026-11-27",
         "score_rank_modified": -1.3306290664821263,
         "score_rank_momentum": -0.008828332808900496,
-        "score_rank_composite": 0.07056226736266628
+        "score_rank_composite": 0.07056223810137603
       },
       {
         "region": "Europe",
@@ -651,8 +680,8 @@
       "modified_sharpe": -1.3306290664821263,
       "momentum_3m": -0.002913559678997868,
       "momentum_6m": 0.05505545712138549,
-      "momentum_12m": 0.18403684699283263,
-      "composite_momentum": 0.07056226736266628,
+      "momentum_12m": 0.18403674945519843,
+      "composite_momentum": 0.07056223810137603,
       "sma200": 106.0472887802124,
       "above_sma200": true,
       "absolute_momentum_positive": true,
@@ -661,7 +690,7 @@
       "price_date": "2026-11-27",
       "score_rank_modified": -1.3306290664821263,
       "score_rank_momentum": -0.008828332808900496,
-      "score_rank_composite": 0.07056226736266628
+      "score_rank_composite": 0.07056223810137603
     },
     {
       "region": "Europe",
@@ -673,8 +702,24 @@
       "exchange": "Xetra",
       "currency": "EUR",
       "kind": "country",
-      "status": "STORICO INSUFFICIENTE",
-      "reason": "Servono almeno 253 osservazioni"
+      "status": "CALCOLATO",
+      "price": 35.48500061035156,
+      "return_68d": -0.025271204499215827,
+      "volatility_annual": 0.26304717865289684,
+      "modified_sharpe": -0.8752943093133746,
+      "momentum_3m": -0.01771624608023359,
+      "momentum_6m": 0.08599851381492507,
+      "momentum_12m": 0.34949612121670204,
+      "composite_momentum": 0.12356189207739468,
+      "sma200": 33.7085249710083,
+      "above_sma200": true,
+      "absolute_momentum_positive": true,
+      "eligible_trend": true,
+      "observations": 4022,
+      "price_date": "2026-11-27",
+      "score_rank_modified": -0.8752943093133746,
+      "score_rank_momentum": -0.025271204499215827,
+      "score_rank_composite": 0.12356189207739468
     },
     {
       "region": "Latin America",
@@ -895,10 +940,10 @@
   ],
   "coverage": {
     "universe_count": 16,
-    "calculated_count": 12,
+    "calculated_count": 13,
     "unmapped_count": 2,
     "price_unavailable_count": 0,
-    "insufficient_history_count": 2
+    "insufficient_history_count": 1
   },
   "warnings": []
 }
