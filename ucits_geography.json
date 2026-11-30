@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:31:49.718581+00:00",
+  "generated_at": "2026-11-30T03:04:10.347595+00:00",
   "latest_price_date": "2026-11-27",
   "method": {
     "lookback_sessions": 68,
@@ -126,7 +126,7 @@
         "momentum_6m": 0.05505545712138549,
         "momentum_12m": 0.18403684699283263,
         "composite_momentum": 0.07056226736266628,
-        "sma200": 106.0472889328003,
+        "sma200": 106.0472887802124,
         "above_sma200": true,
         "absolute_momentum_positive": true,
         "eligible_trend": true,
@@ -284,35 +284,6 @@
         "score_rank_modified": 1.4606960767055261,
         "score_rank_momentum": 0.010909137437744354,
         "score_rank_composite": 0.07175530735188136
-      },
-      {
-        "region": "Latin America",
-        "country": "Brazil",
-        "fund": "Franklin FTSE Brazil UCITS ETF",
-        "isin": "IE00BHZRQY00",
-        "ticker": "FLXB",
-        "symbol": "FLXB.MI",
-        "exchange": "Borsa Italiana",
-        "currency": "EUR",
-        "kind": "country",
-        "status": "CALCOLATO",
-        "price": 29.639999389648438,
-        "return_68d": 0.012295037382534124,
-        "volatility_annual": 0.5781302990929977,
-        "modified_sharpe": 0.6448326445762925,
-        "momentum_3m": -0.03859878485249657,
-        "momentum_6m": 0.007991793828103999,
-        "momentum_12m": 0.14087759476138384,
-        "composite_momentum": 0.029221302635847723,
-        "sma200": 30.969849948883056,
-        "above_sma200": false,
-        "absolute_momentum_positive": true,
-        "eligible_trend": false,
-        "observations": 1894,
-        "price_date": "2026-11-27",
-        "score_rank_modified": 0.6448326445762925,
-        "score_rank_momentum": 0.012295037382534124,
-        "score_rank_composite": 0.029221302635847723
       }
     ],
     "Africa e Medio Oriente": [
@@ -364,7 +335,7 @@
         "momentum_6m": -0.08004374079140564,
         "momentum_12m": 0.10088823906096867,
         "composite_momentum": -0.04581151672579227,
-        "sma200": 19.04298738479614,
+        "sma200": 19.042987327575684,
         "above_sma200": false,
         "absolute_momentum_positive": true,
         "eligible_trend": false,
@@ -682,7 +653,7 @@
       "momentum_6m": 0.05505545712138549,
       "momentum_12m": 0.18403684699283263,
       "composite_momentum": 0.07056226736266628,
-      "sma200": 106.0472889328003,
+      "sma200": 106.0472887802124,
       "above_sma200": true,
       "absolute_momentum_positive": true,
       "eligible_trend": true,
@@ -731,24 +702,8 @@
       "exchange": "Borsa Italiana",
       "currency": "EUR",
       "kind": "country",
-      "status": "CALCOLATO",
-      "price": 29.639999389648438,
-      "return_68d": 0.012295037382534124,
-      "volatility_annual": 0.5781302990929977,
-      "modified_sharpe": 0.6448326445762925,
-      "momentum_3m": -0.03859878485249657,
-      "momentum_6m": 0.007991793828103999,
-      "momentum_12m": 0.14087759476138384,
-      "composite_momentum": 0.029221302635847723,
-      "sma200": 30.969849948883056,
-      "above_sma200": false,
-      "absolute_momentum_positive": true,
-      "eligible_trend": false,
-      "observations": 1894,
-      "price_date": "2026-11-27",
-      "score_rank_modified": 0.6448326445762925,
-      "score_rank_momentum": 0.012295037382534124,
-      "score_rank_composite": 0.029221302635847723
+      "status": "STORICO INSUFFICIENTE",
+      "reason": "Servono almeno 253 osservazioni"
     },
     {
       "region": "Latin America",
@@ -827,7 +782,7 @@
       "momentum_6m": -0.08004374079140564,
       "momentum_12m": 0.10088823906096867,
       "composite_momentum": -0.04581151672579227,
-      "sma200": 19.04298738479614,
+      "sma200": 19.042987327575684,
       "above_sma200": false,
       "absolute_momentum_positive": true,
       "eligible_trend": false,
@@ -940,10 +895,10 @@
   ],
   "coverage": {
     "universe_count": 16,
-    "calculated_count": 13,
+    "calculated_count": 12,
     "unmapped_count": 2,
     "price_unavailable_count": 0,
-    "insufficient_history_count": 1
+    "insufficient_history_count": 2
   },
   "warnings": []
 }
