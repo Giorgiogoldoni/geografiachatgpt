@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T07:44:29.107504+00:00",
-  "latest_price_date": "2026-12-01",
+  "generated_at": "2026-12-02T17:23:49.527635+00:00",
+  "latest_price_date": "2026-12-02",
   "data_source": "Yahoo Finance adjusted daily prices",
   "methodology": {
     "historical_reference": "QuantTrader public help: mean daily return / daily standard deviation^f; f=2; monthly rebalance; portfolio-level modified-Sharpe optimization",
@@ -37,12 +37,12 @@
     "equal_weight": {
       "metrics_common_period": {
         "months": 224,
-        "total_return": 1.5520069550973723,
-        "cagr": 0.0514708619773514,
-        "volatility": 0.12186924585591975,
-        "sharpe_zero_rf": 0.4741135614408329,
-        "max_drawdown": -0.389322148502233,
-        "ulcer_index": 10.0270666953272,
+        "total_return": 1.5520077533147139,
+        "cagr": 0.051470879595882923,
+        "volatility": 0.12186926511253902,
+        "sharpe_zero_rf": 0.4741136446843912,
+        "max_drawdown": -0.3893223942207634,
+        "ulcer_index": 10.027074251225846,
         "monthly_win_rate": 0.5758928571428571,
         "avg_monthly_turnover": 0.3846188340807174
       },
@@ -52,7 +52,7 @@
           "signal_date": "2023-11-30",
           "holding_from": "2023-11-30",
           "holding_to": "2023-12-31",
-          "return": 0.03386869009588742,
+          "return": 0.03386865484376239,
           "weights": {
             "EWP": 0.15,
             "EPI": 0.15,
@@ -76,9 +76,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1460.6886411336832,
-              "return_68d": 0.01647342585106082,
-              "daily_volatility": 0.00040567810586766915
+              "score": 1460.5990504695133,
+              "return_68d": 0.01647323712660298,
+              "daily_volatility": 0.0004056882464220836
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -93,7 +93,7 @@
           "signal_date": "2023-12-31",
           "holding_from": "2023-12-31",
           "holding_to": "2024-01-31",
-          "return": 0.0018067091731121146,
+          "return": 0.0018066081764045237,
           "weights": {
             "EWD": 0.15,
             "EPI": 0.15,
@@ -117,9 +117,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1292.2897670570762,
-              "return_68d": 0.02130200238446145,
-              "daily_volatility": 0.0004898912106067255
+              "score": 1292.5293116786293,
+              "return_68d": 0.021302273096062807,
+              "daily_volatility": 0.0004898488758483976
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -134,7 +134,7 @@
           "signal_date": "2024-01-31",
           "holding_from": "2024-01-31",
           "holding_to": "2024-02-29",
-          "return": 0.013981544089703346,
+          "return": 0.013981548244932779,
           "weights": {
             "EWL": 0.15,
             "EPI": 0.15,
@@ -158,9 +158,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1371.898645938484,
-              "return_68d": 0.023439214891277427,
-              "daily_volatility": 0.0004984833245663082
+              "score": 1372.1766672210667,
+              "return_68d": 0.023439216983613287,
+              "daily_volatility": 0.0004984328261953033
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -175,7 +175,7 @@
           "signal_date": "2024-02-29",
           "holding_from": "2024-02-29",
           "holding_to": "2024-03-31",
-          "return": 0.020577031851563572,
+          "return": 0.020577046057513745,
           "weights": {
             "EIS": 0.15,
             "EPHE": 0.15,
@@ -199,15 +199,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1325.7106666429054,
-              "return_68d": 0.020311024459542137,
-              "daily_volatility": 0.0004724034461960902
+              "score": 1325.86276474349,
+              "return_68d": 0.020311113205515596,
+              "daily_volatility": 0.0004723773609974252
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 23.48078510666947,
-              "return_68d": 0.023061827013622693,
-              "daily_volatility": 0.0038193924475914986
+              "score": 23.480644331264383,
+              "return_68d": 0.02306175020029899,
+              "daily_volatility": 0.003819397851443984
             },
             "equity_solver_score": null
           }
@@ -216,7 +216,7 @@
           "signal_date": "2024-03-31",
           "holding_from": "2024-03-31",
           "holding_to": "2024-04-30",
-          "return": -0.00275225562062665,
+          "return": -0.002752244083757838,
           "weights": {
             "EWI": 0.15,
             "EPHE": 0.15,
@@ -240,15 +240,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2001.706034843647,
-              "return_68d": 0.016616684322588338,
-              "daily_volatility": 0.0003480210934800089
+              "score": 2001.394742305981,
+              "return_68d": 0.01661668286066842,
+              "daily_volatility": 0.00034804814912084425
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 56.104245214176316,
+              "score": 56.10430592010405,
               "return_68d": 0.04224837434886841,
-              "daily_volatility": 0.0033084327812758093
+              "daily_volatility": 0.0033084309747845064
             },
             "equity_solver_score": null
           }
@@ -257,7 +257,7 @@
           "signal_date": "2024-04-30",
           "holding_from": "2024-04-30",
           "holding_to": "2024-05-31",
-          "return": 0.02806696129022245,
+          "return": 0.02806695542889253,
           "weights": {
             "EWU": 0.15,
             "EPI": 0.15,
@@ -281,15 +281,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1555.63484874575,
-              "return_68d": 0.01295482629343736,
-              "daily_volatility": 0.00034889746533367977
+              "score": 1555.1509143974124,
+              "return_68d": 0.012954737746524003,
+              "daily_volatility": 0.000348950578522785
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 55.0552023262761,
-              "return_68d": 0.04319648561505929,
-              "daily_volatility": 0.003376584542110242
+              "score": 55.055565973584415,
+              "return_68d": 0.043196563028873536,
+              "daily_volatility": 0.0033765762532160216
             },
             "equity_solver_score": null
           }
@@ -298,7 +298,7 @@
           "signal_date": "2024-05-31",
           "holding_from": "2024-05-31",
           "holding_to": "2024-06-30",
-          "return": -0.008987826298484242,
+          "return": -0.008987845313258337,
           "weights": {
             "EWU": 0.15,
             "EWS": 0.15,
@@ -322,15 +322,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2074.8444655355015,
-              "return_68d": 0.014966310483842227,
-              "daily_volatility": 0.00032454170851599367
+              "score": 2074.500108864163,
+              "return_68d": 0.014966663820729975,
+              "daily_volatility": 0.0003245724533641094
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 30.1227398858766,
-              "return_68d": 0.022467913588497757,
-              "daily_volatility": 0.0033210446877433237
+              "score": 30.122803580722106,
+              "return_68d": 0.02246791358849931,
+              "daily_volatility": 0.003321041117892021
             },
             "equity_solver_score": null
           }
@@ -339,7 +339,7 @@
           "signal_date": "2024-06-30",
           "holding_from": "2024-06-30",
           "holding_to": "2024-07-31",
-          "return": 0.012971995313864195,
+          "return": 0.012972008232171664,
           "weights": {
             "EWU": 0.15,
             "EWS": 0.15,
@@ -363,15 +363,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2072.67369147048,
-              "return_68d": 0.015079552397974538,
-              "daily_volatility": 0.000325928819973848
+              "score": 2072.801851127006,
+              "return_68d": 0.015079465752802834,
+              "daily_volatility": 0.00032591781199102515
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 41.81553285027691,
-              "return_68d": 0.03407880763142068,
-              "daily_volatility": 0.003453775274939213
+              "score": 41.81559933539277,
+              "return_68d": 0.034078807631420904,
+              "daily_volatility": 0.0034537724964336914
             },
             "equity_solver_score": null
           }
@@ -380,7 +380,7 @@
           "signal_date": "2024-07-31",
           "holding_from": "2024-07-31",
           "holding_to": "2024-08-31",
-          "return": 0.017299120955406387,
+          "return": 0.017299200381709068,
           "weights": {
             "EWL": 0.15,
             "EWS": 0.15,
@@ -404,9 +404,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2958.653100954424,
-              "return_68d": 0.01850664478228481,
-              "daily_volatility": 0.00030194913121234793
+              "score": 2958.220560033212,
+              "return_68d": 0.018506731113475672,
+              "daily_volatility": 0.00030197190706608354
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -421,7 +421,7 @@
           "signal_date": "2024-08-31",
           "holding_from": "2024-08-31",
           "holding_to": "2024-09-30",
-          "return": 0.029427676515532793,
+          "return": 0.029427545139598225,
           "weights": {
             "EWL": 0.15,
             "EPHE": 0.15,
@@ -445,9 +445,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2666.0190402955454,
-              "return_68d": 0.01974931591794027,
-              "daily_volatility": 0.00032849932040648514
+              "score": 2665.6628554306926,
+              "return_68d": 0.01974966115819532,
+              "daily_volatility": 0.0003285241146646967
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -462,7 +462,7 @@
           "signal_date": "2024-09-30",
           "holding_from": "2024-09-30",
           "holding_to": "2024-10-31",
-          "return": 0.00280888591581046,
+          "return": 0.0028090733802588023,
           "weights": {
             "EWK": 0.15,
             "EPHE": 0.15,
@@ -486,9 +486,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2030.9243950485932,
-              "return_68d": 0.01969719305539752,
-              "daily_volatility": 0.000375892269823629
+              "score": 2030.521810778466,
+              "return_68d": 0.01969684973564556,
+              "daily_volatility": 0.0003759262954796275
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -503,7 +503,7 @@
           "signal_date": "2024-10-31",
           "holding_from": "2024-10-31",
           "holding_to": "2024-11-30",
-          "return": 0.015447099314417675,
+          "return": 0.015447032680689837,
           "weights": {
             "EWC": 0.15,
             "THD": 0.15,
@@ -527,9 +527,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1490.1625800967279,
-              "return_68d": 0.015553359707269232,
-              "daily_volatility": 0.0003903546933225586
+              "score": 1490.1164021218556,
+              "return_68d": 0.015553697776805153,
+              "daily_volatility": 0.00039036495407036793
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -544,7 +544,7 @@
           "signal_date": "2024-11-30",
           "holding_from": "2024-11-30",
           "holding_to": "2024-12-31",
-          "return": -0.0029808323580895702,
+          "return": -0.0029808933641719236,
           "weights": {
             "EWC": 0.15,
             "EWS": 0.15,
@@ -568,15 +568,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1772.507041344977,
-              "return_68d": 0.013788256876990701,
-              "daily_volatility": 0.00033713197426469237
+              "score": 1772.6792896085892,
+              "return_68d": 0.013788509847773023,
+              "daily_volatility": 0.0003371186617552822
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 55.43012056185638,
-              "return_68d": 0.06759667917628209,
-              "daily_volatility": 0.004185380311752127
+              "score": 55.43015673327896,
+              "return_68d": 0.06759667917628231,
+              "daily_volatility": 0.0041853789334743005
             },
             "equity_solver_score": null
           }
@@ -585,7 +585,7 @@
           "signal_date": "2024-12-31",
           "holding_from": "2024-12-31",
           "holding_to": "2025-01-31",
-          "return": 0.017721279862459863,
+          "return": 0.017721257561630864,
           "weights": {
             "EIS": 0.15,
             "ASHR": 0.15,
@@ -609,15 +609,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1859.619576843567,
-              "return_68d": 0.011719456861944089,
-              "daily_volatility": 0.0003035967453089375
+              "score": 1859.915587330761,
+              "return_68d": 0.01171962637805568,
+              "daily_volatility": 0.00030357476178519485
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 76.228136856528,
-              "return_68d": 0.09734817656790318,
-              "daily_volatility": 0.004248553499227303
+              "score": 76.22822408635018,
+              "return_68d": 0.09734817656790273,
+              "daily_volatility": 0.004248551052234309
             },
             "equity_solver_score": null
           }
@@ -626,7 +626,7 @@
           "signal_date": "2025-01-31",
           "holding_from": "2025-01-31",
           "holding_to": "2025-02-28",
-          "return": -3.9111931840627866e-05,
+          "return": -3.909840777749113e-05,
           "weights": {
             "EIS": 0.15,
             "EWS": 0.15,
@@ -650,15 +650,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2775.1469576649906,
-              "return_68d": 0.013987096666325805,
-              "daily_volatility": 0.0002713421184232891
+              "score": 2775.3388285586434,
+              "return_68d": 0.01398718026421042,
+              "daily_volatility": 0.0002713335424087031
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 35.75577518532624,
-              "return_68d": 0.05658646544749368,
-              "daily_volatility": 0.004792073670024209
+              "score": 35.75579272439138,
+              "return_68d": 0.05658646544749346,
+              "daily_volatility": 0.004792072477740496
             },
             "equity_solver_score": null
           }
@@ -667,7 +667,7 @@
           "signal_date": "2025-02-28",
           "holding_from": "2025-02-28",
           "holding_to": "2025-03-31",
-          "return": 0.022953816959833312,
+          "return": 0.022953803613144443,
           "weights": {
             "EWU": 0.15,
             "EWS": 0.15,
@@ -691,15 +691,15 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3049.9697623960797,
-              "return_68d": 0.015298398174484973,
-              "daily_volatility": 0.0002706011016921408
+              "score": 3049.2524312833416,
+              "return_68d": 0.015298735304546618,
+              "daily_volatility": 0.00027063589392585904
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 19.10687027510214,
-              "return_68d": 0.026272661237919825,
-              "daily_volatility": 0.0045269157970994865
+              "score": 19.106887806435857,
+              "return_68d": 0.026272661237919603,
+              "daily_volatility": 0.004526913664291807
             },
             "equity_solver_score": null
           }
@@ -708,7 +708,7 @@
           "signal_date": "2025-03-31",
           "holding_from": "2025-03-31",
           "holding_to": "2025-04-30",
-          "return": 0.026195288818942508,
+          "return": 0.026195295178220328,
           "weights": {
             "NORW": 0.15,
             "EWS": 0.15,
@@ -732,9 +732,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3174.387078158771,
-              "return_68d": 0.014806839609035505,
-              "daily_volatility": 0.00026097935384937303
+              "score": 3173.2061085342357,
+              "return_68d": 0.014806757827151351,
+              "daily_volatility": 0.00026102720544290037
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -749,7 +749,7 @@
           "signal_date": "2025-04-30",
           "holding_from": "2025-04-30",
           "holding_to": "2025-05-31",
-          "return": 0.031037915614288078,
+          "return": 0.031037942744727428,
           "weights": {
             "EWP": 0.15,
             "EPHE": 0.15,
@@ -773,9 +773,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1715.1362269994834,
-              "return_68d": 0.013252711528994654,
-              "daily_volatility": 0.00033604774882278483
+              "score": 1714.809827630821,
+              "return_68d": 0.013252796311197024,
+              "daily_volatility": 0.0003360808064614092
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -790,7 +790,7 @@
           "signal_date": "2025-05-31",
           "holding_from": "2025-05-31",
           "holding_to": "2025-06-30",
-          "return": 0.028433574799953773,
+          "return": 0.028433508531006048,
           "weights": {
             "EWK": 0.15,
             "EPI": 0.15,
@@ -814,9 +814,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1598.6369564406914,
-              "return_68d": 0.012005202849139751,
-              "daily_volatility": 0.00033139379341205223
+              "score": 1598.6075025411005,
+              "return_68d": 0.012005368233372504,
+              "daily_volatility": 0.00033139911655405733
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -831,7 +831,7 @@
           "signal_date": "2025-06-30",
           "holding_from": "2025-06-30",
           "holding_to": "2025-07-31",
-          "return": 0.007354899839771152,
+          "return": 0.007354919456107813,
           "weights": {
             "EWC": 0.15,
             "EWY": 0.15,
@@ -855,9 +855,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1973.8586725464988,
-              "return_68d": 0.013056844881426555,
-              "daily_volatility": 0.00031093640590853627
+              "score": 1974.1777742559907,
+              "return_68d": 0.013056682200529801,
+              "daily_volatility": 0.0003109093445174083
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -872,7 +872,7 @@
           "signal_date": "2025-07-31",
           "holding_from": "2025-07-31",
           "holding_to": "2025-08-31",
-          "return": 0.04234888623840634,
+          "return": 0.04234888643056281,
           "weights": {
             "EWC": 0.15,
             "EWS": 0.15,
@@ -896,9 +896,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3720.876404922836,
-              "return_68d": 0.014608833349522898,
-              "daily_volatility": 0.00023944514043429364
+              "score": 3720.9323484937504,
+              "return_68d": 0.014608421308886177,
+              "daily_volatility": 0.00023943998743019876
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -913,7 +913,7 @@
           "signal_date": "2025-08-31",
           "holding_from": "2025-08-31",
           "holding_to": "2025-09-30",
-          "return": 0.064603549388869,
+          "return": 0.06460356878190195,
           "weights": {
             "EWC": 0.15,
             "ASHR": 0.15,
@@ -937,9 +937,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3842.530773520775,
-              "return_68d": 0.015224710067204272,
-              "daily_volatility": 0.0002405031291384816
+              "score": 3842.41265468031,
+              "return_68d": 0.015224464817077843,
+              "daily_volatility": 0.00024050490342752463
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -954,7 +954,7 @@
           "signal_date": "2025-09-30",
           "holding_from": "2025-09-30",
           "holding_to": "2025-10-31",
-          "return": 0.008176034663374753,
+          "return": 0.00817603473205251,
           "weights": {
             "EWC": 0.15,
             "EWS": 0.15,
@@ -978,9 +978,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3183.3573997231983,
-              "return_68d": 0.013897369377402935,
-              "daily_volatility": 0.0002525367327389771
+              "score": 3183.2257930617843,
+              "return_68d": 0.013897288493156301,
+              "daily_volatility": 0.0002525412239671385
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -995,7 +995,7 @@
           "signal_date": "2025-10-31",
           "holding_from": "2025-10-31",
           "holding_to": "2025-11-30",
-          "return": 0.004510737841799258,
+          "return": 0.004510725812606236,
           "weights": {
             "EWP": 0.15,
             "EWY": 0.15,
@@ -1019,9 +1019,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3144.81759152437,
-              "return_68d": 0.0133039483571471,
-              "daily_volatility": 0.0002486318083256863
+              "score": 3145.238815441836,
+              "return_68d": 0.013304112667961165,
+              "daily_volatility": 0.00024861668154516975
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1036,7 +1036,7 @@
           "signal_date": "2025-11-30",
           "holding_from": "2025-11-30",
           "holding_to": "2025-12-31",
-          "return": 0.02947894473236815,
+          "return": 0.02947896221263203,
           "weights": {
             "EWC": 0.15,
             "EWY": 0.15,
@@ -1060,9 +1060,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3360.166095422503,
-              "return_68d": 0.012310011154036404,
-              "daily_volatility": 0.00023142806646826573
+              "score": 3360.10213592426,
+              "return_68d": 0.012309849804197137,
+              "daily_volatility": 0.00023142876179366346
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1077,7 +1077,7 @@
           "signal_date": "2025-12-31",
           "holding_from": "2025-12-31",
           "holding_to": "2026-01-31",
-          "return": 0.02239170551846353,
+          "return": 0.022391705589047337,
           "weights": {
             "EWP": 0.15,
             "EIDO": 0.15,
@@ -1101,9 +1101,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2986.9687853519804,
-              "return_68d": 0.011805938818031603,
-              "daily_volatility": 0.00024041384017343628
+              "score": 2986.7362781122756,
+              "return_68d": 0.011805858994778928,
+              "daily_volatility": 0.00024042239112912787
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1118,7 +1118,7 @@
           "signal_date": "2026-01-31",
           "holding_from": "2026-01-31",
           "holding_to": "2026-02-28",
-          "return": 0.04352499810196405,
+          "return": 0.04352499816733928,
           "weights": {
             "EWO": 0.15,
             "EWY": 0.15,
@@ -1142,9 +1142,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3388.514423124217,
-              "return_68d": 0.011746369020734004,
-              "daily_volatility": 0.00022515093816620992
+              "score": 3387.6292925120733,
+              "return_68d": 0.011746369954829028,
+              "daily_volatility": 0.00022518036350188079
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1159,7 +1159,7 @@
           "signal_date": "2026-02-28",
           "holding_from": "2026-02-28",
           "holding_to": "2026-03-31",
-          "return": -0.06673399288261747,
+          "return": -0.06673397406901449,
           "weights": {
             "EWU": 0.15,
             "THD": 0.15,
@@ -1183,9 +1183,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3928.234173414248,
-              "return_68d": 0.01283219198974983,
-              "daily_volatility": 0.00021850381607023303
+              "score": 3927.5972084046402,
+              "return_68d": 0.012831871605758494,
+              "daily_volatility": 0.00021851882480422653
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1224,9 +1224,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1854.3830009102674,
-              "return_68d": 0.009417579803574938,
-              "daily_volatility": 0.00027269026060847097
+              "score": 1854.2637693611127,
+              "return_68d": 0.009417739295417782,
+              "daily_volatility": 0.0002727013284750259
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1265,9 +1265,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1948.7884466722517,
-              "return_68d": 0.009745974399841817,
-              "daily_volatility": 0.0002705779043399902
+              "score": 1948.8493359508507,
+              "return_68d": 0.009746212874160776,
+              "daily_volatility": 0.000270576970856606
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1306,9 +1306,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1582.395274428739,
-              "return_68d": 0.009154227436011686,
-              "daily_volatility": 0.00029106563030603124
+              "score": 1582.5077676641386,
+              "return_68d": 0.00915422743601213,
+              "daily_volatility": 0.00029105528163826026
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1323,7 +1323,7 @@
           "signal_date": "2026-06-30",
           "holding_from": "2026-06-30",
           "holding_to": "2026-07-31",
-          "return": 0.02588948205427661,
+          "return": 0.025889500632979505,
           "weights": {
             "EWO": 0.15,
             "EWS": 0.15,
@@ -1347,9 +1347,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1945.5117160802122,
-              "return_68d": 0.011430052790344591,
-              "daily_volatility": 0.00029315057048214974
+              "score": 1945.7382889840715,
+              "return_68d": 0.01143013198135856,
+              "daily_volatility": 0.00029313450738987026
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1364,7 +1364,7 @@
           "signal_date": "2026-07-31",
           "holding_from": "2026-07-31",
           "holding_to": "2026-08-31",
-          "return": 0.03468100627532618,
+          "return": 0.034680969175670456,
           "weights": {
             "EIRL": 0.15,
             "EWS": 0.15,
@@ -1388,9 +1388,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1798.090835441179,
-              "return_68d": 0.01092700252123957,
-              "daily_volatility": 0.0002981851990866981
+              "score": 1798.5106275930468,
+              "return_68d": 0.010927080532250555,
+              "daily_volatility": 0.00029815144627958645
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1405,7 +1405,7 @@
           "signal_date": "2026-08-31",
           "holding_from": "2026-08-31",
           "holding_to": "2026-09-30",
-          "return": -0.00597956660185388,
+          "return": -0.005979548149695119,
           "weights": {
             "EIRL": 0.15,
             "EWS": 0.15,
@@ -1429,9 +1429,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1889.4438274220727,
-              "return_68d": 0.011124036943596982,
-              "daily_volatility": 0.00029348224308340927
+              "score": 1889.700776576896,
+              "return_68d": 0.011123801879349582,
+              "daily_volatility": 0.00029345920051778373
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1470,9 +1470,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 853.0613896916087,
-              "return_68d": 0.006659041768282359,
-              "daily_volatility": 0.0003383578888026215
+              "score": 853.1494579361711,
+              "return_68d": 0.006659041768283025,
+              "daily_volatility": 0.0003383404143918981
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1511,9 +1511,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 992.9863288715371,
-              "return_68d": 0.009171224167245029,
-              "daily_volatility": 0.00036780524693035346
+              "score": 993.0084949004806,
+              "return_68d": 0.009171146229553173,
+              "daily_volatility": 0.00036779958398170173
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -1529,12 +1529,12 @@
     "solver_unconstrained": {
       "metrics_common_period": {
         "months": 224,
-        "total_return": 1.4160950516169097,
-        "cagr": 0.04839264414077249,
-        "volatility": 0.1231269154223183,
-        "sharpe_zero_rf": 0.44724368730445063,
-        "max_drawdown": -0.40478514715714853,
-        "ulcer_index": 10.258052925043863,
+        "total_return": 1.4160963765124772,
+        "cagr": 0.04839267493892807,
+        "volatility": 0.12312692735996225,
+        "sharpe_zero_rf": 0.4472438966108044,
+        "max_drawdown": -0.40478538516212614,
+        "ulcer_index": 10.258055410257326,
         "monthly_win_rate": 0.5982142857142857,
         "avg_monthly_turnover": 0.4559192825112108
       },
@@ -1544,7 +1544,7 @@
           "signal_date": "2023-11-30",
           "holding_from": "2023-11-30",
           "holding_to": "2023-12-31",
-          "return": 0.036592602432247365,
+          "return": 0.036592596952035615,
           "weights": {
             "EWP": 0.18000000000000002,
             "EPI": 0.42000000000000004,
@@ -1568,9 +1568,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1460.6886411336832,
-              "return_68d": 0.01647342585106082,
-              "daily_volatility": 0.00040567810586766915
+              "score": 1460.5990504695133,
+              "return_68d": 0.01647323712660298,
+              "daily_volatility": 0.0004056882464220836
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1578,14 +1578,14 @@
               "return_68d": 0.06128756549010239,
               "daily_volatility": 0.007635850193276623
             },
-            "equity_solver_score": 20.960726524363686
+            "equity_solver_score": 20.96070541123588
           }
         },
         {
           "signal_date": "2023-12-31",
           "holding_from": "2023-12-31",
           "holding_to": "2024-01-31",
-          "return": 0.003986530919507618,
+          "return": 0.003986472490309558,
           "weights": {
             "EWD": 0.15,
             "EPI": 0.36000000000000004,
@@ -1609,9 +1609,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1292.2897670570762,
-              "return_68d": 0.02130200238446145,
-              "daily_volatility": 0.0004898912106067255
+              "score": 1292.5293116786293,
+              "return_68d": 0.021302273096062807,
+              "daily_volatility": 0.0004898488758483976
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1619,14 +1619,14 @@
               "return_68d": 0.0702609080440526,
               "daily_volatility": 0.009070619962483864
             },
-            "equity_solver_score": 31.046269648877267
+            "equity_solver_score": 31.046284817525432
           }
         },
         {
           "signal_date": "2024-01-31",
           "holding_from": "2024-01-31",
           "holding_to": "2024-02-29",
-          "return": 0.010401817924722584,
+          "return": 0.010401829633897573,
           "weights": {
             "EWL": 0.21000000000000002,
             "EPI": 0.24,
@@ -1650,9 +1650,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1371.898645938484,
-              "return_68d": 0.023439214891277427,
-              "daily_volatility": 0.0004984833245663082
+              "score": 1372.1766672210667,
+              "return_68d": 0.023439216983613287,
+              "daily_volatility": 0.0004984328261953033
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1660,14 +1660,14 @@
               "return_68d": 0.029950241520350085,
               "daily_volatility": 0.007631881789892131
             },
-            "equity_solver_score": 43.46982071259451
+            "equity_solver_score": 43.46984819438212
           }
         },
         {
           "signal_date": "2024-02-29",
           "holding_from": "2024-02-29",
           "holding_to": "2024-03-31",
-          "return": 0.0077980737873465985,
+          "return": 0.0077980703047362526,
           "weights": {
             "EIS": 0.21000000000000002,
             "EPHE": 0.27,
@@ -1691,24 +1691,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1325.7106666429054,
-              "return_68d": 0.020311024459542137,
-              "daily_volatility": 0.0004724034461960902
+              "score": 1325.86276474349,
+              "return_68d": 0.020311113205515596,
+              "daily_volatility": 0.0004723773609974252
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 23.48078510666947,
-              "return_68d": 0.023061827013622693,
-              "daily_volatility": 0.0038193924475914986
+              "score": 23.480644331264383,
+              "return_68d": 0.02306175020029899,
+              "daily_volatility": 0.003819397851443984
             },
-            "equity_solver_score": 43.83541354911304
+            "equity_solver_score": 43.83514638156758
           }
         },
         {
           "signal_date": "2024-03-31",
           "holding_from": "2024-03-31",
           "holding_to": "2024-04-30",
-          "return": -0.006328045908564239,
+          "return": -0.0063280373686347546,
           "weights": {
             "EWI": 0.18000000000000002,
             "EPHE": 0.18000000000000002,
@@ -1732,24 +1732,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2001.706034843647,
-              "return_68d": 0.016616684322588338,
-              "daily_volatility": 0.0003480210934800089
+              "score": 2001.394742305981,
+              "return_68d": 0.01661668286066842,
+              "daily_volatility": 0.00034804814912084425
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 56.104245214176316,
+              "score": 56.10430592010405,
               "return_68d": 0.04224837434886841,
-              "daily_volatility": 0.0033084327812758093
+              "daily_volatility": 0.0033084309747845064
             },
-            "equity_solver_score": 37.81334114997626
+            "equity_solver_score": 37.81345218780311
           }
         },
         {
           "signal_date": "2024-04-30",
           "holding_from": "2024-04-30",
           "holding_to": "2024-05-31",
-          "return": 0.02669634374414104,
+          "return": 0.02669631357958942,
           "weights": {
             "EWU": 0.21000000000000002,
             "EPI": 0.18000000000000002,
@@ -1773,24 +1773,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1555.63484874575,
-              "return_68d": 0.01295482629343736,
-              "daily_volatility": 0.00034889746533367977
+              "score": 1555.1509143974124,
+              "return_68d": 0.012954737746524003,
+              "daily_volatility": 0.000348950578522785
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 55.0552023262761,
-              "return_68d": 0.04319648561505929,
-              "daily_volatility": 0.003376584542110242
+              "score": 55.055565973584415,
+              "return_68d": 0.043196563028873536,
+              "daily_volatility": 0.0033765762532160216
             },
-            "equity_solver_score": 38.48566657242806
+            "equity_solver_score": 38.48581791627828
           }
         },
         {
           "signal_date": "2024-05-31",
           "holding_from": "2024-05-31",
           "holding_to": "2024-06-30",
-          "return": -0.009052073274345006,
+          "return": -0.009052049341146059,
           "weights": {
             "EWU": 0.42000000000000004,
             "EWS": 0.03,
@@ -1814,24 +1814,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2074.8444655355015,
-              "return_68d": 0.014966310483842227,
-              "daily_volatility": 0.00032454170851599367
+              "score": 2074.500108864163,
+              "return_68d": 0.014966663820729975,
+              "daily_volatility": 0.0003245724533641094
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 30.1227398858766,
-              "return_68d": 0.022467913588497757,
-              "daily_volatility": 0.0033210446877433237
+              "score": 30.122803580722106,
+              "return_68d": 0.02246791358849931,
+              "daily_volatility": 0.003321041117892021
             },
-            "equity_solver_score": 42.124952780009295
+            "equity_solver_score": 42.1249856286042
           }
         },
         {
           "signal_date": "2024-06-30",
           "holding_from": "2024-06-30",
           "holding_to": "2024-07-31",
-          "return": 0.015385622261692228,
+          "return": 0.01538566938930985,
           "weights": {
             "EWU": 0.27,
             "EWS": 0.18000000000000002,
@@ -1855,24 +1855,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2072.67369147048,
-              "return_68d": 0.015079552397974538,
-              "daily_volatility": 0.000325928819973848
+              "score": 2072.801851127006,
+              "return_68d": 0.015079465752802834,
+              "daily_volatility": 0.00032591781199102515
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 41.81553285027691,
-              "return_68d": 0.03407880763142068,
-              "daily_volatility": 0.003453775274939213
+              "score": 41.81559933539277,
+              "return_68d": 0.034078807631420904,
+              "daily_volatility": 0.0034537724964336914
             },
-            "equity_solver_score": 24.94277986364105
+            "equity_solver_score": 24.942736927891676
           }
         },
         {
           "signal_date": "2024-07-31",
           "holding_from": "2024-07-31",
           "holding_to": "2024-08-31",
-          "return": 0.02825901463883857,
+          "return": 0.028259103398647352,
           "weights": {
             "EWL": 0.3,
             "EWS": 0.21000000000000002,
@@ -1896,9 +1896,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2958.653100954424,
-              "return_68d": 0.01850664478228481,
-              "daily_volatility": 0.00030194913121234793
+              "score": 2958.220560033212,
+              "return_68d": 0.018506731113475672,
+              "daily_volatility": 0.00030197190706608354
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1906,14 +1906,14 @@
               "return_68d": 0.05352497267942935,
               "daily_volatility": 0.01068460647456619
             },
-            "equity_solver_score": 33.276798582670004
+            "equity_solver_score": 33.27689115478397
           }
         },
         {
           "signal_date": "2024-08-31",
           "holding_from": "2024-08-31",
           "holding_to": "2024-09-30",
-          "return": 0.010918652993918355,
+          "return": 0.01091847160792334,
           "weights": {
             "EWL": 0.44999999999999996,
             "EPHE": 0.09000000000000001,
@@ -1937,9 +1937,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2666.0190402955454,
-              "return_68d": 0.01974931591794027,
-              "daily_volatility": 0.00032849932040648514
+              "score": 2665.6628554306926,
+              "return_68d": 0.01974966115819532,
+              "daily_volatility": 0.0003285241146646967
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1947,14 +1947,14 @@
               "return_68d": 0.0721768587860332,
               "daily_volatility": 0.010236506643980616
             },
-            "equity_solver_score": 28.49844467633689
+            "equity_solver_score": 28.498544390758827
           }
         },
         {
           "signal_date": "2024-09-30",
           "holding_from": "2024-09-30",
           "holding_to": "2024-10-31",
-          "return": -0.02590587181818134,
+          "return": -0.025905709563875993,
           "weights": {
             "EWK": 0.27,
             "EPHE": 0.33,
@@ -1978,9 +1978,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2030.9243950485932,
-              "return_68d": 0.01969719305539752,
-              "daily_volatility": 0.000375892269823629
+              "score": 2030.521810778466,
+              "return_68d": 0.01969684973564556,
+              "daily_volatility": 0.0003759262954796275
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -1988,14 +1988,14 @@
               "return_68d": 0.1272086075900638,
               "daily_volatility": 0.009193513768816875
             },
-            "equity_solver_score": 34.37155993827407
+            "equity_solver_score": 34.37154871117213
           }
         },
         {
           "signal_date": "2024-10-31",
           "holding_from": "2024-10-31",
           "holding_to": "2024-11-30",
-          "return": 0.023758505044525823,
+          "return": 0.023758464494235763,
           "weights": {
             "EWC": 0.18000000000000002,
             "THD": 0.24,
@@ -2019,9 +2019,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1490.1625800967279,
-              "return_68d": 0.015553359707269232,
-              "daily_volatility": 0.0003903546933225586
+              "score": 1490.1164021218556,
+              "return_68d": 0.015553697776805153,
+              "daily_volatility": 0.00039036495407036793
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2029,14 +2029,14 @@
               "return_68d": 0.14902773374585965,
               "daily_volatility": 0.008344054099088534
             },
-            "equity_solver_score": 25.185732572229508
+            "equity_solver_score": 25.185671630431493
           }
         },
         {
           "signal_date": "2024-11-30",
           "holding_from": "2024-11-30",
           "holding_to": "2024-12-31",
-          "return": -0.008494133560406413,
+          "return": -0.008494212659898793,
           "weights": {
             "EWC": 0.21000000000000002,
             "EWS": 0.21000000000000002,
@@ -2060,24 +2060,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1772.507041344977,
-              "return_68d": 0.013788256876990701,
-              "daily_volatility": 0.00033713197426469237
+              "score": 1772.6792896085892,
+              "return_68d": 0.013788509847773023,
+              "daily_volatility": 0.0003371186617552822
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 55.43012056185638,
-              "return_68d": 0.06759667917628209,
-              "daily_volatility": 0.004185380311752127
+              "score": 55.43015673327896,
+              "return_68d": 0.06759667917628231,
+              "daily_volatility": 0.0041853789334743005
             },
-            "equity_solver_score": 41.94419352337968
+            "equity_solver_score": 41.94414386989456
           }
         },
         {
           "signal_date": "2024-12-31",
           "holding_from": "2024-12-31",
           "holding_to": "2025-01-31",
-          "return": 0.02549760430109176,
+          "return": 0.025497570923042664,
           "weights": {
             "EIS": 0.36000000000000004,
             "ASHR": 0.06,
@@ -2101,24 +2101,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1859.619576843567,
-              "return_68d": 0.011719456861944089,
-              "daily_volatility": 0.0003035967453089375
+              "score": 1859.915587330761,
+              "return_68d": 0.01171962637805568,
+              "daily_volatility": 0.00030357476178519485
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 76.228136856528,
-              "return_68d": 0.09734817656790318,
-              "daily_volatility": 0.004248553499227303
+              "score": 76.22822408635018,
+              "return_68d": 0.09734817656790273,
+              "daily_volatility": 0.004248551052234309
             },
-            "equity_solver_score": 31.99283113289063
+            "equity_solver_score": 31.992864288507914
           }
         },
         {
           "signal_date": "2025-01-31",
           "holding_from": "2025-01-31",
           "holding_to": "2025-02-28",
-          "return": -0.0015613733271527962,
+          "return": -0.0015613508621881273,
           "weights": {
             "EIS": 0.27,
             "EWS": 0.12,
@@ -2142,24 +2142,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2775.1469576649906,
-              "return_68d": 0.013987096666325805,
-              "daily_volatility": 0.0002713421184232891
+              "score": 2775.3388285586434,
+              "return_68d": 0.01398718026421042,
+              "daily_volatility": 0.0002713335424087031
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 35.75577518532624,
-              "return_68d": 0.05658646544749368,
-              "daily_volatility": 0.004792073670024209
+              "score": 35.75579272439138,
+              "return_68d": 0.05658646544749346,
+              "daily_volatility": 0.004792072477740496
             },
-            "equity_solver_score": 34.78981246205616
+            "equity_solver_score": 34.78980633384693
           }
         },
         {
           "signal_date": "2025-02-28",
           "holding_from": "2025-02-28",
           "holding_to": "2025-03-31",
-          "return": 0.015609423368344259,
+          "return": 0.0156094053548568,
           "weights": {
             "EWU": 0.27,
             "EWS": 0.06,
@@ -2183,24 +2183,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3049.9697623960797,
-              "return_68d": 0.015298398174484973,
-              "daily_volatility": 0.0002706011016921408
+              "score": 3049.2524312833416,
+              "return_68d": 0.015298735304546618,
+              "daily_volatility": 0.00027063589392585904
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 19.10687027510214,
-              "return_68d": 0.026272661237919825,
-              "daily_volatility": 0.0045269157970994865
+              "score": 19.106887806435857,
+              "return_68d": 0.026272661237919603,
+              "daily_volatility": 0.004526913664291807
             },
-            "equity_solver_score": 33.7865963763437
+            "equity_solver_score": 33.786626001095065
           }
         },
         {
           "signal_date": "2025-03-31",
           "holding_from": "2025-03-31",
           "holding_to": "2025-04-30",
-          "return": 0.019261067145330088,
+          "return": 0.019261081551178283,
           "weights": {
             "NORW": 0.27,
             "EWS": 0.12,
@@ -2224,9 +2224,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3174.387078158771,
-              "return_68d": 0.014806839609035505,
-              "daily_volatility": 0.00026097935384937303
+              "score": 3173.2061085342357,
+              "return_68d": 0.014806757827151351,
+              "daily_volatility": 0.00026102720544290037
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2234,14 +2234,14 @@
               "return_68d": 0.20429666999848228,
               "daily_volatility": 0.00797248176303857
             },
-            "equity_solver_score": 44.728954884500446
+            "equity_solver_score": 44.72901304052219
           }
         },
         {
           "signal_date": "2025-04-30",
           "holding_from": "2025-04-30",
           "holding_to": "2025-05-31",
-          "return": 0.02874030155239672,
+          "return": 0.028740335922036626,
           "weights": {
             "EWP": 0.27,
             "EPHE": 0.21000000000000002,
@@ -2265,9 +2265,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1715.1362269994834,
-              "return_68d": 0.013252711528994654,
-              "daily_volatility": 0.00033604774882278483
+              "score": 1714.809827630821,
+              "return_68d": 0.013252796311197024,
+              "daily_volatility": 0.0003360808064614092
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2275,14 +2275,14 @@
               "return_68d": 0.19392366371194458,
               "daily_volatility": 0.012249977469177883
             },
-            "equity_solver_score": 11.756708058857303
+            "equity_solver_score": 11.756702629240582
           }
         },
         {
           "signal_date": "2025-05-31",
           "holding_from": "2025-05-31",
           "holding_to": "2025-06-30",
-          "return": 0.02084336136276471,
+          "return": 0.020843317278500348,
           "weights": {
             "EWK": 0.27,
             "EPI": 0.21000000000000002,
@@ -2306,9 +2306,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1598.6369564406914,
-              "return_68d": 0.012005202849139751,
-              "daily_volatility": 0.00033139379341205223
+              "score": 1598.6075025411005,
+              "return_68d": 0.012005368233372504,
+              "daily_volatility": 0.00033139911655405733
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2316,14 +2316,14 @@
               "return_68d": 0.12137112009457507,
               "daily_volatility": 0.014818989384078175
             },
-            "equity_solver_score": 13.44682208166383
+            "equity_solver_score": 13.446814323472799
           }
         },
         {
           "signal_date": "2025-06-30",
           "holding_from": "2025-06-30",
           "holding_to": "2025-07-31",
-          "return": 0.00813518815593774,
+          "return": 0.008135207772274401,
           "weights": {
             "EWC": 0.27,
             "EWY": 0.15,
@@ -2347,9 +2347,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1973.8586725464988,
-              "return_68d": 0.013056844881426555,
-              "daily_volatility": 0.00031093640590853627
+              "score": 1974.1777742559907,
+              "return_68d": 0.013056682200529801,
+              "daily_volatility": 0.0003109093445174083
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2357,14 +2357,14 @@
               "return_68d": 0.0945814832185643,
               "daily_volatility": 0.015267355211075063
             },
-            "equity_solver_score": 13.179272224750893
+            "equity_solver_score": 13.179276654706477
           }
         },
         {
           "signal_date": "2025-07-31",
           "holding_from": "2025-07-31",
           "holding_to": "2025-08-31",
-          "return": 0.033977105400686325,
+          "return": 0.03397710559284281,
           "weights": {
             "EWC": 0.33,
             "EWS": 0.21000000000000002,
@@ -2388,9 +2388,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3720.876404922836,
-              "return_68d": 0.014608833349522898,
-              "daily_volatility": 0.00023944514043429364
+              "score": 3720.9323484937504,
+              "return_68d": 0.014608421308886177,
+              "daily_volatility": 0.00023943998743019876
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2398,14 +2398,14 @@
               "return_68d": 0.016763786362738564,
               "daily_volatility": 0.004877647340228298
             },
-            "equity_solver_score": 61.81057025129562
+            "equity_solver_score": 61.81055138289875
           }
         },
         {
           "signal_date": "2025-08-31",
           "holding_from": "2025-08-31",
           "holding_to": "2025-09-30",
-          "return": 0.045376864741884446,
+          "return": 0.04537688413491738,
           "weights": {
             "EWC": 0.33,
             "ASHR": 0.18000000000000002,
@@ -2429,9 +2429,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3842.530773520775,
-              "return_68d": 0.015224710067204272,
-              "daily_volatility": 0.0002405031291384816
+              "score": 3842.41265468031,
+              "return_68d": 0.015224464817077843,
+              "daily_volatility": 0.00024050490342752463
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2446,7 +2446,7 @@
           "signal_date": "2025-09-30",
           "holding_from": "2025-09-30",
           "holding_to": "2025-10-31",
-          "return": 0.006510676286706532,
+          "return": 0.006510676355384288,
           "weights": {
             "EWC": 0.18000000000000002,
             "EWS": 0.15,
@@ -2470,9 +2470,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3183.3573997231983,
-              "return_68d": 0.013897369377402935,
-              "daily_volatility": 0.0002525367327389771
+              "score": 3183.2257930617843,
+              "return_68d": 0.013897288493156301,
+              "daily_volatility": 0.0002525412239671385
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2487,7 +2487,7 @@
           "signal_date": "2025-10-31",
           "holding_from": "2025-10-31",
           "holding_to": "2025-11-30",
-          "return": 0.0073189812577852545,
+          "return": 0.007318952291934391,
           "weights": {
             "EWP": 0.36000000000000004,
             "EWY": 0.12,
@@ -2511,9 +2511,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3144.81759152437,
-              "return_68d": 0.0133039483571471,
-              "daily_volatility": 0.0002486318083256863
+              "score": 3145.238815441836,
+              "return_68d": 0.013304112667961165,
+              "daily_volatility": 0.00024861668154516975
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2521,14 +2521,14 @@
               "return_68d": 0.025818163456099663,
               "daily_volatility": 0.004185620353409227
             },
-            "equity_solver_score": 36.88661450427979
+            "equity_solver_score": 36.88657273955496
           }
         },
         {
           "signal_date": "2025-11-30",
           "holding_from": "2025-11-30",
           "holding_to": "2025-12-31",
-          "return": 0.00971772481059451,
+          "return": 0.009717752733545608,
           "weights": {
             "EWC": 0.3,
             "EWY": 0.03,
@@ -2552,9 +2552,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3360.166095422503,
-              "return_68d": 0.012310011154036404,
-              "daily_volatility": 0.00023142806646826573
+              "score": 3360.10213592426,
+              "return_68d": 0.012309849804197137,
+              "daily_volatility": 0.00023142876179366346
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2562,14 +2562,14 @@
               "return_68d": 0.032199066542682564,
               "daily_volatility": 0.0034417659717968616
             },
-            "equity_solver_score": 25.993299817703623
+            "equity_solver_score": 25.99325582911949
           }
         },
         {
           "signal_date": "2025-12-31",
           "holding_from": "2025-12-31",
           "holding_to": "2026-01-31",
-          "return": 0.015073148441817855,
+          "return": 0.01507314851240166,
           "weights": {
             "EWP": 0.33,
             "EIDO": 0.18000000000000002,
@@ -2593,9 +2593,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2986.9687853519804,
-              "return_68d": 0.011805938818031603,
-              "daily_volatility": 0.00024041384017343628
+              "score": 2986.7362781122756,
+              "return_68d": 0.011805858994778928,
+              "daily_volatility": 0.00024042239112912787
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2603,14 +2603,14 @@
               "return_68d": 0.016108375486238113,
               "daily_volatility": 0.002934486611688108
             },
-            "equity_solver_score": 37.518752675562546
+            "equity_solver_score": 37.51868193562114
           }
         },
         {
           "signal_date": "2026-01-31",
           "holding_from": "2026-01-31",
           "holding_to": "2026-02-28",
-          "return": 0.010717711644492178,
+          "return": 0.010717711709867404,
           "weights": {
             "EWO": 0.27,
             "EWY": 0.0,
@@ -2634,9 +2634,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3388.514423124217,
-              "return_68d": 0.011746369020734004,
-              "daily_volatility": 0.00022515093816620992
+              "score": 3387.6292925120733,
+              "return_68d": 0.011746369954829028,
+              "daily_volatility": 0.00022518036350188079
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2644,14 +2644,14 @@
               "return_68d": 0.17936284363518595,
               "daily_volatility": 0.018570361878340644
             },
-            "equity_solver_score": 70.44310814118286
+            "equity_solver_score": 70.44312606191608
           }
         },
         {
           "signal_date": "2026-02-28",
           "holding_from": "2026-02-28",
           "holding_to": "2026-03-31",
-          "return": -0.054094649548722396,
+          "return": -0.0540946307351194,
           "weights": {
             "EWU": 0.27,
             "THD": 0.12,
@@ -2675,9 +2675,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3928.234173414248,
-              "return_68d": 0.01283219198974983,
-              "daily_volatility": 0.00021850381607023303
+              "score": 3927.5972084046402,
+              "return_68d": 0.012831871605758494,
+              "daily_volatility": 0.00021851882480422653
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -2685,7 +2685,7 @@
               "return_68d": 0.2922398613938657,
               "daily_volatility": 0.021905712302181475
             },
-            "equity_solver_score": 72.11203496945224
+            "equity_solver_score": 72.11204343749723
           }
         },
         {
@@ -2716,9 +2716,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1854.3830009102674,
-              "return_68d": 0.009417579803574938,
-              "daily_volatility": 0.00027269026060847097
+              "score": 1854.2637693611127,
+              "return_68d": 0.009417739295417782,
+              "daily_volatility": 0.0002727013284750259
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2726,7 +2726,7 @@
               "return_68d": 0.023468336065797235,
               "daily_volatility": 0.00432318710824364
             },
-            "equity_solver_score": 30.794174730771598
+            "equity_solver_score": 30.794174730771587
           }
         },
         {
@@ -2757,9 +2757,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1948.7884466722517,
-              "return_68d": 0.009745974399841817,
-              "daily_volatility": 0.0002705779043399902
+              "score": 1948.8493359508507,
+              "return_68d": 0.009746212874160776,
+              "daily_volatility": 0.000270576970856606
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2798,9 +2798,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1582.395274428739,
-              "return_68d": 0.009154227436011686,
-              "daily_volatility": 0.00029106563030603124
+              "score": 1582.5077676641386,
+              "return_68d": 0.00915422743601213,
+              "daily_volatility": 0.00029105528163826026
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2815,7 +2815,7 @@
           "signal_date": "2026-06-30",
           "holding_from": "2026-06-30",
           "holding_to": "2026-07-31",
-          "return": 0.02492141103277288,
+          "return": 0.024921429611475775,
           "weights": {
             "EWO": 0.33,
             "EWS": 0.27,
@@ -2839,9 +2839,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1945.5117160802122,
-              "return_68d": 0.011430052790344591,
-              "daily_volatility": 0.00029315057048214974
+              "score": 1945.7382889840715,
+              "return_68d": 0.01143013198135856,
+              "daily_volatility": 0.00029313450738987026
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2856,7 +2856,7 @@
           "signal_date": "2026-07-31",
           "holding_from": "2026-07-31",
           "holding_to": "2026-08-31",
-          "return": 0.031749795492566235,
+          "return": 0.03174975839291051,
           "weights": {
             "EIRL": 0.24,
             "EWS": 0.36000000000000004,
@@ -2880,9 +2880,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1798.090835441179,
-              "return_68d": 0.01092700252123957,
-              "daily_volatility": 0.0002981851990866981
+              "score": 1798.5106275930468,
+              "return_68d": 0.010927080532250555,
+              "daily_volatility": 0.00029815144627958645
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2897,7 +2897,7 @@
           "signal_date": "2026-08-31",
           "holding_from": "2026-08-31",
           "holding_to": "2026-09-30",
-          "return": -0.006538256153890629,
+          "return": -0.006538237701731868,
           "weights": {
             "EIRL": 0.27,
             "EWS": 0.27,
@@ -2921,9 +2921,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1889.4438274220727,
-              "return_68d": 0.011124036943596982,
-              "daily_volatility": 0.00029348224308340927
+              "score": 1889.700776576896,
+              "return_68d": 0.011123801879349582,
+              "daily_volatility": 0.00029345920051778373
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2962,9 +2962,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 853.0613896916087,
-              "return_68d": 0.006659041768282359,
-              "daily_volatility": 0.0003383578888026215
+              "score": 853.1494579361711,
+              "return_68d": 0.006659041768283025,
+              "daily_volatility": 0.0003383404143918981
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -2972,7 +2972,7 @@
               "return_68d": 0.008412189461688202,
               "daily_volatility": 0.0031623870608363147
             },
-            "equity_solver_score": 28.95537911732425
+            "equity_solver_score": 28.955379117324256
           }
         },
         {
@@ -3003,9 +3003,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 992.9863288715371,
-              "return_68d": 0.009171224167245029,
-              "daily_volatility": 0.00036780524693035346
+              "score": 993.0084949004806,
+              "return_68d": 0.009171146229553173,
+              "daily_volatility": 0.00036779958398170173
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -3013,7 +3013,7 @@
               "return_68d": 0.013986000461364334,
               "daily_volatility": 0.0032870471102440313
             },
-            "equity_solver_score": 31.95449303848643
+            "equity_solver_score": 31.954493038486422
           }
         }
       ]
@@ -3021,12 +3021,12 @@
     "solver_10_40": {
       "metrics_common_period": {
         "months": 224,
-        "total_return": 1.4260593281143183,
-        "cagr": 0.048623820179532595,
-        "volatility": 0.1194415145513088,
-        "sharpe_zero_rf": 0.45859417793924473,
-        "max_drawdown": -0.3909845732338798,
-        "ulcer_index": 9.758783399493613,
+        "total_return": 1.4260588497665054,
+        "cagr": 0.048623809103216065,
+        "volatility": 0.11944152766060621,
+        "sharpe_zero_rf": 0.4585940525633336,
+        "max_drawdown": -0.39098488387852137,
+        "ulcer_index": 9.75879248016582,
         "monthly_win_rate": 0.5803571428571429,
         "avg_monthly_turnover": 0.4147533632286996
       },
@@ -3036,7 +3036,7 @@
           "signal_date": "2023-11-30",
           "holding_from": "2023-11-30",
           "holding_to": "2023-12-31",
-          "return": 0.03187065567579587,
+          "return": 0.03187065336159499,
           "weights": {
             "EWP": 0.24,
             "EPI": 0.24,
@@ -3060,9 +3060,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1460.6886411336832,
-              "return_68d": 0.01647342585106082,
-              "daily_volatility": 0.00040567810586766915
+              "score": 1460.5990504695133,
+              "return_68d": 0.01647323712660298,
+              "daily_volatility": 0.0004056882464220836
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3070,14 +3070,14 @@
               "return_68d": 0.06128756549010239,
               "daily_volatility": 0.007635850193276623
             },
-            "equity_solver_score": 15.205602940537828
+            "equity_solver_score": 15.205574349673109
           }
         },
         {
           "signal_date": "2023-12-31",
           "holding_from": "2023-12-31",
           "holding_to": "2024-01-31",
-          "return": -0.00011390538290656114,
+          "return": -0.00011397842526915261,
           "weights": {
             "EWD": 0.18000000000000002,
             "EPI": 0.24,
@@ -3101,9 +3101,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1292.2897670570762,
-              "return_68d": 0.02130200238446145,
-              "daily_volatility": 0.0004898912106067255
+              "score": 1292.5293116786293,
+              "return_68d": 0.021302273096062807,
+              "daily_volatility": 0.0004898488758483976
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3111,14 +3111,14 @@
               "return_68d": 0.0702609080440526,
               "daily_volatility": 0.009070619962483864
             },
-            "equity_solver_score": 29.410459430104943
+            "equity_solver_score": 29.410484633618992
           }
         },
         {
           "signal_date": "2024-01-31",
           "holding_from": "2024-01-31",
           "holding_to": "2024-02-29",
-          "return": 0.011730738937854328,
+          "return": 0.011730750647029317,
           "weights": {
             "EWL": 0.18000000000000002,
             "EPI": 0.24,
@@ -3142,9 +3142,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1371.898645938484,
-              "return_68d": 0.023439214891277427,
-              "daily_volatility": 0.0004984833245663082
+              "score": 1372.1766672210667,
+              "return_68d": 0.023439216983613287,
+              "daily_volatility": 0.0004984328261953033
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3152,14 +3152,14 @@
               "return_68d": 0.029950241520350085,
               "daily_volatility": 0.007631881789892131
             },
-            "equity_solver_score": 43.42577173412186
+            "equity_solver_score": 43.42579313906117
           }
         },
         {
           "signal_date": "2024-02-29",
           "holding_from": "2024-02-29",
           "holding_to": "2024-03-31",
-          "return": 0.011043353703032697,
+          "return": 0.01104335620002509,
           "weights": {
             "EIS": 0.21000000000000002,
             "EPHE": 0.24,
@@ -3183,24 +3183,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1325.7106666429054,
-              "return_68d": 0.020311024459542137,
-              "daily_volatility": 0.0004724034461960902
+              "score": 1325.86276474349,
+              "return_68d": 0.020311113205515596,
+              "daily_volatility": 0.0004723773609974252
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 23.48078510666947,
-              "return_68d": 0.023061827013622693,
-              "daily_volatility": 0.0038193924475914986
+              "score": 23.480644331264383,
+              "return_68d": 0.02306175020029899,
+              "daily_volatility": 0.003819397851443984
             },
-            "equity_solver_score": 43.68305301247592
+            "equity_solver_score": 43.68282715299942
           }
         },
         {
           "signal_date": "2024-03-31",
           "holding_from": "2024-03-31",
           "holding_to": "2024-04-30",
-          "return": -0.006328045908564239,
+          "return": -0.0063280373686347546,
           "weights": {
             "EWI": 0.18000000000000002,
             "EPHE": 0.18000000000000002,
@@ -3224,24 +3224,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2001.706034843647,
-              "return_68d": 0.016616684322588338,
-              "daily_volatility": 0.0003480210934800089
+              "score": 2001.394742305981,
+              "return_68d": 0.01661668286066842,
+              "daily_volatility": 0.00034804814912084425
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 56.104245214176316,
+              "score": 56.10430592010405,
               "return_68d": 0.04224837434886841,
-              "daily_volatility": 0.0033084327812758093
+              "daily_volatility": 0.0033084309747845064
             },
-            "equity_solver_score": 37.81334114997626
+            "equity_solver_score": 37.81345218780311
           }
         },
         {
           "signal_date": "2024-04-30",
           "holding_from": "2024-04-30",
           "holding_to": "2024-05-31",
-          "return": 0.02669634374414104,
+          "return": 0.02669631357958942,
           "weights": {
             "EWU": 0.21000000000000002,
             "EPI": 0.18000000000000002,
@@ -3265,24 +3265,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1555.63484874575,
-              "return_68d": 0.01295482629343736,
-              "daily_volatility": 0.00034889746533367977
+              "score": 1555.1509143974124,
+              "return_68d": 0.012954737746524003,
+              "daily_volatility": 0.000348950578522785
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 55.0552023262761,
-              "return_68d": 0.04319648561505929,
-              "daily_volatility": 0.003376584542110242
+              "score": 55.055565973584415,
+              "return_68d": 0.043196563028873536,
+              "daily_volatility": 0.0033765762532160216
             },
-            "equity_solver_score": 38.48566657242806
+            "equity_solver_score": 38.48581791627828
           }
         },
         {
           "signal_date": "2024-05-31",
           "holding_from": "2024-05-31",
           "holding_to": "2024-06-30",
-          "return": -0.008922824707725832,
+          "return": -0.008922833735545099,
           "weights": {
             "EWU": 0.24,
             "EWS": 0.15,
@@ -3306,24 +3306,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2074.8444655355015,
-              "return_68d": 0.014966310483842227,
-              "daily_volatility": 0.00032454170851599367
+              "score": 2074.500108864163,
+              "return_68d": 0.014966663820729975,
+              "daily_volatility": 0.0003245724533641094
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 30.1227398858766,
-              "return_68d": 0.022467913588497757,
-              "daily_volatility": 0.0033210446877433237
+              "score": 30.122803580722106,
+              "return_68d": 0.02246791358849931,
+              "daily_volatility": 0.003321041117892021
             },
-            "equity_solver_score": 40.226854756484144
+            "equity_solver_score": 40.226952555218084
           }
         },
         {
           "signal_date": "2024-06-30",
           "holding_from": "2024-06-30",
           "holding_to": "2024-07-31",
-          "return": 0.014136595042122852,
+          "return": 0.014136633182411509,
           "weights": {
             "EWU": 0.18000000000000002,
             "EWS": 0.21000000000000002,
@@ -3347,24 +3347,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2072.67369147048,
-              "return_68d": 0.015079552397974538,
-              "daily_volatility": 0.000325928819973848
+              "score": 2072.801851127006,
+              "return_68d": 0.015079465752802834,
+              "daily_volatility": 0.00032591781199102515
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 41.81553285027691,
-              "return_68d": 0.03407880763142068,
-              "daily_volatility": 0.003453775274939213
+              "score": 41.81559933539277,
+              "return_68d": 0.034078807631420904,
+              "daily_volatility": 0.0034537724964336914
             },
-            "equity_solver_score": 23.045893247094124
+            "equity_solver_score": 23.045879638895336
           }
         },
         {
           "signal_date": "2024-07-31",
           "holding_from": "2024-07-31",
           "holding_to": "2024-08-31",
-          "return": 0.025788057958101292,
+          "return": 0.02578814298450763,
           "weights": {
             "EWL": 0.24,
             "EWS": 0.24,
@@ -3388,9 +3388,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2958.653100954424,
-              "return_68d": 0.01850664478228481,
-              "daily_volatility": 0.00030194913121234793
+              "score": 2958.220560033212,
+              "return_68d": 0.018506731113475672,
+              "daily_volatility": 0.00030197190706608354
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3398,14 +3398,14 @@
               "return_68d": 0.05352497267942935,
               "daily_volatility": 0.01068460647456619
             },
-            "equity_solver_score": 29.592403551737373
+            "equity_solver_score": 29.592501681537783
           }
         },
         {
           "signal_date": "2024-08-31",
           "holding_from": "2024-08-31",
           "holding_to": "2024-09-30",
-          "return": 0.025152176587145057,
+          "return": 0.02515203812640301,
           "weights": {
             "EWL": 0.24,
             "EPHE": 0.24,
@@ -3429,9 +3429,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2666.0190402955454,
-              "return_68d": 0.01974931591794027,
-              "daily_volatility": 0.00032849932040648514
+              "score": 2665.6628554306926,
+              "return_68d": 0.01974966115819532,
+              "daily_volatility": 0.0003285241146646967
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3439,14 +3439,14 @@
               "return_68d": 0.0721768587860332,
               "daily_volatility": 0.010236506643980616
             },
-            "equity_solver_score": 23.769936481094454
+            "equity_solver_score": 23.769987749749543
           }
         },
         {
           "signal_date": "2024-09-30",
           "holding_from": "2024-09-30",
           "holding_to": "2024-10-31",
-          "return": -0.014229414563363518,
+          "return": -0.014229242139457084,
           "weights": {
             "EWK": 0.24,
             "EPHE": 0.24,
@@ -3470,9 +3470,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2030.9243950485932,
-              "return_68d": 0.01969719305539752,
-              "daily_volatility": 0.000375892269823629
+              "score": 2030.521810778466,
+              "return_68d": 0.01969684973564556,
+              "daily_volatility": 0.0003759262954796275
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3480,14 +3480,14 @@
               "return_68d": 0.1272086075900638,
               "daily_volatility": 0.009193513768816875
             },
-            "equity_solver_score": 30.234634926976984
+            "equity_solver_score": 30.234620519582474
           }
         },
         {
           "signal_date": "2024-10-31",
           "holding_from": "2024-10-31",
           "holding_to": "2024-11-30",
-          "return": 0.01756773361181,
+          "return": 0.01756768262814483,
           "weights": {
             "EWC": 0.12,
             "THD": 0.24,
@@ -3511,9 +3511,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1490.1625800967279,
-              "return_68d": 0.015553359707269232,
-              "daily_volatility": 0.0003903546933225586
+              "score": 1490.1164021218556,
+              "return_68d": 0.015553697776805153,
+              "daily_volatility": 0.00039036495407036793
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3521,14 +3521,14 @@
               "return_68d": 0.14902773374585965,
               "daily_volatility": 0.008344054099088534
             },
-            "equity_solver_score": 23.921179852394168
+            "equity_solver_score": 23.921148772748758
           }
         },
         {
           "signal_date": "2024-11-30",
           "holding_from": "2024-11-30",
           "holding_to": "2024-12-31",
-          "return": -0.002450264644800272,
+          "return": -0.002450335965671893,
           "weights": {
             "EWC": 0.12,
             "EWS": 0.18000000000000002,
@@ -3552,24 +3552,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1772.507041344977,
-              "return_68d": 0.013788256876990701,
-              "daily_volatility": 0.00033713197426469237
+              "score": 1772.6792896085892,
+              "return_68d": 0.013788509847773023,
+              "daily_volatility": 0.0003371186617552822
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 55.43012056185638,
-              "return_68d": 0.06759667917628209,
-              "daily_volatility": 0.004185380311752127
+              "score": 55.43015673327896,
+              "return_68d": 0.06759667917628231,
+              "daily_volatility": 0.0041853789334743005
             },
-            "equity_solver_score": 38.6172017832314
+            "equity_solver_score": 38.617131687040484
           }
         },
         {
           "signal_date": "2024-12-31",
           "holding_from": "2024-12-31",
           "holding_to": "2025-01-31",
-          "return": 0.02467187241985429,
+          "return": 0.024671840391321972,
           "weights": {
             "EIS": 0.24,
             "ASHR": 0.06,
@@ -3593,24 +3593,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1859.619576843567,
-              "return_68d": 0.011719456861944089,
-              "daily_volatility": 0.0003035967453089375
+              "score": 1859.915587330761,
+              "return_68d": 0.01171962637805568,
+              "daily_volatility": 0.00030357476178519485
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 76.228136856528,
-              "return_68d": 0.09734817656790318,
-              "daily_volatility": 0.004248553499227303
+              "score": 76.22822408635018,
+              "return_68d": 0.09734817656790273,
+              "daily_volatility": 0.004248551052234309
             },
-            "equity_solver_score": 25.745151258757563
+            "equity_solver_score": 25.74516060986081
           }
         },
         {
           "signal_date": "2025-01-31",
           "holding_from": "2025-01-31",
           "holding_to": "2025-02-28",
-          "return": -9.077532555247915e-05,
+          "return": -9.07584774814575e-05,
           "weights": {
             "EIS": 0.24,
             "EWS": 0.15,
@@ -3634,24 +3634,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2775.1469576649906,
-              "return_68d": 0.013987096666325805,
-              "daily_volatility": 0.0002713421184232891
+              "score": 2775.3388285586434,
+              "return_68d": 0.01398718026421042,
+              "daily_volatility": 0.0002713335424087031
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 35.75577518532624,
-              "return_68d": 0.05658646544749368,
-              "daily_volatility": 0.004792073670024209
+              "score": 35.75579272439138,
+              "return_68d": 0.05658646544749346,
+              "daily_volatility": 0.004792072477740496
             },
-            "equity_solver_score": 34.7010494393746
+            "equity_solver_score": 34.70104781965343
           }
         },
         {
           "signal_date": "2025-02-28",
           "holding_from": "2025-02-28",
           "holding_to": "2025-03-31",
-          "return": 0.018354150906432134,
+          "return": 0.01835413553516152,
           "weights": {
             "EWU": 0.24,
             "EWS": 0.06,
@@ -3675,24 +3675,24 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3049.9697623960797,
-              "return_68d": 0.015298398174484973,
-              "daily_volatility": 0.0002706011016921408
+              "score": 3049.2524312833416,
+              "return_68d": 0.015298735304546618,
+              "daily_volatility": 0.00027063589392585904
             },
             "gold_usd": {
               "ticker": "UUP",
-              "score": 19.10687027510214,
-              "return_68d": 0.026272661237919825,
-              "daily_volatility": 0.0045269157970994865
+              "score": 19.106887806435857,
+              "return_68d": 0.026272661237919603,
+              "daily_volatility": 0.004526913664291807
             },
-            "equity_solver_score": 33.75954958030332
+            "equity_solver_score": 33.759572561629675
           }
         },
         {
           "signal_date": "2025-03-31",
           "holding_from": "2025-03-31",
           "holding_to": "2025-04-30",
-          "return": 0.020911079143199778,
+          "return": 0.020911093549047972,
           "weights": {
             "NORW": 0.24,
             "EWS": 0.12,
@@ -3716,9 +3716,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3174.387078158771,
-              "return_68d": 0.014806839609035505,
-              "daily_volatility": 0.00026097935384937303
+              "score": 3173.2061085342357,
+              "return_68d": 0.014806757827151351,
+              "daily_volatility": 0.00026102720544290037
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3726,14 +3726,14 @@
               "return_68d": 0.20429666999848228,
               "daily_volatility": 0.00797248176303857
             },
-            "equity_solver_score": 44.4402345058589
+            "equity_solver_score": 44.44029376247147
           }
         },
         {
           "signal_date": "2025-04-30",
           "holding_from": "2025-04-30",
           "holding_to": "2025-05-31",
-          "return": 0.027109187652787428,
+          "return": 0.027109222022427337,
           "weights": {
             "EWP": 0.24,
             "EPHE": 0.21000000000000002,
@@ -3757,9 +3757,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1715.1362269994834,
-              "return_68d": 0.013252711528994654,
-              "daily_volatility": 0.00033604774882278483
+              "score": 1714.809827630821,
+              "return_68d": 0.013252796311197024,
+              "daily_volatility": 0.0003360808064614092
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3767,14 +3767,14 @@
               "return_68d": 0.19392366371194458,
               "daily_volatility": 0.012249977469177883
             },
-            "equity_solver_score": 11.750353433674844
+            "equity_solver_score": 11.750347113543572
           }
         },
         {
           "signal_date": "2025-05-31",
           "holding_from": "2025-05-31",
           "holding_to": "2025-06-30",
-          "return": 0.023198280576981277,
+          "return": 0.02319822833311349,
           "weights": {
             "EWK": 0.24,
             "EPI": 0.18000000000000002,
@@ -3798,9 +3798,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1598.6369564406914,
-              "return_68d": 0.012005202849139751,
-              "daily_volatility": 0.00033139379341205223
+              "score": 1598.6075025411005,
+              "return_68d": 0.012005368233372504,
+              "daily_volatility": 0.00033139911655405733
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3808,14 +3808,14 @@
               "return_68d": 0.12137112009457507,
               "daily_volatility": 0.014818989384078175
             },
-            "equity_solver_score": 12.933150843077255
+            "equity_solver_score": 12.933145081593898
           }
         },
         {
           "signal_date": "2025-06-30",
           "holding_from": "2025-06-30",
           "holding_to": "2025-07-31",
-          "return": 0.007940116076896092,
+          "return": 0.007940135693232753,
           "weights": {
             "EWC": 0.24,
             "EWY": 0.15,
@@ -3839,9 +3839,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1973.8586725464988,
-              "return_68d": 0.013056844881426555,
-              "daily_volatility": 0.00031093640590853627
+              "score": 1974.1777742559907,
+              "return_68d": 0.013056682200529801,
+              "daily_volatility": 0.0003109093445174083
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3849,14 +3849,14 @@
               "return_68d": 0.0945814832185643,
               "daily_volatility": 0.015267355211075063
             },
-            "equity_solver_score": 13.174888283578284
+            "equity_solver_score": 13.174892579972855
           }
         },
         {
           "signal_date": "2025-07-31",
           "holding_from": "2025-07-31",
           "holding_to": "2025-08-31",
-          "return": 0.037089356651910765,
+          "return": 0.03708935684406724,
           "weights": {
             "EWC": 0.24,
             "EWS": 0.24,
@@ -3880,9 +3880,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3720.876404922836,
-              "return_68d": 0.014608833349522898,
-              "daily_volatility": 0.00023944514043429364
+              "score": 3720.9323484937504,
+              "return_68d": 0.014608421308886177,
+              "daily_volatility": 0.00023943998743019876
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -3890,14 +3890,14 @@
               "return_68d": 0.016763786362738564,
               "daily_volatility": 0.004877647340228298
             },
-            "equity_solver_score": 58.542543030697814
+            "equity_solver_score": 58.54256116102155
           }
         },
         {
           "signal_date": "2025-08-31",
           "holding_from": "2025-08-31",
           "holding_to": "2025-09-30",
-          "return": 0.05332693464318335,
+          "return": 0.05332695403621629,
           "weights": {
             "EWC": 0.24,
             "ASHR": 0.18000000000000002,
@@ -3921,9 +3921,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3842.530773520775,
-              "return_68d": 0.015224710067204272,
-              "daily_volatility": 0.0002405031291384816
+              "score": 3842.41265468031,
+              "return_68d": 0.015224464817077843,
+              "daily_volatility": 0.00024050490342752463
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3931,14 +3931,14 @@
               "return_68d": 0.049355094505728614,
               "daily_volatility": 0.009376825331917325
             },
-            "equity_solver_score": 50.3134828307154
+            "equity_solver_score": 50.3134920927533
           }
         },
         {
           "signal_date": "2025-09-30",
           "holding_from": "2025-09-30",
           "holding_to": "2025-10-31",
-          "return": 0.006510676286706532,
+          "return": 0.006510676355384288,
           "weights": {
             "EWC": 0.18000000000000002,
             "EWS": 0.15,
@@ -3962,9 +3962,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3183.3573997231983,
-              "return_68d": 0.013897369377402935,
-              "daily_volatility": 0.0002525367327389771
+              "score": 3183.2257930617843,
+              "return_68d": 0.013897288493156301,
+              "daily_volatility": 0.0002525412239671385
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -3979,7 +3979,7 @@
           "signal_date": "2025-10-31",
           "holding_from": "2025-10-31",
           "holding_to": "2025-11-30",
-          "return": 0.004641171406840413,
+          "return": 0.004641152119079744,
           "weights": {
             "EWP": 0.24,
             "EWY": 0.15,
@@ -4003,9 +4003,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3144.81759152437,
-              "return_68d": 0.0133039483571471,
-              "daily_volatility": 0.0002486318083256863
+              "score": 3145.238815441836,
+              "return_68d": 0.013304112667961165,
+              "daily_volatility": 0.00024861668154516975
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4013,14 +4013,14 @@
               "return_68d": 0.025818163456099663,
               "daily_volatility": 0.004185620353409227
             },
-            "equity_solver_score": 35.238882550948475
+            "equity_solver_score": 35.238853804811676
           }
         },
         {
           "signal_date": "2025-11-30",
           "holding_from": "2025-11-30",
           "holding_to": "2025-12-31",
-          "return": 0.013441256515542151,
+          "return": 0.013441284438493248,
           "weights": {
             "EWC": 0.24,
             "EWY": 0.06,
@@ -4044,9 +4044,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3360.166095422503,
-              "return_68d": 0.012310011154036404,
-              "daily_volatility": 0.00023142806646826573
+              "score": 3360.10213592426,
+              "return_68d": 0.012309849804197137,
+              "daily_volatility": 0.00023142876179366346
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4054,14 +4054,14 @@
               "return_68d": 0.032199066542682564,
               "daily_volatility": 0.0034417659717968616
             },
-            "equity_solver_score": 25.811952928740492
+            "equity_solver_score": 25.811911882901835
           }
         },
         {
           "signal_date": "2025-12-31",
           "holding_from": "2025-12-31",
           "holding_to": "2026-01-31",
-          "return": 0.011972371758408972,
+          "return": 0.011972371828992776,
           "weights": {
             "EWP": 0.24,
             "EIDO": 0.21000000000000002,
@@ -4085,9 +4085,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 2986.9687853519804,
-              "return_68d": 0.011805938818031603,
-              "daily_volatility": 0.00024041384017343628
+              "score": 2986.7362781122756,
+              "return_68d": 0.011805858994778928,
+              "daily_volatility": 0.00024042239112912787
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4095,14 +4095,14 @@
               "return_68d": 0.016108375486238113,
               "daily_volatility": 0.002934486611688108
             },
-            "equity_solver_score": 34.371201833249835
+            "equity_solver_score": 34.371176805429776
           }
         },
         {
           "signal_date": "2026-01-31",
           "holding_from": "2026-01-31",
           "holding_to": "2026-02-28",
-          "return": 0.0251080119228683,
+          "return": 0.02510801198824352,
           "weights": {
             "EWO": 0.24,
             "EWY": 0.06,
@@ -4126,9 +4126,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3388.514423124217,
-              "return_68d": 0.011746369020734004,
-              "daily_volatility": 0.00022515093816620992
+              "score": 3387.6292925120733,
+              "return_68d": 0.011746369954829028,
+              "daily_volatility": 0.00022518036350188079
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -4136,14 +4136,14 @@
               "return_68d": 0.17936284363518595,
               "daily_volatility": 0.018570361878340644
             },
-            "equity_solver_score": 65.1317222584765
+            "equity_solver_score": 65.13174103402959
           }
         },
         {
           "signal_date": "2026-02-28",
           "holding_from": "2026-02-28",
           "holding_to": "2026-03-31",
-          "return": -0.05910505294012025,
+          "return": -0.059105034126517256,
           "weights": {
             "EWU": 0.24,
             "THD": 0.12,
@@ -4167,9 +4167,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 3928.234173414248,
-              "return_68d": 0.01283219198974983,
-              "daily_volatility": 0.00021850381607023303
+              "score": 3927.5972084046402,
+              "return_68d": 0.012831871605758494,
+              "daily_volatility": 0.00021851882480422653
             },
             "gold_usd": {
               "ticker": "GLD",
@@ -4177,7 +4177,7 @@
               "return_68d": 0.2922398613938657,
               "daily_volatility": 0.021905712302181475
             },
-            "equity_solver_score": 69.87207087996799
+            "equity_solver_score": 69.8720605165834
           }
         },
         {
@@ -4208,9 +4208,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1854.3830009102674,
-              "return_68d": 0.009417579803574938,
-              "daily_volatility": 0.00027269026060847097
+              "score": 1854.2637693611127,
+              "return_68d": 0.009417739295417782,
+              "daily_volatility": 0.0002727013284750259
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4218,7 +4218,7 @@
               "return_68d": 0.023468336065797235,
               "daily_volatility": 0.00432318710824364
             },
-            "equity_solver_score": 24.89444988913531
+            "equity_solver_score": 24.89444949882833
           }
         },
         {
@@ -4249,9 +4249,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1948.7884466722517,
-              "return_68d": 0.009745974399841817,
-              "daily_volatility": 0.0002705779043399902
+              "score": 1948.8493359508507,
+              "return_68d": 0.009746212874160776,
+              "daily_volatility": 0.000270576970856606
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4290,9 +4290,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1582.395274428739,
-              "return_68d": 0.009154227436011686,
-              "daily_volatility": 0.00029106563030603124
+              "score": 1582.5077676641386,
+              "return_68d": 0.00915422743601213,
+              "daily_volatility": 0.00029105528163826026
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4300,14 +4300,14 @@
               "return_68d": 0.021040963145573466,
               "daily_volatility": 0.003707097587800231
             },
-            "equity_solver_score": 15.474108659396737
+            "equity_solver_score": 15.474108659396736
           }
         },
         {
           "signal_date": "2026-06-30",
           "holding_from": "2026-06-30",
           "holding_to": "2026-07-31",
-          "return": 0.026867955024835098,
+          "return": 0.026867973603537994,
           "weights": {
             "EWO": 0.24,
             "EWS": 0.24,
@@ -4331,9 +4331,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1945.5117160802122,
-              "return_68d": 0.011430052790344591,
-              "daily_volatility": 0.00029315057048214974
+              "score": 1945.7382889840715,
+              "return_68d": 0.01143013198135856,
+              "daily_volatility": 0.00029313450738987026
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4348,7 +4348,7 @@
           "signal_date": "2026-07-31",
           "holding_from": "2026-07-31",
           "holding_to": "2026-08-31",
-          "return": 0.03234292366106392,
+          "return": 0.0323428865614082,
           "weights": {
             "EIRL": 0.24,
             "EWS": 0.24,
@@ -4372,9 +4372,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1798.090835441179,
-              "return_68d": 0.01092700252123957,
-              "daily_volatility": 0.0002981851990866981
+              "score": 1798.5106275930468,
+              "return_68d": 0.010927080532250555,
+              "daily_volatility": 0.00029815144627958645
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4389,7 +4389,7 @@
           "signal_date": "2026-08-31",
           "holding_from": "2026-08-31",
           "holding_to": "2026-09-30",
-          "return": -0.007228725422607215,
+          "return": -0.007228706970448454,
           "weights": {
             "EIRL": 0.24,
             "EWS": 0.24,
@@ -4413,9 +4413,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 1889.4438274220727,
-              "return_68d": 0.011124036943596982,
-              "daily_volatility": 0.00029348224308340927
+              "score": 1889.700776576896,
+              "return_68d": 0.011123801879349582,
+              "daily_volatility": 0.00029345920051778373
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4454,9 +4454,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 853.0613896916087,
-              "return_68d": 0.006659041768282359,
-              "daily_volatility": 0.0003383578888026215
+              "score": 853.1494579361711,
+              "return_68d": 0.006659041768283025,
+              "daily_volatility": 0.0003383404143918981
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4495,9 +4495,9 @@
             },
             "treasury": {
               "ticker": "GSY",
-              "score": 992.9863288715371,
-              "return_68d": 0.009171224167245029,
-              "daily_volatility": 0.00036780524693035346
+              "score": 993.0084949004806,
+              "return_68d": 0.009171146229553173,
+              "daily_volatility": 0.00036779958398170173
             },
             "gold_usd": {
               "ticker": "UUP",
@@ -4505,7 +4505,7 @@
               "return_68d": 0.013986000461364334,
               "daily_volatility": 0.0032870471102440313
             },
-            "equity_solver_score": 13.733071746782075
+            "equity_solver_score": 13.733071746782077
           }
         }
       ]
@@ -4513,12 +4513,12 @@
     "benchmark_acwi": {
       "metrics_common_period": {
         "months": 224,
-        "total_return": 3.3440273282354775,
-        "cagr": 0.08186436274469977,
-        "volatility": 0.16514563842228425,
-        "sharpe_zero_rf": 0.561361676416552,
-        "max_drawdown": -0.5170358268707957,
-        "ulcer_index": 12.561724499707019,
+        "total_return": 3.3440259032503334,
+        "cagr": 0.08186434373287077,
+        "volatility": 0.16514566707467065,
+        "sharpe_zero_rf": 0.5613615034385318,
+        "max_drawdown": -0.5170357766672303,
+        "ulcer_index": 12.561723145143928,
         "monthly_win_rate": 0.6205357142857143,
         "avg_monthly_turnover": 0.0
       },
