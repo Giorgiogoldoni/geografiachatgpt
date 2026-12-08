@@ -34,6 +34,7 @@ VARIANTS = {
     "dynamic_trend": None,
 }
 LI_SNAPSHOTS = {
+    "2026-04": {"ASHR": 0.16, "GLD": 0.24, "GSY": 0.36, "NORW": 0.24},
     "2026-05": {"ASHR": 0.24, "GSY": 0.16, "NORW": 0.36, "VTIP": 0.24},
     "2026-06": {"EPU": 0.04, "EWO": 0.20, "EWT": 0.16, "GSY": 0.24, "VTIP": 0.36},
     "2026-07": {"EWO": 0.28, "EWS": 0.04, "GREK": 0.08, "GSY": 0.60},
@@ -323,7 +324,7 @@ def main():
             "dynamic_rule": "60% equity only if ACWI is above its 200-day SMA and its 68-day return is positive; otherwise 40%; neutral 50% if history unavailable",
             "rebalancing": "monthly; signal at prior month-end close, hold next calendar month",
             "regional_universe_warning": "fourth sleeve and some regional memberships remain provisional; inherited from world_top4_6040.py",
-            "logical_invest_snapshots": "User-supplied delayed monthly holdings, May-November 2026; snapshots are validation observations only and are never inputs to model signals",
+            "logical_invest_snapshots": "User-supplied delayed monthly holdings, April-November 2026; snapshots are validation observations only and are never inputs to model signals",
             "september_snapshot_warning": "Reported September holdings sum to 92%; remaining 8% is left unclassified, not assumed defensive or equity",
             "risk": "Research experiment only; the dynamic 40/60 trend gate is a transparent hypothesis, not a confirmed Logical Invest rule. No fees, taxes or slippage."
         },
