@@ -22,6 +22,16 @@ REGIONS={
 }
 DEFENSIVE={"Cash-like EUR":("XEON.DE",0.24),"Gold ETC":("SGLD.MI",0.16)}
 BENCH="VWCE.DE"
+CASH_BENCH="XEON.DE"
+ETF_META={
+ "CSCA.MI":{"isin":"IE00B52SF786","exchange":"Borsa Italiana","currency":"EUR"},"IAEX.AS":{"isin":"IE00B0M62Y33","exchange":"Euronext Amsterdam","currency":"EUR"},"IBCJ.DE":{"isin":"IE00B4M7GH52","exchange":"Xetra","currency":"EUR"},
+ "SJPA.MI":{"isin":"IE00B4L5YX21","exchange":"Borsa Italiana","currency":"EUR"},"FLXK.MI":{"isin":"IE00BHZRR030","exchange":"Borsa Italiana","currency":"EUR"},"FLXI.MI":{"isin":"IE00BHZRQZ17","exchange":"Borsa Italiana","currency":"EUR"},
+ "D5BI.DE":{"isin":"LU0476289466","exchange":"Xetra","currency":"EUR"},"FLXB.MI":{"isin":"IE00BHZRQY00","exchange":"Borsa Italiana","currency":"EUR"},"LTAM.MI":{"isin":"IE00B27YCK28","exchange":"Borsa Italiana","currency":"EUR"},"ALAT.MI":{"isin":"LU1681045024","exchange":"Borsa Italiana","currency":"EUR"},
+ "SRSA.MI":{"isin":"IE00B52XQP83","exchange":"Borsa Italiana","currency":"EUR"},"IQQ5.DE":{"isin":"IE00B1FZS574","exchange":"Xetra","currency":"EUR"},
+ "XEON.DE":{"isin":"LU0290358497","exchange":"Xetra","currency":"EUR"},"SGLD.MI":{"isin":"IE00B4ND3602","exchange":"Borsa Italiana","currency":"EUR","instrument_type":"ETC"},"VWCE.DE":{"isin":"IE00BK5BQT80","exchange":"Xetra","currency":"EUR"}
+}
+def instrument(ticker):
+ return {"ticker":ticker,**ETF_META.get(ticker,{"isin":None,"exchange":None,"currency":"EUR"})}
 
 def download(symbols):
  raw=yf.download(sorted(set(symbols)),start=START,auto_adjust=True,progress=False,threads=False,group_by="column")
@@ -103,7 +113,7 @@ def build_current_composition(prices):
 
 
 def main():
- symbols=sum(REGIONS.values(),[])+[x[0] for x in DEFENSIVE.values()]+[BENCH]
+ symbols=sum(REGIONS.values(),[])+[x[0] for x in DEFENSIVE.values()]+[BENCH,CASH_BENCH]
  prices=download(symbols); latest=prices.dropna(how="all").index[-1]
  monthly=prices.resample("ME").last().dropna(how="all")
  # Never treat the current, unfinished month as a completed holding period.
@@ -137,8 +147,11 @@ def main():
   ret=sum(w*(float(end_prices[t]/start_prices[t])-1) for t,w in weights.items())
   ba=start_prices.get(BENCH); bb=end_prices.get(BENCH)
   bench_ret=float(bb/ba-1) if pd.notna(ba) and pd.notna(bb) and ba>0 else None
+  xa=start_prices.get(CASH_BENCH); xb=end_prices.get(CASH_BENCH)
+  xeon_ret=float(xb/xa-1) if pd.notna(xa) and pd.notna(xb) and xa>0 else None
+  picks=[{**p,**instrument(p["ticker"])} for p in picks]
   rows.append({"signal_date":signal_date.strftime("%Y-%m-%d"),"holding_to":end_date.strftime("%Y-%m-%d"),
-   "return":float(ret),"benchmark_return":bench_ret,"picks":picks,
+   "return":float(ret),"benchmark_return":bench_ret,"xeon_return":xeon_ret,"picks":picks,
    "defensive":[{"ticker":t,"weight":w} for t,w in weights.items() if t not in [x["ticker"] for x in picks]],
    "weights":weights,"fallback_areas":fallback_areas})
  # Metrics are meaningful only on a contiguous monthly return stream.
@@ -155,11 +168,12 @@ def main():
    "ranking":"68-session return / annualized volatility squared; invest in a regional ETF only when both 68-session and 12-month momentum are positive; otherwise redirect that 15% sleeve to XEON.DE; monthly rebalance",
    "fallback_policy":"Dynamic equity exposure: each region without a positive-momentum candidate moves its 15% sleeve to XEON.DE; total cash-like allocation can therefore exceed 24% and total equity exposure can fall below 60%.",
    "signal_rule":"Signal at prior month-end close; hold selected assets over the following calendar month",
-   "warning":"Independent European UCITS approximation, not official Logical Invest. Universe limited to mapped candidates with uneven coverage. XEON is cash-like; SGLD is an ETC, not a UCITS ETF. No fees, taxes, slippage, FX hedging or currency conversion. Benchmark VWCE.DE is a proxy."},
+   "warning":"Independent European UCITS approximation, not official Logical Invest. Universe limited to mapped candidates with uneven coverage. XEON is cash-like; SGLD is an ETC, not a UCITS ETF. No fees, taxes, slippage, FX hedging. ETF prices are European EUR listings; VWCE.DE is equity benchmark and XEON.DE cash benchmark."},
   "regions":REGIONS,"defensive":DEFENSIVE,"current_composition":current_composition,"metrics":metrics(rows),
   "benchmark_aligned_portfolio_metrics":metrics([x for x in rows if x["benchmark_return"] is not None]),
   "benchmark_metrics":metrics(benchmark_rows),"benchmark":BENCH,
-  "selection_months":len(rows),"history":rows[-120:],
+  "xeon_metrics":metrics([{"holding_to":x["holding_to"],"return":x["xeon_return"]} for x in rows if x["xeon_return"] is not None]),"cash_benchmark":CASH_BENCH,
+  "selection_months":len(rows),"history":rows[-120:],"history_fields":["signal_date","holding_to","ticker","isin","exchange","currency","weight","return","benchmark_return","xeon_return"],
   "selection_frequency":{},"quality":{"continuous_months":is_contiguous,"benchmark_continuous_months":benchmark_contiguous,
    "first_month":rows[0]["holding_to"] if rows else None,"last_month":rows[-1]["holding_to"] if rows else None,
    "skipped_months":skipped,"cash_fallback_months":sum(bool(x["fallback_areas"]) for x in rows),
