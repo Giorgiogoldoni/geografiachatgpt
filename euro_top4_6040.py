@@ -175,7 +175,7 @@ def main():
   "benchmark_aligned_portfolio_metrics":metrics([x for x in rows if x["benchmark_return"] is not None]),
   "benchmark_metrics":metrics(benchmark_rows),"benchmark":BENCH,
   "xeon_metrics":metrics([{"holding_to":x["holding_to"],"return":x["xeon_return"]} for x in rows if x["xeon_return"] is not None]),"cash_benchmark":CASH_BENCH,
-  "selection_months":len(rows),"history":rows[-120:],"history_fields":["signal_date","holding_to","ticker","isin","exchange","currency","weight","return","benchmark_return","xeon_return"],
+  "selection_months":len(rows),"history":rows,"history_fields":["signal_date","holding_to","ticker","isin","exchange","currency","weight","return","benchmark_return","xeon_return"],
   "selection_frequency":{},"quality":{"continuous_months":is_contiguous,"benchmark_continuous_months":benchmark_contiguous,
    "first_month":rows[0]["holding_to"] if rows else None,"last_month":rows[-1]["holding_to"] if rows else None,
    "skipped_months":skipped,"cash_fallback_months":sum(bool(x["fallback_areas"]) for x in rows),
