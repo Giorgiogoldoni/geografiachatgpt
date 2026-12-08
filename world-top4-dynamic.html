@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World Top 4 · Allocazione dinamica</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#172033;font:14px system-ui,Segoe UI,sans-serif}
+header{background:#14243b;color:white;padding:18px max(16px,calc((100% - 1180px)/2));display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:21px;margin:0}.wrap{max-width:1180px;margin:18px auto;padding:0 14px}
+.card,.notice{background:white;border:1px solid #e4e8ef;border-radius:12px;padding:14px;margin-bottom:14px}
+.notice{background:#fff6df;border-color:#f1d28b;color:#684b10}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.metric{font-size:23px;font-weight:750}.muted{color:#667085;font-size:12px}
+h2{font-size:17px;margin:0 0 10px}.scroller{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{text-align:left;padding:8px;border-bottom:1px solid #e4e8ef;white-space:nowrap}th{color:#667085}
+a{color:#1457a6}@media(max-width:600px){header{padding:14px}.wrap{margin:12px auto}}
+</style></head><body>
+<header><div><h1>WORLD TOP 4 · ALLOCAZIONE DINAMICA</h1><div class="muted" style="color:#c5d1df">Ricerca sperimentale separata dalla baseline</div></div><a href="./world-top4.html" style="color:#cde0ff">Torna a World Top 4</a></header>
+<main class="wrap">
+<div class="notice"><b>Non è una replica Logical Invest.</b> Il modello prova pesi azionari 40/50/60 e una regola dinamica 40/60 basata su ACWI sopra SMA200 e momentum positivo a 68 giorni. Le allocazioni LI sono osservazioni fornite dall'utente, non input del modello. Settembre 2026 riporta solo il 92%: l'8% mancante resta non classificato.</div>
+<div id="status" class="muted">Caricamento…</div>
+<section id="summary" class="grid"></section>
+<section class="card"><h2>Confronto storico dei modelli</h2><div class="scroller" id="metrics"></div></section>
+<section class="card"><h2>Logical Invest vs modello dinamico</h2><div class="muted">Ogni fotografia mensile è confrontata con il segnale di fine mese precedente.</div><div class="scroller" id="li"></div></section>
+<section class="card"><h2>Allocazione dinamica recente</h2><div class="scroller" id="history"></div></section>
+<section class="card"><h2>Metodo e limiti</h2><div id="method" class="muted"></div></section>
+</main>
+<script>
+const pct=x=>x==null?"—":(x*100).toFixed(1)+"%";
+const num=x=>x==null?"—":Number(x).toFixed(2);
+const safe=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function load(){
+ const r=await fetch("./world_top4_dynamic_experimental.json?ts="+Date.now());if(!r.ok)throw Error("JSON non pubblicato");
+ const d=await r.json();document.getElementById("status").textContent="Prezzi al "+d.latest_price_date+" · aggiornato "+new Date(d.generated_at).toLocaleString("it-IT")+" · "+d.common_period.months+" mesi comuni";
+ const v=d.variants;const m=v.dynamic_trend.metrics_common_period||{};
+ document.getElementById("summary").innerHTML=[
+ ["CAGR · dinamico",pct(m.cagr)],["Max drawdown",pct(m.max_drawdown)],
+ ["Sharpe · RF zero",num(m.sharpe_zero_rf)],["Mesi testati",d.common_period.months],
+ ["Mesi risk-on",d.dynamic_regime_counts.RISK_ON||0],["Mesi risk-off",d.dynamic_regime_counts.RISK_OFF||0]
+ ].map(x=>'<div class="card"><div class="muted">'+x[0]+'</div><div class="metric">'+x[1]+'</div></div>').join("");
+ const labels={fixed_40:"40% azionario fisso",fixed_50:"50% azionario fisso",fixed_60:"60% azionario fisso",dynamic_trend:"40/60 dinamico",benchmark_acwi_eur:"ACWI in EUR"};
+ document.getElementById("metrics").innerHTML='<table><tr><th>Modello</th><th>CAGR</th><th>Rendimento totale</th><th>Volatilità</th><th>Sharpe</th><th>Max DD</th><th>Win rate</th><th>Mesi</th></tr>'+
+ Object.keys(labels).map(k=>{const z=k==="benchmark_acwi_eur"?v[k].metrics_common_period:v[k].metrics_common_period;return '<tr><td><b>'+labels[k]+'</b></td><td>'+pct(z?.cagr)+'</td><td>'+pct(z?.total_return)+'</td><td>'+pct(z?.volatility)+'</td><td>'+num(z?.sharpe_zero_rf)+'</td><td>'+pct(z?.max_drawdown)+'</td><td>'+pct(z?.monthly_win_rate)+'</td><td>'+(z?.months??v[k]?.months_common_period??"—")+'</td></tr>'}).join("")+'</table>';
+ const rows=v.dynamic_trend.logical_invest_snapshot_comparison||[];
+ document.getElementById("li").innerHTML='<table><tr><th>Mese</th><th>LI azionario</th><th>Modello azionario</th><th>LI difensivo</th><th>Modello difensivo</th><th>LI non classificato</th><th>Overlap ticker</th><th>Segnale</th></tr>'+
+ rows.map(x=>'<tr><td><b>'+x.month+'</b></td><td>'+pct(x.logical_invest.equity_weight)+'</td><td>'+pct(x.model?.equity_weight)+'</td><td>'+pct(x.logical_invest.defensive_weight)+'</td><td>'+pct(x.model?.defensive_weight)+'</td><td>'+pct(x.logical_invest.unclassified_weight)+'</td><td>'+pct(x.model?.common_ticker_weight_overlap)+'</td><td>'+safe(x.model?.risk_state||"—")+'</td></tr>').join("")+'</table>';
+ const hist=v.dynamic_trend.history_last_36_months||[];
+ document.getElementById("history").innerHTML='<table><tr><th>Segnale</th><th>Detenzione</th><th>Regime</th><th>Azionario</th><th>Difensivo</th><th>ETF azionari</th><th>ETF difensivi</th></tr>'+
+ hist.slice().reverse().map(x=>'<tr><td>'+x.signal_date+'</td><td>'+x.holding_from+' → '+x.holding_to+'</td><td>'+safe(x.risk_state)+'</td><td>'+pct(x.equity_weight)+'</td><td>'+pct(x.defensive_weight)+'</td><td>'+Object.values(x.equity_picks).map(safe).join(" · ")+'</td><td>'+x.defensive_picks.map(safe).join(" · ")+'</td></tr>').join("")+'</table>';
+ document.getElementById("method").textContent=JSON.stringify(d.methodology);
+}
+load().catch(e=>document.getElementById("status").textContent="Dati non disponibili: "+e.message);
+</script></body></html>
