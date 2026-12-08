@@ -99,6 +99,8 @@ def build_current_composition(prices):
    return {"status":"COMPOSIZIONE PARZIALE — DIFENSIVO NON DISPONIBILE",
            "signal_date":signal_date.strftime("%Y-%m-%d"),"holdings":holdings,"weights":weights}
   add_holding(ticker,weight,label,"DIFENSIVO")
+ picks=[{**p,**instrument(p["ticker"])} for p in picks]
+ holdings=[{**h,**instrument(h["ticker"])} for h in holdings]
  total=sum(weights.values())
  complete=len(picks)==4 and abs(total-1.0)<1e-8
  return {"status":"COMPOSIZIONE COMPLETA" if complete else "COMPOSIZIONE PARZIALE — NON OPERATIVA",
@@ -152,7 +154,7 @@ def main():
   picks=[{**p,**instrument(p["ticker"])} for p in picks]
   rows.append({"signal_date":signal_date.strftime("%Y-%m-%d"),"holding_to":end_date.strftime("%Y-%m-%d"),
    "return":float(ret),"benchmark_return":bench_ret,"xeon_return":xeon_ret,"picks":picks,
-   "defensive":[{"ticker":t,"weight":w} for t,w in weights.items() if t not in [x["ticker"] for x in picks]],
+   "defensive":[{**instrument(t),"weight":w} for t,w in weights.items() if t not in [x["ticker"] for x in picks]],
    "weights":weights,"fallback_areas":fallback_areas})
  # Metrics are meaningful only on a contiguous monthly return stream.
  is_contiguous=contiguous(rows)
