@@ -215,8 +215,8 @@ def make_rows(monthly, decisions, variant):
 
 
 def snapshot_classification(holdings):
-    equity = sum(v for t, v in holdings.items() if t not in ("GSY", "VTIP"))
-    defensive = sum(v for t, v in holdings.items() if t in ("GSY", "VTIP"))
+    equity = sum(v for t, v in holdings.items() if t not in ("GSY", "VTIP", "GLD"))
+    defensive = sum(v for t, v in holdings.items() if t in ("GSY", "VTIP", "GLD"))
     total = sum(holdings.values())
     return {
         "equity_weight": equity,
