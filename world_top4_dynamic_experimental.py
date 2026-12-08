@@ -34,6 +34,7 @@ VARIANTS = {
     "dynamic_trend": None,
 }
 LI_SNAPSHOTS = {
+    "2026-02": {"EWP": 0.30, "GLD": 0.16, "GSY": 0.24, "GXG": 0.06, "VPL": 0.24},
     "2026-04": {"ASHR": 0.16, "GLD": 0.24, "GSY": 0.36, "NORW": 0.24},
     "2026-05": {"ASHR": 0.24, "GSY": 0.16, "NORW": 0.36, "VTIP": 0.24},
     "2026-06": {"EPU": 0.04, "EWO": 0.20, "EWT": 0.16, "GSY": 0.24, "VTIP": 0.36},
@@ -43,7 +44,7 @@ LI_SNAPSHOTS = {
     "2026-10": {"EWS": 0.16, "EWZ": 0.08, "GSY": 0.60, "QQQ": 0.16},
     "2026-11": {"EPI": 0.16, "EPOL": 0.16, "GSY": 0.60, "UAE": 0.08},
 }
-LI_REPORTED_RETURNS = {"2026-04": 0.013}
+LI_REPORTED_RETURNS = {"2026-02": 0.04, "2026-04": 0.013}
 
 
 def daily_returns(prices, ticker, signal_date):
