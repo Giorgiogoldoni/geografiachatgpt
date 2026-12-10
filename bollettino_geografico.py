@@ -150,6 +150,9 @@ def area_summary():
 entry = {
     "date": edition_date,
     "generated_at": now.isoformat(),
+    "engine_generated_at": data.get("generated_at"),
+    "edition_id": data.get("generated_at") or now.isoformat(),
+    "snapshot_rows": rows,
     "price_date": price_date,
     "data_stale": price_date != edition_date,
     "headline": "Segnali quantitativi, non ordini automatici",
@@ -191,10 +194,12 @@ entry = {
 
 archive = json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else {"title": "Il Bollettino Geografico", "editions": []}
 editions = archive.setdefault("editions", [])
-# Idempotent: a rerun replaces today's edition rather than duplicating it.
-editions = [e for e in editions if e.get("date") != edition_date]
+# Append-only per elaborazione: conserva anche le due edizioni intraday.
+# Idempotenza basata sul timestamp del motore, non sulla sola data.
+edition_id = entry["edition_id"]
+editions = [e for e in editions if e.get("edition_id", e.get("engine_generated_at", e.get("generated_at"))) != edition_id]
 editions.append(entry)
-editions.sort(key=lambda e: e.get("date", ""))
+editions.sort(key=lambda e: (e.get("date", ""), e.get("generated_at", "")))
 archive["editions"] = editions
 ARCHIVE.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Edizione {edition_date} salvata. Prezzi al {price_date}; archivio: {len(editions)} pagine.")
