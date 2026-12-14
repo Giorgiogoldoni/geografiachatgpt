@@ -129,13 +129,13 @@ def run_one(series, day, months):
     }
 
 
-def rolling_window_one(series, end_period, months=36):
+def rolling_window_one(series, end_period, month_map, months=36):
     """One complete rolling PAC window ending in end_period, valued at that month's last close."""
     p = series.dropna()
-    month_dates = p[p.index.to_period("M") == end_period]
-    if month_dates.empty:
+    month_dates = month_map.get(end_period)
+    if not month_dates:
         return None
-    valuation_date = month_dates.index[-1]
+    valuation_date = month_dates[-1]
     first_period = end_period - months + 1
     window = p.loc[(p.index >= first_period.start_time) & (p.index <= valuation_date)]
     if len(window) < months * 15:
@@ -146,10 +146,17 @@ def rolling_window_one(series, end_period, months=36):
         flows = []
         executions = []
         for period in pd.period_range(first_period, end_period, freq="M"):
-            dt = execution_date(window.index, period.year, period.month, day)
-            if dt is None:
+            dates = month_map.get(period, [])
+            if not dates:
                 break
-            price = float(window.loc[dt])
+            if day == "ULTIMO":
+                dt = dates[-1]
+            else:
+                eligible = [d for d in dates if d.day >= int(day)]
+                if not eligible:
+                    break
+                dt = eligible[0]
+            price = float(p.loc[dt])
             if not math.isfinite(price) or price <= 0:
                 break
             shares += MONTHLY_EUR / price
@@ -185,19 +192,22 @@ def rolling_window_one(series, end_period, months=36):
 
 
 def rolling_analysis(records, months=36):
-    """Monthly rolling windows, equal weight by ETF and window in descriptive aggregates."""
+    """Monthly rolling windows; each ETF-window pair is one observation in descriptive aggregates."""
     out = []
     for rec in records:
         # Use the ETF's own available monthly closes; incomplete windows are skipped.
         series = rec.pop("_series", None)
         if series is None or series.empty:
             continue
-        available = sorted(set(series.dropna().index.to_period("M")))
+        clean = series.dropna()
+        grouped = clean.groupby(clean.index.to_period("M"))
+        month_map = {period: group.index for period, group in grouped}
+        available = sorted(month_map)
         windows = []
         for end_period in available:
             if end_period - months + 1 < available[0]:
                 continue
-            result = rolling_window_one(series, end_period, months)
+            result = rolling_window_one(clean, end_period, month_map, months)
             if result:
                 windows.append(result)
         if windows:
