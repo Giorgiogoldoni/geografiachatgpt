@@ -147,7 +147,7 @@ def rolling_window_one(series, end_period, month_map, months=36):
         executions = []
         for period in pd.period_range(first_period, end_period, freq="M"):
             dates = month_map.get(period, [])
-            if not dates:
+            if dates is None or len(dates) == 0:
                 break
             if day == "ULTIMO":
                 dt = dates[-1]
