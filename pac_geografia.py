@@ -254,7 +254,8 @@ def main():
     uni = uni[~uni["ticker"].str.upper().str.contains("WNAS|WRTY|WS5X|WSPX|WSPE|WMIB", regex=True)]
     uni["symbol"] = uni["ticker"].map(symbol_for)
     prices = download(uni["symbol"].tolist())
-    records, failures = [], []\n    rolling_sources = []
+    records, failures = [], []
+    rolling_sources = []
     for _, row in uni.iterrows():
         symbol = row["symbol"]
         if symbol not in prices.columns:
@@ -287,6 +288,7 @@ def main():
         else:
             failures.append({"ticker": row["ticker"], "name": row["name"], "geography": row["geography"],
                              "status": "NESSUNA FINESTRA VALIDA", "observations": int(len(series)), "symbol": symbol})
+    rolling = rolling_analysis(rolling_sources, 36)
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "method": {"monthly_contribution_eur": MONTHLY_EUR, "days": DAYS, "horizons_months": HORIZONS,
