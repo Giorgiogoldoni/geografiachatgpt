@@ -133,7 +133,7 @@ def rolling_window_one(series, end_period, month_map, months=36):
     """One complete rolling PAC window ending in end_period, valued at that month's last close."""
     p = series.dropna()
     month_dates = month_map.get(end_period)
-    if not month_dates:
+    if month_dates is None or len(month_dates) == 0:
         return None
     valuation_date = month_dates[-1]
     first_period = end_period - months + 1
