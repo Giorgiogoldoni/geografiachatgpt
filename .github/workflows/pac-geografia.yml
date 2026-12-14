@@ -1,0 +1,38 @@
+name: PAC Geografia — date sensitivity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'pac_geografia.py'
+      - 'data/geografia_index_user_53.csv'
+      - '.github/workflows/pac-geografia.yml'
+      - 'requirements.txt'
+  schedule:
+    - cron: '30 10 2 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pac-geografia-main
+  cancel-in-progress: false
+jobs:
+  calculate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install -r requirements.txt --break-system-packages -q
+      - name: Calculate geographic PAC date sensitivity
+        run: python pac_geografia.py
+      - name: Commit PAC results
+        run: |
+          git config user.name "geografia-bot"
+          git config user.email "geografia-bot@users.noreply.github.com"
+          git add pac-geografia.json
+          git diff --staged --quiet || git commit -m "Update geographic PAC date sensitivity"
+          git pull --rebase
+          git push
