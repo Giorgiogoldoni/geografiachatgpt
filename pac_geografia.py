@@ -90,7 +90,8 @@ def run_one(series, day, months):
     flows = []
     shares = 0.0
     executions = []
-    # Count exactly one installment per month in the horizon: the first partial month is excluded.\n    month_starts = pd.period_range(start=start.to_period("M") + 1, end=end.to_period("M"), freq="M")
+    # Count exactly one installment per month in the horizon: the first partial month is excluded.
+    month_starts = pd.period_range(start=start.to_period("M") + 1, end=end.to_period("M"), freq="M")
     for period in month_starts:
         dt = execution_date(window.index, period.year, period.month, day)
         if dt is None or dt < start or dt > end:
