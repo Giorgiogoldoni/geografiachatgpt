@@ -68,6 +68,33 @@ def xirr(flows):
     except (OverflowError, ValueError, ZeroDivisionError):
         return None
 
+
+def xirr_fast(flows):
+    """Newton XIRR for rolling-window batches; bisection fallback for hard cases."""
+    if len(flows) < 2:
+        return None
+    t0 = flows[0][0]
+    years = np.array([(d - t0).days / 365.25 for d, _ in flows], dtype=float)
+    values = np.array([v for _, v in flows], dtype=float)
+    rate = 0.08
+    for _ in range(24):
+        base = 1.0 + rate
+        if base <= 0:
+            break
+        powers = np.power(base, years)
+        npv = np.sum(values / powers)
+        derivative = np.sum(-years * values / (powers * base))
+        if not math.isfinite(npv) or not math.isfinite(derivative) or abs(derivative) < 1e-12:
+            break
+        step = npv / derivative
+        candidate = rate - step
+        if candidate <= -0.999 or candidate > 10 or not math.isfinite(candidate):
+            break
+        rate = candidate
+        if abs(step) < 1e-8:
+            return rate
+    return xirr(flows)
+
 def execution_date(index, year, month, day):
     mask = (index.year == year) & (index.month == month)
     dates = index[mask]
@@ -166,7 +193,7 @@ def rolling_window_one(series, end_period, month_map, months=36):
             continue
         final_value = shares * float(window.loc[valuation_date])
         flows.append((valuation_date, final_value))
-        irr = xirr(flows)
+        irr = xirr_fast(flows)
         if irr is None or not math.isfinite(irr):
             continue
         day_results.append({
