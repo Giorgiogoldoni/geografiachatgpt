@@ -265,16 +265,18 @@ def rolling_analysis(records, months=36):
             "best_window_share": round(wins[str(d)] / total_windows, 4) if total_windows else None,
             "observations": n
         }
-    # Day 5/15 direct paired comparison on identical ETF-window observations.
-    deltas = []
-    for row in comparisons:
-        if "5" in row and "15" in row:
-            deltas.append(row["5"] - row["15"])
-    aggregate["comparison_5_vs_15"] = {
-        "mean_xirr_difference": round(sum(deltas) / len(deltas), 6) if deltas else None,
-        "day5_outperformed_share": round(sum(x > 0 for x in deltas) / len(deltas), 4) if deltas else None,
-        "paired_windows": len(deltas)
-    }
+    # Paired comparisons on identical ETF-window observations.
+    for day, label, share_key in [
+        ("5", "comparison_5_vs_15", "day5_outperformed_share"),
+        ("25", "comparison_25_vs_15", "day25_outperformed_share"),
+        ("ULTIMO", "comparison_last_vs_15", "last_outperformed_share")
+    ]:
+        deltas = [row[day] - row["15"] for row in comparisons if day in row and "15" in row]
+        aggregate[label] = {
+            "mean_xirr_difference": round(sum(deltas) / len(deltas), 6) if deltas else None,
+            share_key: round(sum(x > 0 for x in deltas) / len(deltas), 4) if deltas else None,
+            "paired_windows": len(deltas)
+        }
     return {
         "months": months, "method": "Finestre mensili mobili sovrapposte; rata 300 EUR; sette giorni di acquisto; 36 versamenti per ogni finestra; XIRR sui flussi effettivi fino alla liquidazione all'ultimo close del mese.",
         "etfs": len(out), "windows": total_windows,
