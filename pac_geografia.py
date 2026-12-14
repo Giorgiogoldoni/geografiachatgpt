@@ -83,15 +83,19 @@ def run_one(series, day, months):
     if len(p) < MIN_OBS:
         return None
     end = p.index[-1]
-    start = end - pd.DateOffset(months=months)
+    # Use the same complete contribution months for every purchase-day rule.
+    # If the latest data month ends before the 25th, close the PAC window in the
+    # previous month so that day 25 is not penalised by a missing final purchase.
+    last_period = end.to_period("M") - (1 if end.day < 25 else 0)
+    first_period = last_period - months + 1
+    start = first_period.start_time
     window = p.loc[(p.index >= start) & (p.index <= end)]
     if len(window) < min(MIN_OBS, months * 15):
         return None
     flows = []
     shares = 0.0
     executions = []
-    # Count exactly one installment per month in the horizon: the first partial month is excluded.
-    month_starts = pd.period_range(start=start.to_period("M") + 1, end=end.to_period("M"), freq="M")
+    month_starts = pd.period_range(start=first_period, end=last_period, freq="M")
     for period in month_starts:
         dt = execution_date(window.index, period.year, period.month, day)
         if dt is None or dt < start or dt > end:
