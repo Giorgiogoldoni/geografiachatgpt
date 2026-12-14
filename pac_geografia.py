@@ -106,7 +106,8 @@ def run_one(series, day, months):
         shares += MONTHLY_EUR / price
         flows.append((dt, -MONTHLY_EUR))
         executions.append(dt)
-    if not executions:
+    # Reject incomplete windows instead of comparing different contribution counts.
+    if len(executions) != months:
         return None
     final_price = float(window.iloc[-1])
     final_value = shares * final_price
