@@ -127,3 +127,7 @@ Il motore è una ricerca quantitativa indipendente. La formula Modified Sharpe c
 - Il workflow del motore crea una nuova edizione ogni giorno, anche nei giorni senza nuove quotazioni; in quel caso la pagina dichiara chiaramente la data dell'ultimo prezzo disponibile.
 - Ogni edizione separa **COMPRARE** (candidati quantitativi), **MANTENERE**, **ATTENDERE** ed **EVITARE**. Le pagine precedenti restano consultabili.
 - Le etichette sono segnali del modello e non ordini automatici. Prima di ogni acquisto vanno verificati ISIN, disponibilità Fineco, spread, liquidità, sovrapposizioni e pesi.
+
+## KAMA CLOUD ELASTIC 2.0
+
+Protocollo di integrazione e controlli: [docs/KAMA_CLOUD_ELASTIC_2_0.md](docs/KAMA_CLOUD_ELASTIC_2_0.md). PredictorChatGPT resta il repository master. Il modulo è sperimentale, separato dai motori esistenti e non abilita segnali operativi finché dati, parità, backtest e holdout non sono verificati.
