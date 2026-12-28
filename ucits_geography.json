@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:47:36.166774+00:00",
+  "generated_at": "2026-12-28T01:53:19.957116+00:00",
   "latest_price_date": "2026-12-24",
   "method": {
     "lookback_sessions": 68,
@@ -77,6 +77,35 @@
         "score_rank_modified": 6.77434920268429,
         "score_rank_momentum": 0.037754275467934084,
         "score_rank_composite": 0.105396486275603
+      },
+      {
+        "region": "North America",
+        "country": "Canada",
+        "fund": " iShares MSCI Canada UCITS ETF (Acc)",
+        "isin": "IE00B52SF786",
+        "ticker": "CSCA",
+        "symbol": "CSCA.MI",
+        "exchange": "Borsa Italiana",
+        "currency": "EUR",
+        "kind": "country",
+        "status": "CALCOLATO",
+        "price": 280.92999267578125,
+        "return_68d": 0.03439006025196356,
+        "volatility_annual": 0.15321399200536942,
+        "modified_sharpe": 5.831579354732838,
+        "momentum_3m": 0.027842767260485735,
+        "momentum_6m": 0.06667425251225123,
+        "momentum_12m": 0.1847087542321535,
+        "composite_momentum": 0.08655200892751572,
+        "sma200": 266.826350402832,
+        "above_sma200": true,
+        "absolute_momentum_positive": true,
+        "eligible_trend": true,
+        "observations": 4304,
+        "price_date": "2026-12-23",
+        "score_rank_modified": 5.831579354732838,
+        "score_rank_momentum": 0.03439006025196356,
+        "score_rank_composite": 0.08655200892751572
       },
       {
         "region": "Asia-Pacific",
@@ -615,8 +644,24 @@
       "exchange": "Borsa Italiana",
       "currency": "EUR",
       "kind": "country",
-      "status": "STORICO INSUFFICIENTE",
-      "reason": "Servono almeno 253 osservazioni"
+      "status": "CALCOLATO",
+      "price": 280.92999267578125,
+      "return_68d": 0.03439006025196356,
+      "volatility_annual": 0.15321399200536942,
+      "modified_sharpe": 5.831579354732838,
+      "momentum_3m": 0.027842767260485735,
+      "momentum_6m": 0.06667425251225123,
+      "momentum_12m": 0.1847087542321535,
+      "composite_momentum": 0.08655200892751572,
+      "sma200": 266.826350402832,
+      "above_sma200": true,
+      "absolute_momentum_positive": true,
+      "eligible_trend": true,
+      "observations": 4304,
+      "price_date": "2026-12-23",
+      "score_rank_modified": 5.831579354732838,
+      "score_rank_momentum": 0.03439006025196356,
+      "score_rank_composite": 0.08655200892751572
     },
     {
       "region": "Europe",
@@ -895,10 +940,10 @@
   ],
   "coverage": {
     "universe_count": 16,
-    "calculated_count": 12,
+    "calculated_count": 13,
     "unmapped_count": 2,
     "price_unavailable_count": 0,
-    "insufficient_history_count": 2
+    "insufficient_history_count": 1
   },
   "warnings": []
 }
