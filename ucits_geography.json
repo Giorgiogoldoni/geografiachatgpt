@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:37:33.988251+00:00",
+  "generated_at": "2026-12-29T04:05:54.266997+00:00",
   "latest_price_date": "2026-12-28",
   "method": {
     "lookback_sessions": 68,
@@ -94,10 +94,10 @@
         "volatility_annual": 0.1447278278400545,
         "modified_sharpe": 7.730954954134421,
         "momentum_3m": 0.028284052236162482,
-        "momentum_6m": 0.07557891178899334,
-        "momentum_12m": 0.23149088888450486,
-        "composite_momentum": 0.10343456109651446,
-        "sma200": 106.98058643341065,
+        "momentum_6m": 0.07557883456924919,
+        "momentum_12m": 0.23149099011381424,
+        "composite_momentum": 0.10343456829938402,
+        "sma200": 106.98058605194092,
         "above_sma200": true,
         "absolute_momentum_positive": true,
         "eligible_trend": true,
@@ -105,7 +105,7 @@
         "price_date": "2026-12-28",
         "score_rank_modified": 7.730954954134421,
         "score_rank_momentum": 0.04174531399816006,
-        "score_rank_composite": 0.10343456109651446
+        "score_rank_composite": 0.10343456829938402
       },
       {
         "region": "Asia-Pacific",
@@ -317,35 +317,6 @@
     ],
     "Africa e Medio Oriente": [
       {
-        "region": "Africa",
-        "country": "South Africa",
-        "fund": "iShares MSCI South Africa UCITS ETF",
-        "isin": "IE00B52XQP83",
-        "ticker": "SRSA",
-        "symbol": "SRSA.MI",
-        "exchange": "Borsa Italiana",
-        "currency": "EUR",
-        "kind": "country",
-        "status": "CALCOLATO",
-        "price": 50.61000061035156,
-        "return_68d": -0.0458144846008931,
-        "volatility_annual": 0.28616678818291186,
-        "modified_sharpe": -1.627026111862865,
-        "momentum_3m": -0.02729191240170359,
-        "momentum_6m": 0.011997646649790195,
-        "momentum_12m": -0.02372684295169558,
-        "composite_momentum": -0.014435523851253053,
-        "sma200": 51.55054998397827,
-        "above_sma200": false,
-        "absolute_momentum_positive": false,
-        "eligible_trend": false,
-        "observations": 2914,
-        "price_date": "2026-12-28",
-        "score_rank_modified": -1.627026111862865,
-        "score_rank_momentum": -0.0458144846008931,
-        "score_rank_composite": -0.014435523851253053
-      },
-      {
         "region": "Middle East",
         "country": "Turkey",
         "fund": "iShares MSCI Turkey UCITS ETF",
@@ -487,7 +458,7 @@
         "momentum_6m": -0.019642401654561104,
         "momentum_12m": 0.11913521309864228,
         "composite_momentum": 0.0059798541358215135,
-        "sma200": 17.908724241256714,
+        "sma200": 17.908724222183228,
         "above_sma200": false,
         "absolute_momentum_positive": true,
         "eligible_trend": false,
@@ -679,10 +650,10 @@
       "volatility_annual": 0.1447278278400545,
       "modified_sharpe": 7.730954954134421,
       "momentum_3m": 0.028284052236162482,
-      "momentum_6m": 0.07557891178899334,
-      "momentum_12m": 0.23149088888450486,
-      "composite_momentum": 0.10343456109651446,
-      "sma200": 106.98058643341065,
+      "momentum_6m": 0.07557883456924919,
+      "momentum_12m": 0.23149099011381424,
+      "composite_momentum": 0.10343456829938402,
+      "sma200": 106.98058605194092,
       "above_sma200": true,
       "absolute_momentum_positive": true,
       "eligible_trend": true,
@@ -690,7 +661,7 @@
       "price_date": "2026-12-28",
       "score_rank_modified": 7.730954954134421,
       "score_rank_momentum": 0.04174531399816006,
-      "score_rank_composite": 0.10343456109651446
+      "score_rank_composite": 0.10343456829938402
     },
     {
       "region": "Europe",
@@ -789,24 +760,8 @@
       "exchange": "Borsa Italiana",
       "currency": "EUR",
       "kind": "country",
-      "status": "CALCOLATO",
-      "price": 50.61000061035156,
-      "return_68d": -0.0458144846008931,
-      "volatility_annual": 0.28616678818291186,
-      "modified_sharpe": -1.627026111862865,
-      "momentum_3m": -0.02729191240170359,
-      "momentum_6m": 0.011997646649790195,
-      "momentum_12m": -0.02372684295169558,
-      "composite_momentum": -0.014435523851253053,
-      "sma200": 51.55054998397827,
-      "above_sma200": false,
-      "absolute_momentum_positive": false,
-      "eligible_trend": false,
-      "observations": 2914,
-      "price_date": "2026-12-28",
-      "score_rank_modified": -1.627026111862865,
-      "score_rank_momentum": -0.0458144846008931,
-      "score_rank_composite": -0.014435523851253053
+      "status": "STORICO INSUFFICIENTE",
+      "reason": "Servono almeno 253 osservazioni"
     },
     {
       "region": "Middle East",
@@ -856,7 +811,7 @@
       "momentum_6m": -0.019642401654561104,
       "momentum_12m": 0.11913521309864228,
       "composite_momentum": 0.0059798541358215135,
-      "sma200": 17.908724241256714,
+      "sma200": 17.908724222183228,
       "above_sma200": false,
       "absolute_momentum_positive": true,
       "eligible_trend": false,
@@ -940,10 +895,10 @@
   ],
   "coverage": {
     "universe_count": 16,
-    "calculated_count": 13,
+    "calculated_count": 12,
     "unmapped_count": 2,
     "price_unavailable_count": 0,
-    "insufficient_history_count": 1
+    "insufficient_history_count": 2
   },
   "warnings": []
 }
