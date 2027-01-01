@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:50:56.368694+00:00",
+  "generated_at": "2027-01-01T02:34:37.406283+00:00",
   "latest_price_date": "2026-12-31",
   "data_source": "Yahoo Finance adjusted daily prices; portfolio and ACWI returns converted from USD to EUR using EURUSD=X",
   "methodology": {
@@ -25,12 +25,12 @@
   },
   "common_period": {
     "start": "2006-05-31",
-    "end": "2026-11-30",
-    "months": 247
+    "end": "2026-12-31",
+    "months": 248
   },
   "dynamic_regime_counts": {
     "NEUTRAL_INSUFFICIENT_HISTORY": 33,
-    "RISK_OFF": 67,
+    "RISK_OFF": 68,
     "RISK_ON": 147
   },
   "logical_invest_snapshots": {
@@ -113,57 +113,23 @@
   "variants": {
     "fixed_40": {
       "metrics_common_period": {
-        "months": 247,
-        "total_return": 2.2782867359044503,
-        "cagr": 0.05937976432411474,
-        "volatility": 0.07658799800092145,
-        "sharpe_zero_rf": 0.7930596947529387,
-        "max_drawdown": -0.20482115129485545,
-        "ulcer_index": 5.815359217655102,
-        "monthly_win_rate": 0.6275303643724697,
-        "avg_monthly_turnover": 0.32060975609756104
+        "months": 248,
+        "total_return": 2.3191179247869917,
+        "cagr": 0.059767934701494774,
+        "volatility": 0.07644991304477526,
+        "sharpe_zero_rf": 0.7991714555266962,
+        "max_drawdown": -0.20481996150992698,
+        "ulcer_index": 5.803606941816575,
+        "monthly_win_rate": 0.6290322580645161,
+        "avg_monthly_turnover": 0.32060728744939276
       },
-      "months_common_period": 247,
+      "months_common_period": 248,
       "history_last_36_months": [
-        {
-          "signal_date": "2023-11-30",
-          "holding_from": "2023-11-30",
-          "holding_to": "2023-12-31",
-          "return": 0.01479786487689605,
-          "equity_weight": 0.4,
-          "defensive_weight": 0.6,
-          "risk_state": "RISK_ON",
-          "weights": {
-            "EWP": 0.16000000000000003,
-            "EPI": 0.16000000000000003,
-            "EWZ": 0.04000000000000001,
-            "EZA": 0.04000000000000001,
-            "GSY": 0.6,
-            "SHY": 0.0
-          },
-          "equity_picks": {
-            "Developed": "EWP",
-            "Asia": "EPI",
-            "Latin America": "EWZ",
-            "Other / residual (unverified)": "EZA"
-          },
-          "defensive_picks": [
-            "GSY",
-            "SHY"
-          ],
-          "risk_regime": {
-            "equity_weight": 0.6,
-            "state": "RISK_ON",
-            "acwi_return_68d": 0.04376519669649914,
-            "acwi_above_sma200": true,
-            "acwi_sma200": 87.84450199127197
-          }
-        },
         {
           "signal_date": "2023-12-31",
           "holding_from": "2023-12-31",
           "holding_to": "2024-01-31",
-          "return": 0.024829051059492624,
+          "return": 0.024828996908603296,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -188,16 +154,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10162475780869262,
+            "acwi_return_68d": 0.10162476660402375,
             "acwi_above_sma200": true,
-            "acwi_sma200": 89.04496826171875
+            "acwi_sma200": 89.0449686050415
           }
         },
         {
           "signal_date": "2024-01-31",
           "holding_from": "2024-01-31",
           "holding_to": "2024-02-29",
-          "return": 0.008987674412394231,
+          "return": 0.00898790029619434,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -224,14 +190,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.14048723361992566,
             "acwi_above_sma200": true,
-            "acwi_sma200": 90.3892668914795
+            "acwi_sma200": 90.38926685333251
           }
         },
         {
           "signal_date": "2024-02-29",
           "holding_from": "2024-02-29",
           "holding_to": "2024-03-31",
-          "return": 0.012670865608982673,
+          "return": 0.01267053539710239,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -256,16 +222,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10277521605613171,
+            "acwi_return_68d": 0.10277511638940973,
             "acwi_above_sma200": true,
-            "acwi_sma200": 91.81609485626221
+            "acwi_sma200": 91.8160945892334
           }
         },
         {
           "signal_date": "2024-03-31",
           "holding_from": "2024-03-31",
           "holding_to": "2024-04-30",
-          "return": 0.0020462748366656403,
+          "return": 0.0020465696783027454,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -290,16 +256,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08837017277426518,
+            "acwi_return_68d": 0.08837009375923488,
             "acwi_above_sma200": true,
-            "acwi_sma200": 93.4855456161499
+            "acwi_sma200": 93.48554523468017
           }
         },
         {
           "signal_date": "2024-04-30",
           "holding_from": "2024-04-30",
           "holding_to": "2024-05-31",
-          "return": 0.010463310429201345,
+          "return": 0.010463400953115265,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -324,16 +290,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04096445639728197,
+            "acwi_return_68d": 0.040964296476942996,
             "acwi_above_sma200": true,
-            "acwi_sma200": 94.83986038208008
+            "acwi_sma200": 94.83985980987549
           }
         },
         {
           "signal_date": "2024-05-31",
           "holding_from": "2024-05-31",
           "holding_to": "2024-06-30",
-          "return": 0.006139004777935719,
+          "return": 0.006138821011272055,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -358,16 +324,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0403673124095727,
+            "acwi_return_68d": 0.040367234502628246,
             "acwi_above_sma200": true,
-            "acwi_sma200": 96.28613445281982
+            "acwi_sma200": 96.28613353729249
           }
         },
         {
           "signal_date": "2024-06-30",
           "holding_from": "2024-06-30",
           "holding_to": "2024-07-31",
-          "return": 0.0037843088836198024,
+          "return": 0.003784464573258761,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -392,16 +358,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03058371670239679,
+            "acwi_return_68d": 0.03058371892578471,
             "acwi_above_sma200": true,
-            "acwi_sma200": 97.95786033630371
+            "acwi_sma200": 97.95785972595215
           }
         },
         {
           "signal_date": "2024-07-31",
           "holding_from": "2024-07-31",
           "holding_to": "2024-08-31",
-          "return": -0.006503765338795708,
+          "return": -0.006503790343965754,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -428,14 +394,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07780603305493039,
             "acwi_above_sma200": true,
-            "acwi_sma200": 100.32825481414795
+            "acwi_sma200": 100.32825393676758
           }
         },
         {
           "signal_date": "2024-08-31",
           "holding_from": "2024-08-31",
           "holding_to": "2024-09-30",
-          "return": 0.00566240745089952,
+          "return": 0.005662489235318535,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -460,16 +426,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06291265535249724,
+            "acwi_return_68d": 0.06291273192830049,
             "acwi_above_sma200": true,
-            "acwi_sma200": 102.75973670959473
+            "acwi_sma200": 102.75973545074463
           }
         },
         {
           "signal_date": "2024-09-30",
           "holding_from": "2024-09-30",
           "holding_to": "2024-10-31",
-          "return": 0.015278046945441881,
+          "return": 0.01527794898540491,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -494,16 +460,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06503340483506936,
+            "acwi_return_68d": 0.06503332960614538,
             "acwi_above_sma200": true,
-            "acwi_sma200": 104.72013423919678
+            "acwi_sma200": 104.72013313293456
           }
         },
         {
           "signal_date": "2024-10-31",
           "holding_from": "2024-10-31",
           "holding_to": "2024-11-30",
-          "return": 0.04552243969771075,
+          "return": 0.045522534569921946,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -528,16 +494,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03795345717426546,
+            "acwi_return_68d": 0.03795338686469596,
             "acwi_above_sma200": true,
-            "acwi_sma200": 106.86258331298828
+            "acwi_sma200": 106.862582321167
           }
         },
         {
           "signal_date": "2024-11-30",
           "holding_from": "2024-11-30",
           "holding_to": "2024-12-31",
-          "return": 0.012159881439646858,
+          "return": 0.012159762267026863,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -562,16 +528,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04165941780832361,
+            "acwi_return_68d": 0.04165955628505724,
             "acwi_above_sma200": true,
-            "acwi_sma200": 108.56376659393311
+            "acwi_sma200": 108.56376583099365
           }
         },
         {
           "signal_date": "2024-12-31",
           "holding_from": "2024-12-31",
           "holding_to": "2025-01-31",
-          "return": 0.018917403056381676,
+          "return": 0.018917399359711595,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -596,16 +562,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.004090978403351264,
+            "acwi_return_68d": -0.00409104474827926,
             "acwi_above_sma200": true,
-            "acwi_sma200": 110.08118251800538
+            "acwi_sma200": 110.08118167877197
           }
         },
         {
           "signal_date": "2025-01-31",
           "holding_from": "2025-01-31",
           "holding_to": "2025-02-28",
-          "return": 0.00258597589299292,
+          "return": 0.002585986887921443,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -632,14 +598,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.02041180576750956,
             "acwi_above_sma200": true,
-            "acwi_sma200": 111.27295574188233
+            "acwi_sma200": 111.27295501708984
           }
         },
         {
           "signal_date": "2025-02-28",
           "holding_from": "2025-02-28",
           "holding_to": "2025-03-31",
-          "return": -0.02350170302291199,
+          "return": -0.023501456311025293,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -666,14 +632,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.022329611055406096,
             "acwi_above_sma200": true,
-            "acwi_sma200": 112.8103366470337
+            "acwi_sma200": 112.81033596038819
           }
         },
         {
           "signal_date": "2025-03-31",
           "holding_from": "2025-03-31",
           "holding_to": "2025-04-30",
-          "return": -0.04041582481510375,
+          "return": -0.04041612537524952,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -698,16 +664,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.006826589103801739,
+            "acwi_return_68d": -0.006826522493587839,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.65744079589844
+            "acwi_sma200": 113.65744022369385
           }
         },
         {
           "signal_date": "2025-04-30",
           "holding_from": "2025-04-30",
           "holding_to": "2025-05-31",
-          "return": 0.020674401243546914,
+          "return": 0.020674474986941638,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -734,14 +700,14 @@
             "state": "RISK_OFF",
             "acwi_return_68d": -0.036326213005404506,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.66343570709229
+            "acwi_sma200": 113.66343521118164
           }
         },
         {
           "signal_date": "2025-05-31",
           "holding_from": "2025-05-31",
           "holding_to": "2025-06-30",
-          "return": -0.013046496967649923,
+          "return": -0.013046463819236243,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -768,14 +734,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.012445789554873521,
             "acwi_above_sma200": true,
-            "acwi_sma200": 114.74162326812744
+            "acwi_sma200": 114.7416231918335
           }
         },
         {
           "signal_date": "2025-06-30",
           "holding_from": "2025-06-30",
           "holding_to": "2025-07-31",
-          "return": 0.033888503026450634,
+          "return": 0.03388841952999111,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -800,16 +766,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09843372145543783,
+            "acwi_return_68d": 0.09843378807440528,
             "acwi_above_sma200": true,
-            "acwi_sma200": 115.93669372558594
+            "acwi_sma200": 115.9366937637329
           }
         },
         {
           "signal_date": "2025-07-31",
           "holding_from": "2025-07-31",
           "holding_to": "2025-08-31",
-          "return": 0.006725387882079659,
+          "return": 0.006725393063243823,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -834,16 +800,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.1544756359179944,
+            "acwi_return_68d": 0.15447556663286255,
             "acwi_above_sma200": true,
-            "acwi_sma200": 117.41849311828614
+            "acwi_sma200": 117.41849292755127
           }
         },
         {
           "signal_date": "2025-08-31",
           "holding_from": "2025-08-31",
           "holding_to": "2025-09-30",
-          "return": 0.020536986960741688,
+          "return": 0.020536997828615622,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -868,16 +834,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09610854851318429,
+            "acwi_return_68d": 0.09610860642254804,
             "acwi_above_sma200": true,
-            "acwi_sma200": 118.94297546386719
+            "acwi_sma200": 118.94297542572022
           }
         },
         {
           "signal_date": "2025-09-30",
           "holding_from": "2025-09-30",
           "holding_to": "2025-10-31",
-          "return": 0.01588939262616007,
+          "return": 0.015889441418050376,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -904,14 +870,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.09280639918949651,
             "acwi_above_sma200": true,
-            "acwi_sma200": 120.70657417297363
+            "acwi_sma200": 120.70657398223877
           }
         },
         {
           "signal_date": "2025-10-31",
           "holding_from": "2025-10-31",
           "holding_to": "2025-11-30",
-          "return": 0.0023002463238344095,
+          "return": 0.0023002462230554688,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -936,16 +902,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0770813721789525,
+            "acwi_return_68d": 0.07708150015006066,
             "acwi_above_sma200": true,
-            "acwi_sma200": 123.163440284729
+            "acwi_sma200": 123.16344039916993
           }
         },
         {
           "signal_date": "2025-11-30",
           "holding_from": "2025-11-30",
           "holding_to": "2025-12-31",
-          "return": -0.0010114262952409803,
+          "return": -0.0010114759836264975,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -970,16 +936,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05401576141042641,
+            "acwi_return_68d": 0.05401587762958937,
             "acwi_above_sma200": true,
-            "acwi_sma200": 124.95477809906006
+            "acwi_sma200": 124.95477813720703
           }
         },
         {
           "signal_date": "2025-12-31",
           "holding_from": "2025-12-31",
           "holding_to": "2026-01-31",
-          "return": -0.008111747845394257,
+          "return": -0.008111748491672066,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1004,16 +970,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03957107814316552,
+            "acwi_return_68d": 0.03957119625098349,
             "acwi_above_sma200": true,
-            "acwi_sma200": 127.43396747589111
+            "acwi_sma200": 127.43396739959717
           }
         },
         {
           "signal_date": "2026-01-31",
           "holding_from": "2026-01-31",
           "holding_to": "2026-02-28",
-          "return": 0.02287024981165442,
+          "return": 0.022870249977945623,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1038,16 +1004,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0555037684905062,
+            "acwi_return_68d": 0.05550388066465417,
             "acwi_above_sma200": true,
-            "acwi_sma200": 130.61337497711182
+            "acwi_sma200": 130.61337501525878
           }
         },
         {
           "signal_date": "2026-02-28",
           "holding_from": "2026-02-28",
           "holding_to": "2026-03-31",
-          "return": 0.0018527796119525153,
+          "return": 0.0018527345063277245,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1072,16 +1038,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08213744139754842,
+            "acwi_return_68d": 0.0821375642608908,
             "acwi_above_sma200": true,
-            "acwi_sma200": 133.64806167602538
+            "acwi_sma200": 133.64806175231934
           }
         },
         {
           "signal_date": "2026-03-31",
           "holding_from": "2026-03-31",
           "holding_to": "2026-04-30",
-          "return": 0.011934249391070795,
+          "return": 0.011934245541098898,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -1106,16 +1072,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.01802577179587772,
+            "acwi_return_68d": -0.018025664036703137,
             "acwi_above_sma200": true,
-            "acwi_sma200": 135.60668048858642
+            "acwi_sma200": 135.6066804122925
           }
         },
         {
           "signal_date": "2026-04-30",
           "holding_from": "2026-04-30",
           "holding_to": "2026-05-31",
-          "return": 0.0032155719040318775,
+          "return": 0.003215666394340566,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1140,16 +1106,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.046474554741071206,
+            "acwi_return_68d": 0.04647466648556464,
             "acwi_above_sma200": true,
-            "acwi_sma200": 137.7511013031006
+            "acwi_sma200": 137.7511010360718
           }
         },
         {
           "signal_date": "2026-05-31",
           "holding_from": "2026-05-31",
           "holding_to": "2026-06-30",
-          "return": 0.012877425939477272,
+          "return": 0.012877282766299292,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1176,14 +1142,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07390090432247676,
             "acwi_above_sma200": true,
-            "acwi_sma200": 140.27372093200682
+            "acwi_sma200": 140.27372077941894
           }
         },
         {
           "signal_date": "2026-06-30",
           "holding_from": "2026-06-30",
           "holding_to": "2026-07-31",
-          "return": 0.011216853224867984,
+          "return": 0.011216946069976252,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1217,7 +1183,7 @@
           "signal_date": "2026-07-31",
           "holding_from": "2026-07-31",
           "holding_to": "2026-08-31",
-          "return": 0.017378405316751167,
+          "return": 0.017378497875064625,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1242,16 +1208,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05491646104485448,
+            "acwi_return_68d": 0.05491657033971009,
             "acwi_above_sma200": true,
-            "acwi_sma200": 144.96162452697754
+            "acwi_sma200": 144.9616242980957
           }
         },
         {
           "signal_date": "2026-08-31",
           "holding_from": "2026-08-31",
           "holding_to": "2026-09-30",
-          "return": 0.0142120232833427,
+          "return": 0.014211975973470459,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_ON",
@@ -1278,7 +1244,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.036758092689450406,
             "acwi_above_sma200": true,
-            "acwi_sma200": 147.3216468811035
+            "acwi_sma200": 147.3216464996338
           }
         },
         {
@@ -1312,7 +1278,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.029436650303619638,
             "acwi_above_sma200": true,
-            "acwi_sma200": 149.60290420532226
+            "acwi_sma200": 149.60290405273437
           }
         },
         {
@@ -1346,7 +1312,41 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.00924906209150489,
             "acwi_above_sma200": true,
-            "acwi_sma200": 151.52544395446776
+            "acwi_sma200": 151.525443649292
+          }
+        },
+        {
+          "signal_date": "2026-11-30",
+          "holding_from": "2026-11-30",
+          "holding_to": "2026-12-31",
+          "return": 0.012456390020924468,
+          "equity_weight": 0.4,
+          "defensive_weight": 0.6,
+          "risk_state": "RISK_OFF",
+          "weights": {
+            "EWL": 0.16000000000000003,
+            "EPI": 0.16000000000000003,
+            "EWZ": 0.04000000000000001,
+            "GREK": 0.04000000000000001,
+            "GSY": 0.6,
+            "SHY": 0.0
+          },
+          "equity_picks": {
+            "Developed": "EWL",
+            "Asia": "EPI",
+            "Latin America": "EWZ",
+            "Other / residual (unverified)": "GREK"
+          },
+          "defensive_picks": [
+            "GSY",
+            "SHY"
+          ],
+          "risk_regime": {
+            "equity_weight": 0.4,
+            "state": "RISK_OFF",
+            "acwi_return_68d": -0.05399497672973408,
+            "acwi_above_sma200": false,
+            "acwi_sma200": 152.2991972351074
           }
         }
       ],
@@ -1849,7 +1849,7 @@
               "GSY",
               "SHY"
             ],
-            "common_ticker_weight_overlap": 0.8200000000000001,
+            "common_ticker_weight_overlap": 0.82,
             "matching_tickers": [
               "EWS",
               "EWZ",
@@ -1908,57 +1908,23 @@
     },
     "fixed_50": {
       "metrics_common_period": {
-        "months": 247,
-        "total_return": 2.6151502198838896,
-        "cagr": 0.06442594091709553,
-        "volatility": 0.08521657108868375,
-        "sharpe_zero_rf": 0.7770303595544632,
-        "max_drawdown": -0.2729917346660471,
-        "ulcer_index": 7.527173831382336,
-        "monthly_win_rate": 0.6234817813765182,
-        "avg_monthly_turnover": 0.3595528455284553
+        "months": 248,
+        "total_return": 2.6395917838792498,
+        "cagr": 0.06450501092980465,
+        "volatility": 0.085044179275967,
+        "sharpe_zero_rf": 0.7793124701888231,
+        "max_drawdown": -0.27299096299877956,
+        "ulcer_index": 7.512427036776058,
+        "monthly_win_rate": 0.625,
+        "avg_monthly_turnover": 0.35971659919028337
       },
-      "months_common_period": 247,
+      "months_common_period": 248,
       "history_last_36_months": [
-        {
-          "signal_date": "2023-11-30",
-          "holding_from": "2023-11-30",
-          "holding_to": "2023-12-31",
-          "return": 0.018571700379145906,
-          "equity_weight": 0.5,
-          "defensive_weight": 0.5,
-          "risk_state": "RISK_ON",
-          "weights": {
-            "EWP": 0.2,
-            "EPI": 0.2,
-            "EWZ": 0.05,
-            "EZA": 0.05,
-            "GSY": 0.5,
-            "SHY": 0.0
-          },
-          "equity_picks": {
-            "Developed": "EWP",
-            "Asia": "EPI",
-            "Latin America": "EWZ",
-            "Other / residual (unverified)": "EZA"
-          },
-          "defensive_picks": [
-            "GSY",
-            "SHY"
-          ],
-          "risk_regime": {
-            "equity_weight": 0.6,
-            "state": "RISK_ON",
-            "acwi_return_68d": 0.04376519669649914,
-            "acwi_above_sma200": true,
-            "acwi_sma200": 87.84450199127197
-          }
-        },
         {
           "signal_date": "2023-12-31",
           "holding_from": "2023-12-31",
           "holding_to": "2024-01-31",
-          "return": 0.024361201249805786,
+          "return": 0.02436115563549479,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -1983,16 +1949,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10162475780869262,
+            "acwi_return_68d": 0.10162476660402375,
             "acwi_above_sma200": true,
-            "acwi_sma200": 89.04496826171875
+            "acwi_sma200": 89.0449686050415
           }
         },
         {
           "signal_date": "2024-01-31",
           "holding_from": "2024-01-31",
           "holding_to": "2024-02-29",
-          "return": 0.010431148826591574,
+          "return": 0.010431343363203283,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2019,14 +1985,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.14048723361992566,
             "acwi_above_sma200": true,
-            "acwi_sma200": 90.3892668914795
+            "acwi_sma200": 90.38926685333251
           }
         },
         {
           "signal_date": "2024-02-29",
           "holding_from": "2024-02-29",
           "holding_to": "2024-03-31",
-          "return": 0.013540021625167098,
+          "return": 0.013539740338106565,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2051,16 +2017,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10277521605613171,
+            "acwi_return_68d": 0.10277511638940973,
             "acwi_above_sma200": true,
-            "acwi_sma200": 91.81609485626221
+            "acwi_sma200": 91.8160945892334
           }
         },
         {
           "signal_date": "2024-03-31",
           "holding_from": "2024-03-31",
           "holding_to": "2024-04-30",
-          "return": 6.795216741517507e-06,
+          "return": 7.0321593526045945e-06,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2085,16 +2051,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08837017277426518,
+            "acwi_return_68d": 0.08837009375923488,
             "acwi_above_sma200": true,
-            "acwi_sma200": 93.4855456161499
+            "acwi_sma200": 93.48554523468017
           }
         },
         {
           "signal_date": "2024-04-30",
           "holding_from": "2024-04-30",
           "holding_to": "2024-05-31",
-          "return": 0.014260490708501994,
+          "return": 0.014260561037811703,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2119,16 +2085,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04096445639728197,
+            "acwi_return_68d": 0.040964296476942996,
             "acwi_above_sma200": true,
-            "acwi_sma200": 94.83986038208008
+            "acwi_sma200": 94.83985980987549
           }
         },
         {
           "signal_date": "2024-05-31",
           "holding_from": "2024-05-31",
           "holding_to": "2024-06-30",
-          "return": 0.0035535484710531584,
+          "return": 0.0035534060397466316,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2153,16 +2119,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0403673124095727,
+            "acwi_return_68d": 0.040367234502628246,
             "acwi_above_sma200": true,
-            "acwi_sma200": 96.28613445281982
+            "acwi_sma200": 96.28613353729249
           }
         },
         {
           "signal_date": "2024-06-30",
           "holding_from": "2024-06-30",
           "holding_to": "2024-07-31",
-          "return": 0.005478538630704355,
+          "return": 0.005478669334404218,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2187,16 +2153,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03058371670239679,
+            "acwi_return_68d": 0.03058371892578471,
             "acwi_above_sma200": true,
-            "acwi_sma200": 97.95786033630371
+            "acwi_sma200": 97.95785972595215
           }
         },
         {
           "signal_date": "2024-07-31",
           "holding_from": "2024-07-31",
           "holding_to": "2024-08-31",
-          "return": -0.003728907784931179,
+          "return": -0.003728918148649618,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2223,14 +2189,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07780603305493039,
             "acwi_above_sma200": true,
-            "acwi_sma200": 100.32825481414795
+            "acwi_sma200": 100.32825393676758
           }
         },
         {
           "signal_date": "2024-08-31",
           "holding_from": "2024-08-31",
           "holding_to": "2024-09-30",
-          "return": 0.00770684719598469,
+          "return": 0.007706907501300098,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2255,16 +2221,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06291265535249724,
+            "acwi_return_68d": 0.06291273192830049,
             "acwi_above_sma200": true,
-            "acwi_sma200": 102.75973670959473
+            "acwi_sma200": 102.75973545074463
           }
         },
         {
           "signal_date": "2024-09-30",
           "holding_from": "2024-09-30",
           "holding_to": "2024-10-31",
-          "return": 0.01129444592394857,
+          "return": 0.011294366816714696,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2289,16 +2255,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06503340483506936,
+            "acwi_return_68d": 0.06503332960614538,
             "acwi_above_sma200": true,
-            "acwi_sma200": 104.72013423919678
+            "acwi_sma200": 104.72013313293456
           }
         },
         {
           "signal_date": "2024-10-31",
           "holding_from": "2024-10-31",
           "holding_to": "2024-11-30",
-          "return": 0.04874682030281763,
+          "return": 0.048746895792889156,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2323,16 +2289,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03795345717426546,
+            "acwi_return_68d": 0.03795338686469596,
             "acwi_above_sma200": true,
-            "acwi_sma200": 106.86258331298828
+            "acwi_sma200": 106.862582321167
           }
         },
         {
           "signal_date": "2024-11-30",
           "holding_from": "2024-11-30",
           "holding_to": "2024-12-31",
-          "return": 0.010294677364310889,
+          "return": 0.01029459213975148,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2357,16 +2323,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04165941780832361,
+            "acwi_return_68d": 0.04165955628505724,
             "acwi_above_sma200": true,
-            "acwi_sma200": 108.56376659393311
+            "acwi_sma200": 108.56376583099365
           }
         },
         {
           "signal_date": "2024-12-31",
           "holding_from": "2024-12-31",
           "holding_to": "2025-01-31",
-          "return": 0.022337593205518314,
+          "return": 0.022337567699714178,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_OFF",
@@ -2391,16 +2357,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.004090978403351264,
+            "acwi_return_68d": -0.00409104474827926,
             "acwi_above_sma200": true,
-            "acwi_sma200": 110.08118251800538
+            "acwi_sma200": 110.08118167877197
           }
         },
         {
           "signal_date": "2025-01-31",
           "holding_from": "2025-01-31",
           "holding_to": "2025-02-28",
-          "return": 0.0020414315991807985,
+          "return": 0.0020414453428416746,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2427,14 +2393,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.02041180576750956,
             "acwi_above_sma200": true,
-            "acwi_sma200": 111.27295574188233
+            "acwi_sma200": 111.27295501708984
           }
         },
         {
           "signal_date": "2025-02-28",
           "holding_from": "2025-02-28",
           "holding_to": "2025-03-31",
-          "return": -0.020268666613573405,
+          "return": -0.020268457103781,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2461,14 +2427,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.022329611055406096,
             "acwi_above_sma200": true,
-            "acwi_sma200": 112.8103366470337
+            "acwi_sma200": 112.81033596038819
           }
         },
         {
           "signal_date": "2025-03-31",
           "holding_from": "2025-03-31",
           "holding_to": "2025-04-30",
-          "return": -0.03894694727297099,
+          "return": -0.038947205599696555,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_OFF",
@@ -2493,16 +2459,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.006826589103801739,
+            "acwi_return_68d": -0.006826522493587839,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.65744079589844
+            "acwi_sma200": 113.65744022369385
           }
         },
         {
           "signal_date": "2025-04-30",
           "holding_from": "2025-04-30",
           "holding_to": "2025-05-31",
-          "return": 0.02471298612186823,
+          "return": 0.02471305775692545,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_OFF",
@@ -2529,14 +2495,14 @@
             "state": "RISK_OFF",
             "acwi_return_68d": -0.036326213005404506,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.66343570709229
+            "acwi_sma200": 113.66343521118164
           }
         },
         {
           "signal_date": "2025-05-31",
           "holding_from": "2025-05-31",
           "holding_to": "2025-06-30",
-          "return": -0.010078830885046353,
+          "return": -0.010078809222119678,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2563,14 +2529,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.012445789554873521,
             "acwi_above_sma200": true,
-            "acwi_sma200": 114.74162326812744
+            "acwi_sma200": 114.7416231918335
           }
         },
         {
           "signal_date": "2025-06-30",
           "holding_from": "2025-06-30",
           "holding_to": "2025-07-31",
-          "return": 0.03487209984560424,
+          "return": 0.034872037167029024,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2595,16 +2561,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09843372145543783,
+            "acwi_return_68d": 0.09843378807440528,
             "acwi_above_sma200": true,
-            "acwi_sma200": 115.93669372558594
+            "acwi_sma200": 115.9366937637329
           }
         },
         {
           "signal_date": "2025-07-31",
           "holding_from": "2025-07-31",
           "holding_to": "2025-08-31",
-          "return": 0.012588071062975548,
+          "return": 0.01258807744115642,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2629,16 +2595,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.1544756359179944,
+            "acwi_return_68d": 0.15447556663286255,
             "acwi_above_sma200": true,
-            "acwi_sma200": 117.41849311828614
+            "acwi_sma200": 117.41849292755127
           }
         },
         {
           "signal_date": "2025-08-31",
           "holding_from": "2025-08-31",
           "holding_to": "2025-09-30",
-          "return": 0.02566725214991239,
+          "return": 0.025667265648960713,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2663,16 +2629,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09610854851318429,
+            "acwi_return_68d": 0.09610860642254804,
             "acwi_above_sma200": true,
-            "acwi_sma200": 118.94297546386719
+            "acwi_sma200": 118.94297542572022
           }
         },
         {
           "signal_date": "2025-09-30",
           "holding_from": "2025-09-30",
           "holding_to": "2025-10-31",
-          "return": 0.015518325263920829,
+          "return": 0.015518365890152985,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2699,14 +2665,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.09280639918949651,
             "acwi_above_sma200": true,
-            "acwi_sma200": 120.70657417297363
+            "acwi_sma200": 120.70657398223877
           }
         },
         {
           "signal_date": "2025-10-31",
           "holding_from": "2025-10-31",
           "holding_to": "2025-11-30",
-          "return": 0.002571042918269928,
+          "return": 0.002571042792296252,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2731,16 +2697,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0770813721789525,
+            "acwi_return_68d": 0.07708150015006066,
             "acwi_above_sma200": true,
-            "acwi_sma200": 123.163440284729
+            "acwi_sma200": 123.16344039916993
           }
         },
         {
           "signal_date": "2025-11-30",
           "holding_from": "2025-11-30",
           "holding_to": "2025-12-31",
-          "return": 0.0008892861547529218,
+          "return": 0.0008892436679135418,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2765,16 +2731,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05401576141042641,
+            "acwi_return_68d": 0.05401587762958937,
             "acwi_above_sma200": true,
-            "acwi_sma200": 124.95477809906006
+            "acwi_sma200": 124.95477813720703
           }
         },
         {
           "signal_date": "2025-12-31",
           "holding_from": "2025-12-31",
           "holding_to": "2026-01-31",
-          "return": -0.006490816416410805,
+          "return": -0.006490817296700979,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2799,16 +2765,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03957107814316552,
+            "acwi_return_68d": 0.03957119625098349,
             "acwi_above_sma200": true,
-            "acwi_sma200": 127.43396747589111
+            "acwi_sma200": 127.43396739959717
           }
         },
         {
           "signal_date": "2026-01-31",
           "holding_from": "2026-01-31",
           "holding_to": "2026-02-28",
-          "return": 0.02426331046382635,
+          "return": 0.024263310602402388,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2833,16 +2799,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0555037684905062,
+            "acwi_return_68d": 0.05550388066465417,
             "acwi_above_sma200": true,
-            "acwi_sma200": 130.61337497711182
+            "acwi_sma200": 130.61337501525878
           }
         },
         {
           "signal_date": "2026-02-28",
           "holding_from": "2026-02-28",
           "holding_to": "2026-03-31",
-          "return": -0.005373011199895417,
+          "return": -0.005373047357327354,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2867,16 +2833,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08213744139754842,
+            "acwi_return_68d": 0.0821375642608908,
             "acwi_above_sma200": true,
-            "acwi_sma200": 133.64806167602538
+            "acwi_sma200": 133.64806175231934
           }
         },
         {
           "signal_date": "2026-03-31",
           "holding_from": "2026-03-31",
           "holding_to": "2026-04-30",
-          "return": 0.018780253776800482,
+          "return": 0.01878024881587348,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_OFF",
@@ -2901,16 +2867,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.01802577179587772,
+            "acwi_return_68d": -0.018025664036703137,
             "acwi_above_sma200": true,
-            "acwi_sma200": 135.60668048858642
+            "acwi_sma200": 135.6066804122925
           }
         },
         {
           "signal_date": "2026-04-30",
           "holding_from": "2026-04-30",
           "holding_to": "2026-05-31",
-          "return": 0.002434154797211985,
+          "return": 0.002434233539136077,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2935,16 +2901,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.046474554741071206,
+            "acwi_return_68d": 0.04647466648556464,
             "acwi_above_sma200": true,
-            "acwi_sma200": 137.7511013031006
+            "acwi_sma200": 137.7511010360718
           }
         },
         {
           "signal_date": "2026-05-31",
           "holding_from": "2026-05-31",
           "holding_to": "2026-06-30",
-          "return": 0.010143706122857976,
+          "return": 0.010143586811876437,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -2971,14 +2937,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07390090432247676,
             "acwi_above_sma200": true,
-            "acwi_sma200": 140.27372093200682
+            "acwi_sma200": 140.27372077941894
           }
         },
         {
           "signal_date": "2026-06-30",
           "holding_from": "2026-06-30",
           "holding_to": "2026-07-31",
-          "return": 0.015440897007956922,
+          "return": 0.01544097437888059,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -3012,7 +2978,7 @@
           "signal_date": "2026-07-31",
           "holding_from": "2026-07-31",
           "holding_to": "2026-08-31",
-          "return": 0.02234119230737841,
+          "return": 0.022341269439306144,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -3037,16 +3003,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05491646104485448,
+            "acwi_return_68d": 0.05491657033971009,
             "acwi_above_sma200": true,
-            "acwi_sma200": 144.96162452697754
+            "acwi_sma200": 144.9616242980957
           }
         },
         {
           "signal_date": "2026-08-31",
           "holding_from": "2026-08-31",
           "holding_to": "2026-09-30",
-          "return": 0.012422175184728435,
+          "return": 0.01242213575983464,
           "equity_weight": 0.5,
           "defensive_weight": 0.5,
           "risk_state": "RISK_ON",
@@ -3073,7 +3039,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.036758092689450406,
             "acwi_above_sma200": true,
-            "acwi_sma200": 147.3216468811035
+            "acwi_sma200": 147.3216464996338
           }
         },
         {
@@ -3107,7 +3073,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.029436650303619638,
             "acwi_above_sma200": true,
-            "acwi_sma200": 149.60290420532226
+            "acwi_sma200": 149.60290405273437
           }
         },
         {
@@ -3141,7 +3107,41 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.00924906209150489,
             "acwi_above_sma200": true,
-            "acwi_sma200": 151.52544395446776
+            "acwi_sma200": 151.525443649292
+          }
+        },
+        {
+          "signal_date": "2026-11-30",
+          "holding_from": "2026-11-30",
+          "holding_to": "2026-12-31",
+          "return": 0.006761995676351162,
+          "equity_weight": 0.5,
+          "defensive_weight": 0.5,
+          "risk_state": "RISK_OFF",
+          "weights": {
+            "EWL": 0.2,
+            "EPI": 0.2,
+            "EWZ": 0.05,
+            "GREK": 0.05,
+            "GSY": 0.5,
+            "SHY": 0.0
+          },
+          "equity_picks": {
+            "Developed": "EWL",
+            "Asia": "EPI",
+            "Latin America": "EWZ",
+            "Other / residual (unverified)": "GREK"
+          },
+          "defensive_picks": [
+            "GSY",
+            "SHY"
+          ],
+          "risk_regime": {
+            "equity_weight": 0.4,
+            "state": "RISK_OFF",
+            "acwi_return_68d": -0.05399497672973408,
+            "acwi_above_sma200": false,
+            "acwi_sma200": 152.2991972351074
           }
         }
       ],
@@ -3703,57 +3703,23 @@
     },
     "fixed_60": {
       "metrics_common_period": {
-        "months": 247,
-        "total_return": 2.954658931682699,
-        "cagr": 0.06907788493353872,
-        "volatility": 0.09710242731707604,
-        "sharpe_zero_rf": 0.7383221347868386,
-        "max_drawdown": -0.34371388398925196,
-        "ulcer_index": 9.381519074815973,
-        "monthly_win_rate": 0.631578947368421,
-        "avg_monthly_turnover": 0.3984959349593496
+        "months": 248,
+        "total_return": 2.958877365483788,
+        "cagr": 0.06884511463663867,
+        "volatility": 0.09691156222539431,
+        "sharpe_zero_rf": 0.7373257527765196,
+        "max_drawdown": -0.3437132535005132,
+        "ulcer_index": 9.36470759973642,
+        "monthly_win_rate": 0.6330645161290323,
+        "avg_monthly_turnover": 0.39882591093117403
       },
-      "months_common_period": 247,
+      "months_common_period": 248,
       "history_last_36_months": [
-        {
-          "signal_date": "2023-11-30",
-          "holding_from": "2023-11-30",
-          "holding_to": "2023-12-31",
-          "return": 0.02234553588139576,
-          "equity_weight": 0.6,
-          "defensive_weight": 0.4,
-          "risk_state": "RISK_ON",
-          "weights": {
-            "EWP": 0.24,
-            "EPI": 0.24,
-            "EWZ": 0.06,
-            "EZA": 0.06,
-            "GSY": 0.4,
-            "SHY": 0.0
-          },
-          "equity_picks": {
-            "Developed": "EWP",
-            "Asia": "EPI",
-            "Latin America": "EWZ",
-            "Other / residual (unverified)": "EZA"
-          },
-          "defensive_picks": [
-            "GSY",
-            "SHY"
-          ],
-          "risk_regime": {
-            "equity_weight": 0.6,
-            "state": "RISK_ON",
-            "acwi_return_68d": 0.04376519669649914,
-            "acwi_above_sma200": true,
-            "acwi_sma200": 87.84450199127197
-          }
-        },
         {
           "signal_date": "2023-12-31",
           "holding_from": "2023-12-31",
           "holding_to": "2024-01-31",
-          "return": 0.02389335144011917,
+          "return": 0.02389331436238651,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -3778,16 +3744,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10162475780869262,
+            "acwi_return_68d": 0.10162476660402375,
             "acwi_above_sma200": true,
-            "acwi_sma200": 89.04496826171875
+            "acwi_sma200": 89.0449686050415
           }
         },
         {
           "signal_date": "2024-01-31",
           "holding_from": "2024-01-31",
           "holding_to": "2024-02-29",
-          "return": 0.011874623240788917,
+          "return": 0.011874786430212003,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -3814,14 +3780,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.14048723361992566,
             "acwi_above_sma200": true,
-            "acwi_sma200": 90.3892668914795
+            "acwi_sma200": 90.38926685333251
           }
         },
         {
           "signal_date": "2024-02-29",
           "holding_from": "2024-02-29",
           "holding_to": "2024-03-31",
-          "return": 0.014409177641351079,
+          "return": 0.014408945279110963,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -3846,16 +3812,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10277521605613171,
+            "acwi_return_68d": 0.10277511638940973,
             "acwi_above_sma200": true,
-            "acwi_sma200": 91.81609485626221
+            "acwi_sma200": 91.8160945892334
           }
         },
         {
           "signal_date": "2024-03-31",
           "holding_from": "2024-03-31",
           "holding_to": "2024-04-30",
-          "return": -0.0020326844031826052,
+          "return": -0.002032505359597314,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -3880,16 +3846,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08837017277426518,
+            "acwi_return_68d": 0.08837009375923488,
             "acwi_above_sma200": true,
-            "acwi_sma200": 93.4855456161499
+            "acwi_sma200": 93.48554523468017
           }
         },
         {
           "signal_date": "2024-04-30",
           "holding_from": "2024-04-30",
           "holding_to": "2024-05-31",
-          "return": 0.01805767098780242,
+          "return": 0.01805772112250814,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -3914,16 +3880,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04096445639728197,
+            "acwi_return_68d": 0.040964296476942996,
             "acwi_above_sma200": true,
-            "acwi_sma200": 94.83986038208008
+            "acwi_sma200": 94.83985980987549
           }
         },
         {
           "signal_date": "2024-05-31",
           "holding_from": "2024-05-31",
           "holding_to": "2024-06-30",
-          "return": 0.0009680921641708196,
+          "return": 0.0009679910682214299,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -3948,16 +3914,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0403673124095727,
+            "acwi_return_68d": 0.040367234502628246,
             "acwi_above_sma200": true,
-            "acwi_sma200": 96.28613445281982
+            "acwi_sma200": 96.28613353729249
           }
         },
         {
           "signal_date": "2024-06-30",
           "holding_from": "2024-06-30",
           "holding_to": "2024-07-31",
-          "return": 0.007172768377788907,
+          "return": 0.007172874095549453,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -3982,16 +3948,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03058371670239679,
+            "acwi_return_68d": 0.03058371892578471,
             "acwi_above_sma200": true,
-            "acwi_sma200": 97.95786033630371
+            "acwi_sma200": 97.95785972595215
           }
         },
         {
           "signal_date": "2024-07-31",
           "holding_from": "2024-07-31",
           "holding_to": "2024-08-31",
-          "return": -0.0009540502310666499,
+          "return": -0.0009540459533337042,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4018,14 +3984,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07780603305493039,
             "acwi_above_sma200": true,
-            "acwi_sma200": 100.32825481414795
+            "acwi_sma200": 100.32825393676758
           }
         },
         {
           "signal_date": "2024-08-31",
           "holding_from": "2024-08-31",
           "holding_to": "2024-09-30",
-          "return": 0.009751286941069859,
+          "return": 0.009751325767281438,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4050,16 +4016,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06291265535249724,
+            "acwi_return_68d": 0.06291273192830049,
             "acwi_above_sma200": true,
-            "acwi_sma200": 102.75973670959473
+            "acwi_sma200": 102.75973545074463
           }
         },
         {
           "signal_date": "2024-09-30",
           "holding_from": "2024-09-30",
           "holding_to": "2024-10-31",
-          "return": 0.007310844902455482,
+          "return": 0.007310784648024704,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4084,16 +4050,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06503340483506936,
+            "acwi_return_68d": 0.06503332960614538,
             "acwi_above_sma200": true,
-            "acwi_sma200": 104.72013423919678
+            "acwi_sma200": 104.72013313293456
           }
         },
         {
           "signal_date": "2024-10-31",
           "holding_from": "2024-10-31",
           "holding_to": "2024-11-30",
-          "return": 0.05197120090792451,
+          "return": 0.05197125701585659,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4118,16 +4084,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03795345717426546,
+            "acwi_return_68d": 0.03795338686469596,
             "acwi_above_sma200": true,
-            "acwi_sma200": 106.86258331298828
+            "acwi_sma200": 106.862582321167
           }
         },
         {
           "signal_date": "2024-11-30",
           "holding_from": "2024-11-30",
           "holding_to": "2024-12-31",
-          "return": 0.00842947328897492,
+          "return": 0.008429422012476095,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4152,16 +4118,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04165941780832361,
+            "acwi_return_68d": 0.04165955628505724,
             "acwi_above_sma200": true,
-            "acwi_sma200": 108.56376659393311
+            "acwi_sma200": 108.56376583099365
           }
         },
         {
           "signal_date": "2024-12-31",
           "holding_from": "2024-12-31",
           "holding_to": "2025-01-31",
-          "return": 0.02575778335465495,
+          "return": 0.02575773603971654,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_OFF",
@@ -4186,16 +4152,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.004090978403351264,
+            "acwi_return_68d": -0.00409104474827926,
             "acwi_above_sma200": true,
-            "acwi_sma200": 110.08118251800538
+            "acwi_sma200": 110.08118167877197
           }
         },
         {
           "signal_date": "2025-01-31",
           "holding_from": "2025-01-31",
           "holding_to": "2025-02-28",
-          "return": 0.0014968873053691212,
+          "return": 0.001496903797761684,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4222,14 +4188,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.02041180576750956,
             "acwi_above_sma200": true,
-            "acwi_sma200": 111.27295574188233
+            "acwi_sma200": 111.27295501708984
           }
         },
         {
           "signal_date": "2025-02-28",
           "holding_from": "2025-02-28",
           "holding_to": "2025-03-31",
-          "return": -0.01703563020423493,
+          "return": -0.017035457896536932,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4256,14 +4222,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.022329611055406096,
             "acwi_above_sma200": true,
-            "acwi_sma200": 112.8103366470337
+            "acwi_sma200": 112.81033596038819
           }
         },
         {
           "signal_date": "2025-03-31",
           "holding_from": "2025-03-31",
           "holding_to": "2025-04-30",
-          "return": -0.037478069730838226,
+          "return": -0.037478285824143365,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_OFF",
@@ -4288,16 +4254,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.006826589103801739,
+            "acwi_return_68d": -0.006826522493587839,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.65744079589844
+            "acwi_sma200": 113.65744022369385
           }
         },
         {
           "signal_date": "2025-04-30",
           "holding_from": "2025-04-30",
           "holding_to": "2025-05-31",
-          "return": 0.02875157100018977,
+          "return": 0.02875164052690926,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_OFF",
@@ -4324,14 +4290,14 @@
             "state": "RISK_OFF",
             "acwi_return_68d": -0.036326213005404506,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.66343570709229
+            "acwi_sma200": 113.66343521118164
           }
         },
         {
           "signal_date": "2025-05-31",
           "holding_from": "2025-05-31",
           "holding_to": "2025-06-30",
-          "return": -0.007111164802442782,
+          "return": -0.007111154625003113,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4358,14 +4324,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.012445789554873521,
             "acwi_above_sma200": true,
-            "acwi_sma200": 114.74162326812744
+            "acwi_sma200": 114.7416231918335
           }
         },
         {
           "signal_date": "2025-06-30",
           "holding_from": "2025-06-30",
           "holding_to": "2025-07-31",
-          "return": 0.035855696664758074,
+          "return": 0.03585565480406694,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4390,16 +4356,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09843372145543783,
+            "acwi_return_68d": 0.09843378807440528,
             "acwi_above_sma200": true,
-            "acwi_sma200": 115.93669372558594
+            "acwi_sma200": 115.9366937637329
           }
         },
         {
           "signal_date": "2025-07-31",
           "holding_from": "2025-07-31",
           "holding_to": "2025-08-31",
-          "return": 0.018450754243871215,
+          "return": 0.018450761819069017,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4424,16 +4390,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.1544756359179944,
+            "acwi_return_68d": 0.15447556663286255,
             "acwi_above_sma200": true,
-            "acwi_sma200": 117.41849311828614
+            "acwi_sma200": 117.41849292755127
           }
         },
         {
           "signal_date": "2025-08-31",
           "holding_from": "2025-08-31",
           "holding_to": "2025-09-30",
-          "return": 0.03079751733908309,
+          "return": 0.03079753346930536,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4458,16 +4424,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09610854851318429,
+            "acwi_return_68d": 0.09610860642254804,
             "acwi_above_sma200": true,
-            "acwi_sma200": 118.94297546386719
+            "acwi_sma200": 118.94297542572022
           }
         },
         {
           "signal_date": "2025-09-30",
           "holding_from": "2025-09-30",
           "holding_to": "2025-10-31",
-          "return": 0.015147257901681588,
+          "return": 0.015147290362255594,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4494,14 +4460,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.09280639918949651,
             "acwi_above_sma200": true,
-            "acwi_sma200": 120.70657417297363
+            "acwi_sma200": 120.70657398223877
           }
         },
         {
           "signal_date": "2025-10-31",
           "holding_from": "2025-10-31",
           "holding_to": "2025-11-30",
-          "return": 0.0028418395127056684,
+          "return": 0.0028418393615372572,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4526,16 +4492,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0770813721789525,
+            "acwi_return_68d": 0.07708150015006066,
             "acwi_above_sma200": true,
-            "acwi_sma200": 123.163440284729
+            "acwi_sma200": 123.16344039916993
           }
         },
         {
           "signal_date": "2025-11-30",
           "holding_from": "2025-11-30",
           "holding_to": "2025-12-31",
-          "return": 0.002789998604746602,
+          "return": 0.00278996331945347,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4560,16 +4526,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05401576141042641,
+            "acwi_return_68d": 0.05401587762958937,
             "acwi_above_sma200": true,
-            "acwi_sma200": 124.95477809906006
+            "acwi_sma200": 124.95477813720703
           }
         },
         {
           "signal_date": "2025-12-31",
           "holding_from": "2025-12-31",
           "holding_to": "2026-01-31",
-          "return": -0.004869884987427242,
+          "return": -0.004869886101730003,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4594,16 +4560,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03957107814316552,
+            "acwi_return_68d": 0.03957119625098349,
             "acwi_above_sma200": true,
-            "acwi_sma200": 127.43396747589111
+            "acwi_sma200": 127.43396739959717
           }
         },
         {
           "signal_date": "2026-01-31",
           "holding_from": "2026-01-31",
           "holding_to": "2026-02-28",
-          "return": 0.025656371115998278,
+          "return": 0.025656371226859154,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4628,16 +4594,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0555037684905062,
+            "acwi_return_68d": 0.05550388066465417,
             "acwi_above_sma200": true,
-            "acwi_sma200": 130.61337497711182
+            "acwi_sma200": 130.61337501525878
           }
         },
         {
           "signal_date": "2026-02-28",
           "holding_from": "2026-02-28",
           "holding_to": "2026-03-31",
-          "return": -0.01259880201174357,
+          "return": -0.012598829220982544,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4662,16 +4628,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08213744139754842,
+            "acwi_return_68d": 0.0821375642608908,
             "acwi_above_sma200": true,
-            "acwi_sma200": 133.64806167602538
+            "acwi_sma200": 133.64806175231934
           }
         },
         {
           "signal_date": "2026-03-31",
           "holding_from": "2026-03-31",
           "holding_to": "2026-04-30",
-          "return": 0.02562625816253039,
+          "return": 0.025626252090647617,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_OFF",
@@ -4696,16 +4662,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.01802577179587772,
+            "acwi_return_68d": -0.018025664036703137,
             "acwi_above_sma200": true,
-            "acwi_sma200": 135.60668048858642
+            "acwi_sma200": 135.6066804122925
           }
         },
         {
           "signal_date": "2026-04-30",
           "holding_from": "2026-04-30",
           "holding_to": "2026-05-31",
-          "return": 0.001652737690392314,
+          "return": 0.0016528006839315879,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4730,16 +4696,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.046474554741071206,
+            "acwi_return_68d": 0.04647466648556464,
             "acwi_above_sma200": true,
-            "acwi_sma200": 137.7511013031006
+            "acwi_sma200": 137.7511010360718
           }
         },
         {
           "signal_date": "2026-05-31",
           "holding_from": "2026-05-31",
           "holding_to": "2026-06-30",
-          "return": 0.007409986306238903,
+          "return": 0.007409890857453583,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4766,14 +4732,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07390090432247676,
             "acwi_above_sma200": true,
-            "acwi_sma200": 140.27372093200682
+            "acwi_sma200": 140.27372077941894
           }
         },
         {
           "signal_date": "2026-06-30",
           "holding_from": "2026-06-30",
           "holding_to": "2026-07-31",
-          "return": 0.019664940791045638,
+          "return": 0.019665002687784705,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4807,7 +4773,7 @@
           "signal_date": "2026-07-31",
           "holding_from": "2026-07-31",
           "holding_to": "2026-08-31",
-          "return": 0.027303979298005654,
+          "return": 0.027304041003547885,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4832,16 +4798,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05491646104485448,
+            "acwi_return_68d": 0.05491657033971009,
             "acwi_above_sma200": true,
-            "acwi_sma200": 144.96162452697754
+            "acwi_sma200": 144.9616242980957
           }
         },
         {
           "signal_date": "2026-08-31",
           "holding_from": "2026-08-31",
           "holding_to": "2026-09-30",
-          "return": 0.010632327086113946,
+          "return": 0.010632295546199044,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -4868,7 +4834,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.036758092689450406,
             "acwi_above_sma200": true,
-            "acwi_sma200": 147.3216468811035
+            "acwi_sma200": 147.3216464996338
           }
         },
         {
@@ -4902,7 +4868,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.029436650303619638,
             "acwi_above_sma200": true,
-            "acwi_sma200": 149.60290420532226
+            "acwi_sma200": 149.60290405273437
           }
         },
         {
@@ -4936,7 +4902,41 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.00924906209150489,
             "acwi_above_sma200": true,
-            "acwi_sma200": 151.52544395446776
+            "acwi_sma200": 151.525443649292
+          }
+        },
+        {
+          "signal_date": "2026-11-30",
+          "holding_from": "2026-11-30",
+          "holding_to": "2026-12-31",
+          "return": 0.0010676013317780786,
+          "equity_weight": 0.6,
+          "defensive_weight": 0.4,
+          "risk_state": "RISK_OFF",
+          "weights": {
+            "EWL": 0.24,
+            "EPI": 0.24,
+            "EWZ": 0.06,
+            "GREK": 0.06,
+            "GSY": 0.4,
+            "SHY": 0.0
+          },
+          "equity_picks": {
+            "Developed": "EWL",
+            "Asia": "EPI",
+            "Latin America": "EWZ",
+            "Other / residual (unverified)": "GREK"
+          },
+          "defensive_picks": [
+            "GSY",
+            "SHY"
+          ],
+          "risk_regime": {
+            "equity_weight": 0.4,
+            "state": "RISK_OFF",
+            "acwi_return_68d": -0.05399497672973408,
+            "acwi_above_sma200": false,
+            "acwi_sma200": 152.2991972351074
           }
         }
       ],
@@ -5498,57 +5498,23 @@
     },
     "dynamic_trend": {
       "metrics_common_period": {
-        "months": 247,
-        "total_return": 2.362741047150676,
-        "cagr": 0.060689682793859445,
-        "volatility": 0.08414569531063147,
-        "sharpe_zero_rf": 0.7438520126787597,
-        "max_drawdown": -0.2727367060913022,
-        "ulcer_index": 7.863566919993635,
-        "monthly_win_rate": 0.6356275303643725,
-        "avg_monthly_turnover": 0.3910365853658536
+        "months": 248,
+        "total_return": 2.40462699638778,
+        "cagr": 0.06107308943534462,
+        "volatility": 0.08399015299349133,
+        "sharpe_zero_rf": 0.7494003649298672,
+        "max_drawdown": -0.2727358268261122,
+        "ulcer_index": 7.848754372277045,
+        "monthly_win_rate": 0.6370967741935484,
+        "avg_monthly_turnover": 0.3915587044534413
       },
-      "months_common_period": 247,
+      "months_common_period": 248,
       "history_last_36_months": [
-        {
-          "signal_date": "2023-11-30",
-          "holding_from": "2023-11-30",
-          "holding_to": "2023-12-31",
-          "return": 0.02234553588139576,
-          "equity_weight": 0.6,
-          "defensive_weight": 0.4,
-          "risk_state": "RISK_ON",
-          "weights": {
-            "EWP": 0.24,
-            "EPI": 0.24,
-            "EWZ": 0.06,
-            "EZA": 0.06,
-            "GSY": 0.4,
-            "SHY": 0.0
-          },
-          "equity_picks": {
-            "Developed": "EWP",
-            "Asia": "EPI",
-            "Latin America": "EWZ",
-            "Other / residual (unverified)": "EZA"
-          },
-          "defensive_picks": [
-            "GSY",
-            "SHY"
-          ],
-          "risk_regime": {
-            "equity_weight": 0.6,
-            "state": "RISK_ON",
-            "acwi_return_68d": 0.04376519669649914,
-            "acwi_above_sma200": true,
-            "acwi_sma200": 87.84450199127197
-          }
-        },
         {
           "signal_date": "2023-12-31",
           "holding_from": "2023-12-31",
           "holding_to": "2024-01-31",
-          "return": 0.02389335144011917,
+          "return": 0.02389331436238651,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5573,16 +5539,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10162475780869262,
+            "acwi_return_68d": 0.10162476660402375,
             "acwi_above_sma200": true,
-            "acwi_sma200": 89.04496826171875
+            "acwi_sma200": 89.0449686050415
           }
         },
         {
           "signal_date": "2024-01-31",
           "holding_from": "2024-01-31",
           "holding_to": "2024-02-29",
-          "return": 0.011874623240788917,
+          "return": 0.011874786430212003,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5609,14 +5575,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.14048723361992566,
             "acwi_above_sma200": true,
-            "acwi_sma200": 90.3892668914795
+            "acwi_sma200": 90.38926685333251
           }
         },
         {
           "signal_date": "2024-02-29",
           "holding_from": "2024-02-29",
           "holding_to": "2024-03-31",
-          "return": 0.014409177641351079,
+          "return": 0.014408945279110963,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5641,16 +5607,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.10277521605613171,
+            "acwi_return_68d": 0.10277511638940973,
             "acwi_above_sma200": true,
-            "acwi_sma200": 91.81609485626221
+            "acwi_sma200": 91.8160945892334
           }
         },
         {
           "signal_date": "2024-03-31",
           "holding_from": "2024-03-31",
           "holding_to": "2024-04-30",
-          "return": -0.0020326844031826052,
+          "return": -0.002032505359597314,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5675,16 +5641,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08837017277426518,
+            "acwi_return_68d": 0.08837009375923488,
             "acwi_above_sma200": true,
-            "acwi_sma200": 93.4855456161499
+            "acwi_sma200": 93.48554523468017
           }
         },
         {
           "signal_date": "2024-04-30",
           "holding_from": "2024-04-30",
           "holding_to": "2024-05-31",
-          "return": 0.01805767098780242,
+          "return": 0.01805772112250814,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5709,16 +5675,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04096445639728197,
+            "acwi_return_68d": 0.040964296476942996,
             "acwi_above_sma200": true,
-            "acwi_sma200": 94.83986038208008
+            "acwi_sma200": 94.83985980987549
           }
         },
         {
           "signal_date": "2024-05-31",
           "holding_from": "2024-05-31",
           "holding_to": "2024-06-30",
-          "return": 0.0009680921641708196,
+          "return": 0.0009679910682214299,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5743,16 +5709,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0403673124095727,
+            "acwi_return_68d": 0.040367234502628246,
             "acwi_above_sma200": true,
-            "acwi_sma200": 96.28613445281982
+            "acwi_sma200": 96.28613353729249
           }
         },
         {
           "signal_date": "2024-06-30",
           "holding_from": "2024-06-30",
           "holding_to": "2024-07-31",
-          "return": 0.007172768377788907,
+          "return": 0.007172874095549453,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5777,16 +5743,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03058371670239679,
+            "acwi_return_68d": 0.03058371892578471,
             "acwi_above_sma200": true,
-            "acwi_sma200": 97.95786033630371
+            "acwi_sma200": 97.95785972595215
           }
         },
         {
           "signal_date": "2024-07-31",
           "holding_from": "2024-07-31",
           "holding_to": "2024-08-31",
-          "return": -0.0009540502310666499,
+          "return": -0.0009540459533337042,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5813,14 +5779,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07780603305493039,
             "acwi_above_sma200": true,
-            "acwi_sma200": 100.32825481414795
+            "acwi_sma200": 100.32825393676758
           }
         },
         {
           "signal_date": "2024-08-31",
           "holding_from": "2024-08-31",
           "holding_to": "2024-09-30",
-          "return": 0.009751286941069859,
+          "return": 0.009751325767281438,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5845,16 +5811,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06291265535249724,
+            "acwi_return_68d": 0.06291273192830049,
             "acwi_above_sma200": true,
-            "acwi_sma200": 102.75973670959473
+            "acwi_sma200": 102.75973545074463
           }
         },
         {
           "signal_date": "2024-09-30",
           "holding_from": "2024-09-30",
           "holding_to": "2024-10-31",
-          "return": 0.007310844902455482,
+          "return": 0.007310784648024704,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5879,16 +5845,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.06503340483506936,
+            "acwi_return_68d": 0.06503332960614538,
             "acwi_above_sma200": true,
-            "acwi_sma200": 104.72013423919678
+            "acwi_sma200": 104.72013313293456
           }
         },
         {
           "signal_date": "2024-10-31",
           "holding_from": "2024-10-31",
           "holding_to": "2024-11-30",
-          "return": 0.05197120090792451,
+          "return": 0.05197125701585659,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5913,16 +5879,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03795345717426546,
+            "acwi_return_68d": 0.03795338686469596,
             "acwi_above_sma200": true,
-            "acwi_sma200": 106.86258331298828
+            "acwi_sma200": 106.862582321167
           }
         },
         {
           "signal_date": "2024-11-30",
           "holding_from": "2024-11-30",
           "holding_to": "2024-12-31",
-          "return": 0.00842947328897492,
+          "return": 0.008429422012476095,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -5947,16 +5913,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.04165941780832361,
+            "acwi_return_68d": 0.04165955628505724,
             "acwi_above_sma200": true,
-            "acwi_sma200": 108.56376659393311
+            "acwi_sma200": 108.56376583099365
           }
         },
         {
           "signal_date": "2024-12-31",
           "holding_from": "2024-12-31",
           "holding_to": "2025-01-31",
-          "return": 0.018917403056381676,
+          "return": 0.018917399359711595,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -5981,16 +5947,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.004090978403351264,
+            "acwi_return_68d": -0.00409104474827926,
             "acwi_above_sma200": true,
-            "acwi_sma200": 110.08118251800538
+            "acwi_sma200": 110.08118167877197
           }
         },
         {
           "signal_date": "2025-01-31",
           "holding_from": "2025-01-31",
           "holding_to": "2025-02-28",
-          "return": 0.0014968873053691212,
+          "return": 0.001496903797761684,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6017,14 +5983,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.02041180576750956,
             "acwi_above_sma200": true,
-            "acwi_sma200": 111.27295574188233
+            "acwi_sma200": 111.27295501708984
           }
         },
         {
           "signal_date": "2025-02-28",
           "holding_from": "2025-02-28",
           "holding_to": "2025-03-31",
-          "return": -0.01703563020423493,
+          "return": -0.017035457896536932,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6051,14 +6017,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.022329611055406096,
             "acwi_above_sma200": true,
-            "acwi_sma200": 112.8103366470337
+            "acwi_sma200": 112.81033596038819
           }
         },
         {
           "signal_date": "2025-03-31",
           "holding_from": "2025-03-31",
           "holding_to": "2025-04-30",
-          "return": -0.04041582481510375,
+          "return": -0.04041612537524952,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -6083,16 +6049,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.006826589103801739,
+            "acwi_return_68d": -0.006826522493587839,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.65744079589844
+            "acwi_sma200": 113.65744022369385
           }
         },
         {
           "signal_date": "2025-04-30",
           "holding_from": "2025-04-30",
           "holding_to": "2025-05-31",
-          "return": 0.020674401243546914,
+          "return": 0.020674474986941638,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -6119,14 +6085,14 @@
             "state": "RISK_OFF",
             "acwi_return_68d": -0.036326213005404506,
             "acwi_above_sma200": false,
-            "acwi_sma200": 113.66343570709229
+            "acwi_sma200": 113.66343521118164
           }
         },
         {
           "signal_date": "2025-05-31",
           "holding_from": "2025-05-31",
           "holding_to": "2025-06-30",
-          "return": -0.007111164802442782,
+          "return": -0.007111154625003113,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6153,14 +6119,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.012445789554873521,
             "acwi_above_sma200": true,
-            "acwi_sma200": 114.74162326812744
+            "acwi_sma200": 114.7416231918335
           }
         },
         {
           "signal_date": "2025-06-30",
           "holding_from": "2025-06-30",
           "holding_to": "2025-07-31",
-          "return": 0.035855696664758074,
+          "return": 0.03585565480406694,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6185,16 +6151,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09843372145543783,
+            "acwi_return_68d": 0.09843378807440528,
             "acwi_above_sma200": true,
-            "acwi_sma200": 115.93669372558594
+            "acwi_sma200": 115.9366937637329
           }
         },
         {
           "signal_date": "2025-07-31",
           "holding_from": "2025-07-31",
           "holding_to": "2025-08-31",
-          "return": 0.018450754243871215,
+          "return": 0.018450761819069017,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6219,16 +6185,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.1544756359179944,
+            "acwi_return_68d": 0.15447556663286255,
             "acwi_above_sma200": true,
-            "acwi_sma200": 117.41849311828614
+            "acwi_sma200": 117.41849292755127
           }
         },
         {
           "signal_date": "2025-08-31",
           "holding_from": "2025-08-31",
           "holding_to": "2025-09-30",
-          "return": 0.03079751733908309,
+          "return": 0.03079753346930536,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6253,16 +6219,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.09610854851318429,
+            "acwi_return_68d": 0.09610860642254804,
             "acwi_above_sma200": true,
-            "acwi_sma200": 118.94297546386719
+            "acwi_sma200": 118.94297542572022
           }
         },
         {
           "signal_date": "2025-09-30",
           "holding_from": "2025-09-30",
           "holding_to": "2025-10-31",
-          "return": 0.015147257901681588,
+          "return": 0.015147290362255594,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6289,14 +6255,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.09280639918949651,
             "acwi_above_sma200": true,
-            "acwi_sma200": 120.70657417297363
+            "acwi_sma200": 120.70657398223877
           }
         },
         {
           "signal_date": "2025-10-31",
           "holding_from": "2025-10-31",
           "holding_to": "2025-11-30",
-          "return": 0.0028418395127056684,
+          "return": 0.0028418393615372572,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6321,16 +6287,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0770813721789525,
+            "acwi_return_68d": 0.07708150015006066,
             "acwi_above_sma200": true,
-            "acwi_sma200": 123.163440284729
+            "acwi_sma200": 123.16344039916993
           }
         },
         {
           "signal_date": "2025-11-30",
           "holding_from": "2025-11-30",
           "holding_to": "2025-12-31",
-          "return": 0.002789998604746602,
+          "return": 0.00278996331945347,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6355,16 +6321,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05401576141042641,
+            "acwi_return_68d": 0.05401587762958937,
             "acwi_above_sma200": true,
-            "acwi_sma200": 124.95477809906006
+            "acwi_sma200": 124.95477813720703
           }
         },
         {
           "signal_date": "2025-12-31",
           "holding_from": "2025-12-31",
           "holding_to": "2026-01-31",
-          "return": -0.004869884987427242,
+          "return": -0.004869886101730003,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6389,16 +6355,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.03957107814316552,
+            "acwi_return_68d": 0.03957119625098349,
             "acwi_above_sma200": true,
-            "acwi_sma200": 127.43396747589111
+            "acwi_sma200": 127.43396739959717
           }
         },
         {
           "signal_date": "2026-01-31",
           "holding_from": "2026-01-31",
           "holding_to": "2026-02-28",
-          "return": 0.025656371115998278,
+          "return": 0.025656371226859154,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6423,16 +6389,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.0555037684905062,
+            "acwi_return_68d": 0.05550388066465417,
             "acwi_above_sma200": true,
-            "acwi_sma200": 130.61337497711182
+            "acwi_sma200": 130.61337501525878
           }
         },
         {
           "signal_date": "2026-02-28",
           "holding_from": "2026-02-28",
           "holding_to": "2026-03-31",
-          "return": -0.01259880201174357,
+          "return": -0.012598829220982544,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6457,16 +6423,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.08213744139754842,
+            "acwi_return_68d": 0.0821375642608908,
             "acwi_above_sma200": true,
-            "acwi_sma200": 133.64806167602538
+            "acwi_sma200": 133.64806175231934
           }
         },
         {
           "signal_date": "2026-03-31",
           "holding_from": "2026-03-31",
           "holding_to": "2026-04-30",
-          "return": 0.011934249391070795,
+          "return": 0.011934245541098898,
           "equity_weight": 0.4,
           "defensive_weight": 0.6,
           "risk_state": "RISK_OFF",
@@ -6491,16 +6457,16 @@
           "risk_regime": {
             "equity_weight": 0.4,
             "state": "RISK_OFF",
-            "acwi_return_68d": -0.01802577179587772,
+            "acwi_return_68d": -0.018025664036703137,
             "acwi_above_sma200": true,
-            "acwi_sma200": 135.60668048858642
+            "acwi_sma200": 135.6066804122925
           }
         },
         {
           "signal_date": "2026-04-30",
           "holding_from": "2026-04-30",
           "holding_to": "2026-05-31",
-          "return": 0.001652737690392314,
+          "return": 0.0016528006839315879,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6525,16 +6491,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.046474554741071206,
+            "acwi_return_68d": 0.04647466648556464,
             "acwi_above_sma200": true,
-            "acwi_sma200": 137.7511013031006
+            "acwi_sma200": 137.7511010360718
           }
         },
         {
           "signal_date": "2026-05-31",
           "holding_from": "2026-05-31",
           "holding_to": "2026-06-30",
-          "return": 0.007409986306238903,
+          "return": 0.007409890857453583,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6561,14 +6527,14 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.07390090432247676,
             "acwi_above_sma200": true,
-            "acwi_sma200": 140.27372093200682
+            "acwi_sma200": 140.27372077941894
           }
         },
         {
           "signal_date": "2026-06-30",
           "holding_from": "2026-06-30",
           "holding_to": "2026-07-31",
-          "return": 0.019664940791045638,
+          "return": 0.019665002687784705,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6602,7 +6568,7 @@
           "signal_date": "2026-07-31",
           "holding_from": "2026-07-31",
           "holding_to": "2026-08-31",
-          "return": 0.027303979298005654,
+          "return": 0.027304041003547885,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6627,16 +6593,16 @@
           "risk_regime": {
             "equity_weight": 0.6,
             "state": "RISK_ON",
-            "acwi_return_68d": 0.05491646104485448,
+            "acwi_return_68d": 0.05491657033971009,
             "acwi_above_sma200": true,
-            "acwi_sma200": 144.96162452697754
+            "acwi_sma200": 144.9616242980957
           }
         },
         {
           "signal_date": "2026-08-31",
           "holding_from": "2026-08-31",
           "holding_to": "2026-09-30",
-          "return": 0.010632327086113946,
+          "return": 0.010632295546199044,
           "equity_weight": 0.6,
           "defensive_weight": 0.4,
           "risk_state": "RISK_ON",
@@ -6663,7 +6629,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.036758092689450406,
             "acwi_above_sma200": true,
-            "acwi_sma200": 147.3216468811035
+            "acwi_sma200": 147.3216464996338
           }
         },
         {
@@ -6697,7 +6663,7 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.029436650303619638,
             "acwi_above_sma200": true,
-            "acwi_sma200": 149.60290420532226
+            "acwi_sma200": 149.60290405273437
           }
         },
         {
@@ -6731,7 +6697,41 @@
             "state": "RISK_ON",
             "acwi_return_68d": 0.00924906209150489,
             "acwi_above_sma200": true,
-            "acwi_sma200": 151.52544395446776
+            "acwi_sma200": 151.525443649292
+          }
+        },
+        {
+          "signal_date": "2026-11-30",
+          "holding_from": "2026-11-30",
+          "holding_to": "2026-12-31",
+          "return": 0.012456390020924468,
+          "equity_weight": 0.4,
+          "defensive_weight": 0.6,
+          "risk_state": "RISK_OFF",
+          "weights": {
+            "EWL": 0.16000000000000003,
+            "EPI": 0.16000000000000003,
+            "EWZ": 0.04000000000000001,
+            "GREK": 0.04000000000000001,
+            "GSY": 0.6,
+            "SHY": 0.0
+          },
+          "equity_picks": {
+            "Developed": "EWL",
+            "Asia": "EPI",
+            "Latin America": "EWZ",
+            "Other / residual (unverified)": "GREK"
+          },
+          "defensive_picks": [
+            "GSY",
+            "SHY"
+          ],
+          "risk_regime": {
+            "equity_weight": 0.4,
+            "state": "RISK_OFF",
+            "acwi_return_68d": -0.05399497672973408,
+            "acwi_above_sma200": false,
+            "acwi_sma200": 152.2991972351074
           }
         }
       ],
@@ -7293,17 +7293,17 @@
     },
     "benchmark_acwi_eur": {
       "metrics_common_period": {
-        "months": 224,
-        "total_return": 5.260983069103205,
-        "cagr": 0.10325849041505797,
-        "volatility": 0.1372807563816781,
-        "sharpe_zero_rf": 0.7874662031906465,
-        "max_drawdown": -0.40801495996272275,
-        "ulcer_index": 8.856991742785867,
-        "monthly_win_rate": 0.6696428571428571,
+        "months": 225,
+        "total_return": 5.432127897886471,
+        "cagr": 0.10436402048077742,
+        "volatility": 0.13703936103049227,
+        "sharpe_zero_rf": 0.7959856768189091,
+        "max_drawdown": -0.4080150838777148,
+        "ulcer_index": 8.837287532940397,
+        "monthly_win_rate": 0.6711111111111111,
         "avg_monthly_turnover": 0.0
       },
-      "months_common_period": 224
+      "months_common_period": 225
     }
   }
 }
